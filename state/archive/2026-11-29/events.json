@@ -1,0 +1,1928 @@
+{
+  "generated_at": "2026-11-29T06:53:17",
+  "run_date": "2026-11-29",
+  "window_hours": 24,
+  "content_day": "2026-11-28",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-11-28 当天：54/59 篇）",
+  "article_total": 54,
+  "event_total": 45,
+  "selected": [
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e10"
+  ],
+  "followup": "e1",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 34.29,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "keywords": [
+        "applemployeesecrets",
+        "openain",
+        "the",
+        "ofor",
+        "and",
+        "ton"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "OpenAI counter-sues Apple over alleged theft of trade secrets"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 29.54,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Greek junior minister resigns amid public contracts controversy",
+      "keywords": [
+        "the",
+        "tonot",
+        "thatheiresigns",
+        "and",
+        "in",
+        "his"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Greek junior minister resigns amid public contracts controversy"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 29.54,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
+      "keywords": [
+        "thelectionchez",
+        "ofeij",
+        "ton",
+        "ceutanduring",
+        "party",
+        "day"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e4",
+      "category": "other",
+      "tags": [],
+      "score": 28.52,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens",
+      "keywords": [
+        "thexplosion",
+        "in",
+        "and",
+        "atof",
+        "school",
+        "afghanistan"
+      ],
+      "article_ids": [
+        11,
+        35
+      ],
+      "urls": [
+        "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+        "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Explosion at school in eastern Afghanistan kills 10, wounds dozens",
+        "Afghanistan explosion kills 10 students and injures more than 100, official says"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain",
+      "keywords": [
+        "thelectoral",
+        "oforce",
+        "tonovember",
+        "andisinformation",
+        "in",
+        "ispain"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://english.elpais.com/spain/2026-11-28/safeguards-against-russian-interference-and-cyberattack-threats-ahead-of-november-29-elections-in-spain.html"
+      ],
+      "titles": [
+        "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e6",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls",
+      "keywords": [
+        "thelection",
+        "tofor",
+        "and",
+        "in",
+        "ppolls",
+        "ithatrend"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://english.elpais.com/spain/2026-11-28/a-left-wing-victory-and-other-possible-surprises-in-spains-election-according-to-the-polls.html"
+      ],
+      "titles": [
+        "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Albania protest turns violent in Tirana",
+      "keywords": [
+        "and",
+        "inoviolent",
+        "the",
+        "ton",
+        "police",
+        "albaniaturns"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/student-led-protest-against-government-turns-violent-in-albania"
+      ],
+      "titles": [
+        "Albania protest turns violent in Tirana"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e8",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.98,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
+      "keywords": [
+        "tonew",
+        "andatanalytics",
+        "uspend",
+        "the",
+        "friday",
+        "black"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows"
+      ],
+      "titles": [
+        "US Black Friday online spend rises 11% to a new high of $13.1 billion"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e9",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.98,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "At least 9 killed in Ukraine as Russia downs near-record number of drones",
+      "keywords": [
+        "the",
+        "of",
+        "inov",
+        "andronesaid",
+        "ukraine",
+        "russiato"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/russia-says-it-downed-1246-ukrainian-drones-overnight"
+      ],
+      "titles": [
+        "At least 9 killed in Ukraine as Russia downs near-record number of drones"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.92,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+      "keywords": [
+        "坦克",
+        "越野车辆",
+        "驾驶",
+        "长城",
+        "款坦",
+        "万元"
+      ],
+      "article_ids": [
+        52
+      ],
+      "urls": [
+        "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块",
+      "keywords": [
+        "启动的",
+        "打方块",
+        "pc",
+        "kb",
+        "能在",
+        "上启"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86018"
+      ],
+      "titles": [
+        "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "断崖下滑！中国电视开机率降至30% 电视没人开了：新规禁广告 禁的只是其中一半--快科技--科技改变未来",
+      "keywords": [
+        "电视开",
+        "开机率",
+        "广告",
+        "科技",
+        "新规",
+        "快科"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1169/1169353.htm"
+      ],
+      "titles": [
+        "断崖下滑！中国电视开机率降至30% 电视没人开了：新规禁广告 禁的只是其中一半--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "1辆10万车 10月平均最多才赚1900元！崔东树晒1-10月汽车行业数据 利润下滑严重--快科技--科技改变未来",
+      "keywords": [
+        "利润率",
+        "行业",
+        "科技",
+        "汽车行",
+        "成本",
+        "快科"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1169/1169352.htm"
+      ],
+      "titles": [
+        "1辆10万车 10月平均最多才赚1900元！崔东树晒1-10月汽车行业数据 利润下滑严重--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.25,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "图书作者指控英伟达做种盗版电子书",
+      "keywords": [
+        "英伟达做",
+        "图书作者指",
+        "做种盗",
+        "盗版电子书",
+        "指控英",
+        "所有"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86020"
+      ],
+      "titles": [
+        "图书作者指控英伟达做种盗版电子书"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 22.74,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+      "keywords": [
+        "and",
+        "ainational",
+        "tof",
+        "japan",
+        "the",
+        "sakanabouthan"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      ],
+      "titles": [
+        "Sakana AI's CEO says its homegrown models are about more than Japan's national security"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e16",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.24,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际",
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
+      "keywords": [
+        "货船",
+        "武装人员已离开也",
+        "也门近海被劫",
+        "英国海上贸易行动办公室",
+        "劫持"
+      ],
+      "article_ids": [
+        2,
+        25
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15386546.html",
+        "https://www.chinanews.com.cn/gj/2026/11-28/10739465.shtml"
+      ],
+      "titles": [
+        "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船",
+        "英国海上贸易行动办公室：武装人员已离开也门近海被劫持货船-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "伊朗海军司令称夺回两艘被美军劫持的油轮-中新网"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ein Spaziergang mit Markus Frohnmaier",
+      "keywords": [
+        "derixa",
+        "undieinach",
+        "mit",
+        "eine",
+        "spaziergang",
+        "markustascheit"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-markus-frohnmaier/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Ein Spaziergang mit Markus Frohnmaier"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Sheryl Crow: ‘I tell my teenage sons: ‘Does a woman’s success or someone changing their sex encroach on your freedom?’",
+      "keywords": [
+        "the",
+        "you",
+        "tofore",
+        "and",
+        "we",
+        "in"
+      ],
+      "article_ids": [
+        50
+      ],
+      "urls": [
+        "https://english.elpais.com/culture/2026-11-28/sheryl-crow-i-tell-my-teenage-sons-does-a-womans-success-or-someone-changing-their-sex-encroach-on-your-freedom.html"
+      ],
+      "titles": [
+        "Sheryl Crow: ‘I tell my teenage sons: ‘Does a woman’s success or someone changing their sex encroach on your freedom?’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e19",
+      "category": "other",
+      "tags": [],
+      "score": 21.36,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Bronson Reed: Australian WWE star dies aged 38",
+      "keywords": [
+        "the",
+        "in",
+        "wwe",
+        "andies",
+        "bronson",
+        "tofor"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Bronson Reed: Australian WWE star dies aged 38"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e20",
+      "category": "other",
+      "tags": [],
+      "score": 21.36,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Police make 33 arrests as part of child sexual abuse inquiry in Southampton",
+      "keywords": [
+        "tofor",
+        "in",
+        "the",
+        "and",
+        "sexual",
+        "we"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton"
+      ],
+      "titles": [
+        "Police make 33 arrests as part of child sexual abuse inquiry in Southampton"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "keywords": [
+        "the",
+        "in",
+        "and",
+        "gazas",
+        "ton",
+        "of"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Two staff killed in Israeli strike on Gaza medical clinic, MSF says"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e22",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "keywords": [
+        "thexports",
+        "in",
+        "ofromillion",
+        "surplusupply",
+        "toil",
+        "iran"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
+      ],
+      "titles": [
+        "The Iran war could shatter rising expectations of surplus oil supply in coming months"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "US environmental agency says no rise in contamination after Iowa detonation",
+      "keywords": [
+        "thepagency",
+        "oforesults",
+        "andetonationot",
+        "in",
+        "was",
+        "ton"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss"
+      ],
+      "titles": [
+        "US environmental agency says no rise in contamination after Iowa detonation"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 20.73,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "马斯克再“画大饼”：未来SpaceX市值将是全球经济规模100万倍",
+      "keywords": [
+        "马斯克",
+        "spacex",
+        "美国",
+        "经济规",
+        "美元",
+        "亿美"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15386547.html"
+      ],
+      "titles": [
+        "马斯克再“画大饼”：未来SpaceX市值将是全球经济规模100万倍"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e25",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "US regulators eye kratom as overdose deaths mount",
+      "keywords": [
+        "the",
+        "kratomore",
+        "ofor",
+        "andrug",
+        "toverdose",
+        "in"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators"
+      ],
+      "titles": [
+        "US regulators eye kratom as overdose deaths mount"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e26",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘Millions starving’ in Yemen’s north as funding shortfall and restrictions impact aid delivery",
+      "keywords": [
+        "thegeland",
+        "inorthe",
+        "and",
+        "ofrom",
+        "ton",
+        "millionstarving"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/millions-starving-in-yemens-north-as-funding-shortfall-and-restrictions-impact-aid-delivery"
+      ],
+      "titles": [
+        "‘Millions starving’ in Yemen’s north as funding shortfall and restrictions impact aid delivery"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e27",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "U.S. Centcom denies Iranian navy claims over aircraft carrierStock Chart Icon",
+      "keywords": [
+        "the",
+        "oforcesaid",
+        "and",
+        "inavy",
+        "tono",
+        "iranian"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
+      ],
+      "titles": [
+        "U.S. Centcom denies Iranian navy claims over aircraft carrierStock Chart Icon"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "PSLF payment count errors: How one borrower got credits restored",
+      "keywords": [
+        "theducation",
+        "andepartment",
+        "ofor",
+        "yund",
+        "to",
+        "in"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html"
+      ],
+      "titles": [
+        "PSLF payment count errors: How one borrower got credits restored"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+      "keywords": [
+        "thelection",
+        "tofor",
+        "in",
+        "labor",
+        "and",
+        "victorian"
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb"
+      ],
+      "titles": [
+        "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e30",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+      "keywords": [
+        "实验室可",
+        "ai",
+        "可能找到了",
+        "前沿",
+        "rsa",
+        "所有"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86019"
+      ],
+      "titles": [
+        "前沿 AI 实验室可能找到了 RSA 的弱点"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e31",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "于东来深圳夜店跳舞 跟其在酒吧合影女生：他很接地气 就是普通小老头--快科技--科技改变未来",
+      "keywords": [
+        "东来深",
+        "科技",
+        "于东",
+        "快科",
+        "深圳夜店跳",
+        "普通小"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1169/1169351.htm"
+      ],
+      "titles": [
+        "于东来深圳夜店跳舞 跟其在酒吧合影女生：他很接地气 就是普通小老头--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e32",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "keywords": [
+        "of",
+        "myanmarightsays",
+        "athe",
+        "weddingroupeople",
+        "video",
+        "showstrike"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+      ],
+      "titles": [
+        "Video shows aftermath of deadly air strike at Myanmar wedding venue"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e33",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Santiago Abascal: Spain’s far-right kingmaker",
+      "keywords": [
+        "the",
+        "ofor",
+        "he",
+        "to",
+        "inchez",
+        "and"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Santiago Abascal: Spain’s far-right kingmaker"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "André Janones, the strategist who leads Lula’s digital army in Brazil: ‘I want to help put an end to the global far righ",
+      "keywords": [
+        "the",
+        "ton",
+        "in",
+        "he",
+        "andigital",
+        "lulan"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-11-28/andre-janones-the-strategist-who-leads-lulas-digital-army-in-brazil-i-want-to-help-put-an-end-to-the-global-far-right.html"
+      ],
+      "titles": [
+        "André Janones, the strategist who leads Lula’s digital army in Brazil: ‘I want to help put an end to the global far righ"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e35",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.09,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "In the Shadow of the Afghanistan-Pakistan Border",
+      "keywords": [
+        "the",
+        "in",
+        "ofor",
+        "and",
+        "to",
+        "border"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/11/in-the-shadow-of-the-afghanistan-pakistan-border/"
+      ],
+      "titles": [
+        "In the Shadow of the Afghanistan-Pakistan Border"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e36",
+      "category": "other",
+      "tags": [],
+      "score": 18.37,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
+      "keywords": [
+        "thever",
+        "tofor",
+        "parade",
+        "macyork",
+        "inew",
+        "thanksgiving"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york"
+      ],
+      "titles": [
+        "Storms clear for first ever postponed Macy’s Thanksgiving Day parade"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e37",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 17.91,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "国常会定调后，资本市场持续回暖有望获支撑",
+      "keywords": [
+        "市场持",
+        "资本市",
+        "持续回暖有",
+        "有望获支",
+        "国常会定调后",
+        "支撑"
+      ],
+      "article_ids": [
+        53
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15386544.html"
+      ],
+      "titles": [
+        "国常会定调后，资本市场持续回暖有望获支撑"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e38",
+      "category": "other",
+      "tags": [],
+      "score": 17.54,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "city",
+        "and",
+        "is"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss"
+      ],
+      "titles": [
+        "Arsenal vs Manchester City: Premier League – teams, prediction, lineups"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e39",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "俄罗斯堪察加半岛发生6.8级地震 震源深度200公里-中新网",
+      "keywords": [
+        "地震源深度",
+        "俄罗斯堪察加半岛发",
+        "发生",
+        "级地",
+        "公里",
+        "中新网"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/11-28/10739446.shtml"
+      ],
+      "titles": [
+        "俄罗斯堪察加半岛发生6.8级地震 震源深度200公里-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e40",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 17.22,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "高交会观察：AI技术成果迭代升级 加速场景落地-中新网",
+      "keywords": [
+        "ai",
+        "技术成",
+        "高交会观察",
+        "场景",
+        "智能",
+        "成果迭"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/11-28/10739440.shtml"
+      ],
+      "titles": [
+        "高交会观察：AI技术成果迭代升级 加速场景落地-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e41",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 17.13,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "美国媒体人：中国电动汽车何以领跑全球？-中新网",
+      "keywords": [
+        "汽车何以领跑全球",
+        "中国电",
+        "电动汽",
+        "工厂",
+        "产业",
+        "美国汽"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/11-28/10739448.shtml"
+      ],
+      "titles": [
+        "美国媒体人：中国电动汽车何以领跑全球？-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e42",
+      "category": "other",
+      "tags": [],
+      "score": 16.7,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Mo Salah’s red bus blunder leaves players amused",
+      "keywords": [
+        "salah",
+        "red",
+        "mo",
+        "busofiaccidentally",
+        "blunder",
+        "leaves"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss"
+      ],
+      "titles": [
+        "Mo Salah’s red bus blunder leaves players amused"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e43",
+      "category": "other",
+      "tags": [],
+      "score": 16.46,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "科学家用海鸟监视关闭 AIS 信号的船只",
+      "keywords": [
+        "船只",
+        "的船",
+        "海鸟监视关",
+        "ais",
+        "所有",
+        "关闭"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86016"
+      ],
+      "titles": [
+        "科学家用海鸟监视关闭 AIS 信号的船只"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e44",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 16.35,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "趁大众还值钱 赶紧卖给中国！教中国造车的德国师傅利润只剩零头--快科技--科技改变未来",
+      "keywords": [
+        "中国市",
+        "大众",
+        "科技术",
+        "德国",
+        "快科",
+        "汽车的德"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1169/1169350.htm"
+      ],
+      "titles": [
+        "趁大众还值钱 赶紧卖给中国！教中国造车的德国师傅利润只剩零头--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e45",
+      "category": "other",
+      "tags": [],
+      "score": 13.17,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "福建首条直飞非洲客运航线在厦门开通-中新网",
+      "keywords": [
+        "厦门开",
+        "非洲客",
+        "航线在厦",
+        "客运航",
+        "直飞非",
+        "开通"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/11-28/10739416.shtml"
+      ],
+      "titles": [
+        "福建首条直飞非洲客运航线在厦门开通-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
