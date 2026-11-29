@@ -1,0 +1,1640 @@
+{
+  "generated_at": "2026-11-30T06:52:57",
+  "run_date": "2026-11-30",
+  "window_hours": 24,
+  "content_day": "2026-11-29",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-11-29 当天：46/50 篇）",
+  "article_total": 46,
+  "event_total": 37,
+  "selected": [
+    "e7",
+    "e8",
+    "e13",
+    "e25",
+    "e27"
+  ],
+  "followup": "e1",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 58.97,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 5,
+      "source_count": 4,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "NPR World",
+        "Politico Europe",
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Sánchez on track to lose Spanish election — live updates",
+      "keywords": [
+        "thelectionchez",
+        "tofor",
+        "in",
+        "and",
+        "ispain",
+        "that"
+      ],
+      "article_ids": [
+        5,
+        26,
+        30,
+        34,
+        39
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+        "https://www.straitstimes.com/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them",
+        "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+      ],
+      "titles": [
+        "Why Spain's election is so important",
+        "Democratic influencers shape 2028 election debate",
+        "Record turnout in pivotal Spanish election",
+        "Sánchez on track to lose Spanish election — live updates",
+        "Spaniards vote in contentious election that could see far-right gains"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.485
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 37.64,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Switzerland votes to ban noisy fireworks",
+      "keywords": [
+        "the",
+        "tofireworksaid",
+        "and",
+        "switzerland",
+        "inoisy",
+        "onothat"
+      ],
+      "article_ids": [
+        20,
+        23
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/swiss-vote-to-ban-noisy-fireworks",
+        "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Switzerland votes to ban noisy fireworks",
+        "Switzerland votes to ease strict arms export rules"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 35.93,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+      "keywords": [
+        "theisenkothat",
+        "tofor",
+        "netanyahunity",
+        "and",
+        "government",
+        "in"
+      ],
+      "article_ids": [
+        8,
+        10
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+        "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+      ],
+      "titles": [
+        "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+        "Israel's Netanyahu and Eisenkot met to discuss forming national unity government'"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e4",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 27.09,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "电脑配置再高也没用！Windows 11资源管理器总卡顿：微软承认设计有问题--快科技--科技改变未来",
+      "keywords": [
+        "管理器总",
+        "科技",
+        "资源管",
+        "微软",
+        "windows",
+        "快科"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1169/1169457.htm"
+      ],
+      "titles": [
+        "电脑配置再高也没用！Windows 11资源管理器总卡顿：微软承认设计有问题--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e5",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "一群人在高铁静音车厢内转座椅、打牌：一小时后才被制止！12306回应--快科技--科技改变未来",
+      "keywords": [
+        "科技",
+        "静音车",
+        "车厢内转",
+        "座椅",
+        "打牌",
+        "快科"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1169/1169459.htm"
+      ],
+      "titles": [
+        "一群人在高铁静音车厢内转座椅、打牌：一小时后才被制止！12306回应--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e6",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "《我的世界》玩家造出整个地球！1:1还原全球建筑 连你家都能找到--快科技--科技改变未来",
+      "keywords": [
+        "科技",
+        "玩家造出",
+        "世界",
+        "快科",
+        "生成",
+        "地球"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1169/1169458.htm"
+      ],
+      "titles": [
+        "《我的世界》玩家造出整个地球！1:1还原全球建筑 连你家都能找到--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-24",
+        "title": "AI 降本增笑，全世界都在被迫接受审美大降级"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.17,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "泽连斯基：乌方愿沿当前战线停火并与俄方谈判-中新网",
+      "keywords": [
+        "泽连斯基",
+        "乌方愿沿当前战线",
+        "线停火并与",
+        "与俄方谈",
+        "谈判",
+        "乌克兰"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml"
+      ],
+      "titles": [
+        "泽连斯基：乌方愿沿当前战线停火并与俄方谈判-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e8",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.17,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "巴基斯坦宣布：向沙特阿拉伯派遣部队-中新网",
+      "keywords": [
+        "巴基斯坦宣布",
+        "沙特阿拉伯派遣部",
+        "部队",
+        "向沙",
+        "中新网",
+        "防务"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/11-29/10739689.shtml"
+      ],
+      "titles": [
+        "巴基斯坦宣布：向沙特阿拉伯派遣部队-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI in hospitals is tackling staff rotas, scheduling and paperwork",
+      "keywords": [
+        "andoctors",
+        "ofor",
+        "tonadere",
+        "the",
+        "in",
+        "staff"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+      ],
+      "titles": [
+        "AI in hospitals is tackling staff rotas, scheduling and paperwork"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e10",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 23.24,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "OPEC+ set to keep oil output unchanged in 2027",
+      "keywords": [
+        "the",
+        "tof",
+        "andue",
+        "inov",
+        "opec+",
+        "outputargetset"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+      ],
+      "titles": [
+        "OPEC+ set to keep oil output unchanged in 2027"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Eurostar cancellations after Lille-Brussels line incident",
+      "keywords": [
+        "onov",
+        "andelays",
+        "theurostar",
+        "after",
+        "incidento",
+        "brusselservices"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/eurostar-services-hit-by-widespread-cancellations-after-incident-on-lille-brussels-line"
+      ],
+      "titles": [
+        "Eurostar cancellations after Lille-Brussels line incident"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "‘Millions starving’ in Yemen’s north as funding shortfall and restrictions impact aid delivery"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Google halts Belgian data center construction amid permit dispute",
+      "keywords": [
+        "the",
+        "tofrom",
+        "google",
+        "in",
+        "datandispute",
+        "construction"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Google halts Belgian data center construction amid permit dispute"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.8,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+      "keywords": [
+        "qoder",
+        "ide",
+        "手机远",
+        "远程控制回",
+        "v1.42",
+        "阿里"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.ithome.com/1/034/241.htm"
+      ],
+      "titles": [
+        "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "other",
+      "tags": [],
+      "score": 22.38,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "keywords": [
+        "the",
+        "love",
+        "in",
+        "ofor",
+        "ton",
+        "andied"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "The Beach Boys co-founder Mike Love dies aged 85"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "keywords": [
+        "the",
+        "andown",
+        "tofunding",
+        "rockethatoldue",
+        "in",
+        "itstartup"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      ],
+      "titles": [
+        "Rocket, an Indian rival to Lovable and Replit, is shutting down"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition",
+      "keywords": [
+        "the",
+        "ofor",
+        "toppositionoterritory",
+        "greensays",
+        "labor",
+        "and"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism"
+      ],
+      "titles": [
+        "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e17",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 20.9,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "keywords": [
+        "thetf",
+        "and",
+        "in",
+        "of",
+        "k-beautyear",
+        "ton"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html"
+      ],
+      "titles": [
+        "K-beauty’s global boom draws investors — but can the growth last?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The best gadgets to gift the readers in your life this holiday season",
+      "keywords": [
+        "the",
+        "tof",
+        "ithathis",
+        "foreadingadgets",
+        "and",
+        "in"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"
+      ],
+      "titles": [
+        "The best gadgets to gift the readers in your life this holiday season"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e19",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI PC吹了两年！戴尔终于承认：当初确实卖得太早了--快科技--科技改变未来",
+      "keywords": [
+        "ai",
+        "pc",
+        "科技",
+        "戴尔终于承认",
+        "快科",
+        "笔记本"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1169/1169460.htm"
+      ],
+      "titles": [
+        "AI PC吹了两年！戴尔终于承认：当初确实卖得太早了--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e20",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "keywords": [
+        "the",
+        "tofollowing",
+        "saudin",
+        "andefensesaid",
+        "arabiattacksend",
+        "pakistan"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+      ],
+      "titles": [
+        "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "U.S. Centcom denies Iranian navy claims over aircraft carrierStock Chart Icon"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Expect more frequent cyberattacks, warns minister after UK government hack",
+      "keywords": [
+        "thexpect",
+        "ton",
+        "in",
+        "and",
+        "wasaid",
+        "more"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Expect more frequent cyberattacks, warns minister after UK government hack"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e22",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor",
+      "keywords": [
+        "thelection",
+        "tofederaliberal",
+        "and",
+        "labor",
+        "for",
+        "thataylor"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor"
+      ],
+      "titles": [
+        "Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "keywords": [
+        "theisenkot",
+        "tof",
+        "inetanyahu",
+        "andiscuss",
+        "talksaidifferences",
+        "withelection"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Israeli leadership rivals discuss differences but no more talks planned, reports say"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 19.99,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "keywords": [
+        "inetflix",
+        "and",
+        "tofor",
+        "the",
+        "ithathan",
+        "itstrategy"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
+      ],
+      "titles": [
+        "Netflix's gaming strategy is maturing. Will it pay off?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e25",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.2,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "3小时演出撬动72小时消费，北京冬日演艺经济火了！-中新网",
+      "keywords": [
+        "演出",
+        "北京",
+        "消费",
+        "演艺经",
+        "商圈",
+        "小时"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/11-29/10739725.shtml"
+      ],
+      "titles": [
+        "3小时演出撬动72小时消费，北京冬日演艺经济火了！-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e26",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.09,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Atlantic Council"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Export permits are not enough: Ukraine needs a wartime defense sales system",
+      "keywords": [
+        "thexport",
+        "ukraine",
+        "tof",
+        "defense",
+        "that",
+        "and"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system/"
+      ],
+      "titles": [
+        "Export permits are not enough: Ukraine needs a wartime defense sales system"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e27",
+      "category": "other",
+      "tags": [],
+      "score": 18.31,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
+      "keywords": [
+        "游戏",
+        "开发已达到工",
+        "工作室预定进",
+        "陶德称",
+        "上古卷轴",
+        "哨兵"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.ithome.com/1/034/244.htm"
+      ],
+      "titles": [
+        "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "天文学家在月球表面下发现巨大隧道证据",
+      "keywords": [
+        "月球表面下发",
+        "隧道证",
+        "学家在月",
+        "发现巨大隧",
+        "证据",
+        "所有"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86022"
+      ],
+      "titles": [
+        "天文学家在月球表面下发现巨大隧道证据"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "美国杜立特突袭者协会董事：冀以“杜立特情谊”为纽带促美中友谊-中新网",
+      "keywords": [
+        "杜立特突",
+        "中国杜",
+        "美国",
+        "友谊",
+        "突袭者协",
+        "美中友"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/11-29/10739757.shtml"
+      ],
+      "titles": [
+        "美国杜立特突袭者协会董事：冀以“杜立特情谊”为纽带促美中友谊-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e30",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Atlantic Council"
+      ],
+      "freshness": 0.25,
+      "representative_title": "As Russia stalls in Ukraine, Putin escalates against Europe",
+      "keywords": [
+        "theuropeuropean",
+        "ofor",
+        "ton",
+        "in",
+        "and",
+        "russiastalls"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/"
+      ],
+      "titles": [
+        "As Russia stalls in Ukraine, Putin escalates against Europe"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e31",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 18.17,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The luxury of longevity clinics: Living better (and perhaps longer) if you can afford it",
+      "keywords": [
+        "ofor",
+        "and",
+        "the",
+        "tonot",
+        "in",
+        "is"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://english.elpais.com/health/2026-11-29/the-luxury-of-longevity-clinics-living-better-and-perhaps-longer-if-you-can-afford-it.html"
+      ],
+      "titles": [
+        "The luxury of longevity clinics: Living better (and perhaps longer) if you can afford it"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e32",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 18.17,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "keywords": [
+        "the",
+        "ofor",
+        "and",
+        "ton",
+        "island",
+        "itower"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds"
+      ],
+      "titles": [
+        "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e33",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.91,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中俄经贸往来升温 专家建议延伸产业链合作-中新网",
+      "keywords": [
+        "中国",
+        "俄罗斯市",
+        "中俄经贸往来升",
+        "市场",
+        "合作",
+        "产业链合"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml"
+      ],
+      "titles": [
+        "中俄经贸往来升温 专家建议延伸产业链合作-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e34",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁-中新网",
+      "keywords": [
+        "伊拉克判",
+        "名法国籍",
+        "成员终身监",
+        "判处",
+        "伊斯兰国",
+        "监禁"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml"
+      ],
+      "titles": [
+        "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e35",
+      "category": "other",
+      "tags": [],
+      "score": 16.7,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Christine Baranski: ‘I have one piece of advice for women: Don’t apologize’",
+      "keywords": [
+        "the",
+        "andon",
+        "in",
+        "tofor",
+        "washe",
+        "myou"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://english.elpais.com/culture/2026-11-29/christine-baranski-i-have-one-piece-of-advice-for-women-dont-apologize.html"
+      ],
+      "titles": [
+        "Christine Baranski: ‘I have one piece of advice for women: Don’t apologize’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e36",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 15.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 2
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "“人工智能+” 战略：一道加法题，云南怎么做？-中新网",
+      "keywords": [
+        "云南怎",
+        "智能",
+        "人工智算",
+        "算力",
+        "产业",
+        "绿电"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml"
+      ],
+      "titles": [
+        "“人工智能+” 战略：一道加法题，云南怎么做？-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "专家学者齐聚广州共探人工智能与硬科技产业协同-中新网"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e37",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+      "keywords": [
+        "支持或即将结",
+        "php",
+        "版本已结",
+        "网站运",
+        "结束支",
+        "运行的"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86021"
+      ],
+      "titles": [
+        "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
