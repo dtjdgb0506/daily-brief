@@ -1,85 +1,26 @@
 {
-  "generated_at": "2026-11-30T06:52:57",
+  "generated_at": "2026-11-30T11:47:26",
   "run_date": "2026-11-30",
   "window_hours": 24,
   "content_day": "2026-11-29",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-11-29 当天：46/50 篇）",
-  "article_total": 46,
-  "event_total": 37,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-11-29 当天：35/38 篇）",
+  "article_total": 35,
+  "event_total": 32,
   "selected": [
-    "e7",
     "e8",
-    "e13",
-    "e25",
-    "e27"
+    "e9",
+    "e24",
+    "e30",
+    "e32"
   ],
-  "followup": "e1",
+  "followup": "e4",
   "warnings": [
     "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
   ],
   "events": [
     {
       "id": "e1",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 58.97,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 5,
-      "source_count": 4,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World",
-        "NPR World",
-        "Politico Europe",
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Sánchez on track to lose Spanish election — live updates",
-      "keywords": [
-        "thelectionchez",
-        "tofor",
-        "in",
-        "and",
-        "ispain",
-        "that"
-      ],
-      "article_ids": [
-        5,
-        26,
-        30,
-        34,
-        39
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-        "https://www.straitstimes.com/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them",
-        "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-        "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-        "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
-      ],
-      "titles": [
-        "Why Spain's election is so important",
-        "Democratic influencers shape 2028 election debate",
-        "Record turnout in pivotal Spanish election",
-        "Sánchez on track to lose Spanish election — live updates",
-        "Spaniards vote in contentious election that could see far-right gains"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-11-29",
-        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
-      },
-      "importance": 0.485
-    },
-    {
-      "id": "e2",
       "category": "politics",
       "tags": [
         "politics",
@@ -109,8 +50,8 @@
         "onothat"
       ],
       "article_ids": [
-        20,
-        23
+        17,
+        20
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/swiss-vote-to-ban-noisy-fireworks",
@@ -128,7 +69,7 @@
       "importance": 0.402
     },
     {
-      "id": "e3",
+      "id": "e2",
       "category": "politics",
       "tags": [
         "politics"
@@ -157,8 +98,8 @@
         "in"
       ],
       "article_ids": [
-        8,
-        10
+        7,
+        8
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
@@ -174,6 +115,50 @@
         "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
       },
       "importance": 0.402
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Democratic influencers shape 2028 election debate",
+      "keywords": [
+        "thelectionewasaidigital",
+        "tonow",
+        "andemocratic",
+        "for",
+        "creatorshape",
+        "influencers"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/united-states/after-helping-democrats-win-left-wing-creators-consider-how-to-champion-and-challenge-them"
+      ],
+      "titles": [
+        "Democratic influencers shape 2028 election debate"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.318
     },
     {
       "id": "e4",
@@ -204,7 +189,7 @@
         "快科"
       ],
       "article_ids": [
-        41
+        31
       ],
       "urls": [
         "https://news.mydrivers.com/1/1169/1169457.htm"
@@ -221,6 +206,50 @@
     },
     {
       "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Spaniards vote in contentious election that could see far-right gains",
+      "keywords": [
+        "thelectionpr",
+        "inchez",
+        "ofar-right",
+        "ton",
+        "spain",
+        "ispaniardsee"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+      ],
+      "titles": [
+        "Spaniards vote in contentious election that could see far-right gains"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech"
@@ -248,7 +277,7 @@
         "快科"
       ],
       "article_ids": [
-        24
+        21
       ],
       "urls": [
         "https://news.mydrivers.com/1/1169/1169459.htm"
@@ -264,7 +293,7 @@
       "importance": 0.408
     },
     {
-      "id": "e6",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech",
@@ -293,7 +322,7 @@
         "地球"
       ],
       "article_ids": [
-        32
+        27
       ],
       "urls": [
         "https://news.mydrivers.com/1/1169/1169458.htm"
@@ -309,7 +338,7 @@
       "importance": 0.408
     },
     {
-      "id": "e7",
+      "id": "e8",
       "category": "politics",
       "tags": [
         "politics"
@@ -337,7 +366,7 @@
         "乌克兰"
       ],
       "article_ids": [
-        7
+        6
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml"
@@ -350,7 +379,7 @@
       "importance": 0.0
     },
     {
-      "id": "e8",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics"
@@ -378,7 +407,7 @@
         "防务"
       ],
       "article_ids": [
-        11
+        9
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/11-29/10739689.shtml"
@@ -391,7 +420,7 @@
       "importance": 0.0
     },
     {
-      "id": "e9",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech"
@@ -419,7 +448,7 @@
         "staff"
       ],
       "article_ids": [
-        15
+        11
       ],
       "urls": [
         "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
@@ -435,7 +464,7 @@
       "importance": 0.408
     },
     {
-      "id": "e10",
+      "id": "e11",
       "category": "finance",
       "tags": [
         "finance"
@@ -463,7 +492,7 @@
         "outputargetset"
       ],
       "article_ids": [
-        19
+        16
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
@@ -479,7 +508,7 @@
       "importance": 0.273
     },
     {
-      "id": "e11",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech"
@@ -507,7 +536,7 @@
         "brusselservices"
       ],
       "article_ids": [
-        17
+        13
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/eurostar-services-hit-by-widespread-cancellations-after-incident-on-lille-brussels-line"
@@ -523,89 +552,46 @@
       "importance": 0.408
     },
     {
-      "id": "e12",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Google halts Belgian data center construction amid permit dispute",
-      "keywords": [
-        "the",
-        "tofrom",
-        "google",
-        "in",
-        "datandispute",
-        "construction"
-      ],
-      "article_ids": [
-        29
-      ],
-      "urls": [
-        "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Google halts Belgian data center construction amid permit dispute"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-11-26",
-        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
-      },
-      "importance": 0.408
-    },
-    {
       "id": "e13",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.8,
-      "source_tier": "cn",
+      "category": "other",
+      "tags": [],
+      "score": 22.38,
+      "source_tier": "core",
       "hard_news": 0.95,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 0,
+        "opinion": 2,
         "jargon": 0
       },
       "source_names": [
-        "IT之家"
+        "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+      "representative_title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
       "keywords": [
-        "qoder",
-        "ide",
-        "手机远",
-        "远程控制回",
-        "v1.42",
-        "阿里"
+        "thestrogen",
+        "and",
+        "tofor",
+        "in",
+        "ithatherapy",
+        "menopause"
       ],
       "article_ids": [
-        12
+        10
       ],
       "urls": [
-        "https://www.ithome.com/1/034/241.htm"
+        "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages"
       ],
       "titles": [
-        "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS"
+        "Menopause hormone therapy prescriptions surge 141% as patients face shortages"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.219
     },
     {
       "id": "e14",
@@ -634,7 +620,7 @@
         "andied"
       ],
       "article_ids": [
-        18
+        14
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
@@ -679,7 +665,7 @@
         "itstartup"
       ],
       "article_ids": [
-        31
+        26
       ],
       "urls": [
         "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
@@ -696,50 +682,6 @@
     },
     {
       "id": "e16",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 21.33,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition",
-      "keywords": [
-        "the",
-        "ofor",
-        "toppositionoterritory",
-        "greensays",
-        "labor",
-        "and"
-      ],
-      "article_ids": [
-        36
-      ],
-      "urls": [
-        "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism"
-      ],
-      "titles": [
-        "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-11-29",
-        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e17",
       "category": "finance",
       "tags": [
         "finance"
@@ -767,7 +709,7 @@
         "ton"
       ],
       "article_ids": [
-        2
+        3
       ],
       "urls": [
         "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html"
@@ -783,7 +725,7 @@
       "importance": 0.273
     },
     {
-      "id": "e18",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -811,7 +753,7 @@
         "in"
       ],
       "article_ids": [
-        16
+        12
       ],
       "urls": [
         "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"
@@ -827,7 +769,7 @@
       "importance": 0.408
     },
     {
-      "id": "e19",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -855,7 +797,7 @@
         "笔记本"
       ],
       "article_ids": [
-        40
+        30
       ],
       "urls": [
         "https://news.mydrivers.com/1/1169/1169460.htm"
@@ -871,7 +813,7 @@
       "importance": 0.408
     },
     {
-      "id": "e20",
+      "id": "e19",
       "category": "politics",
       "tags": [
         "politics"
@@ -915,7 +857,7 @@
       "importance": 0.318
     },
     {
-      "id": "e21",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics"
@@ -930,26 +872,26 @@
         "jargon": 0
       },
       "source_names": [
-        "Politico Europe"
+        "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "Expect more frequent cyberattacks, warns minister after UK government hack",
+      "representative_title": "Mamdani makes strides on criminal justice efforts – after criticism from the left",
       "keywords": [
-        "thexpect",
-        "ton",
-        "in",
+        "the",
         "and",
-        "wasaid",
-        "more"
+        "tonewithis",
+        "in",
+        "mamdani",
+        "that"
       ],
       "article_ids": [
-        13
+        15
       ],
       "urls": [
-        "https://www.politico.eu/article/expect-more-frequent-cyberattacks-warns-minister-after-uk-government-hack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform"
       ],
       "titles": [
-        "Expect more frequent cyberattacks, warns minister after UK government hack"
+        "Mamdani makes strides on criminal justice efforts – after criticism from the left"
       ],
       "is_followup": true,
       "followup_of": {
@@ -959,52 +901,7 @@
       "importance": 0.318
     },
     {
-      "id": "e22",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor",
-      "keywords": [
-        "thelection",
-        "tofederaliberal",
-        "and",
-        "labor",
-        "for",
-        "thataylor"
-      ],
-      "article_ids": [
-        35
-      ],
-      "urls": [
-        "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor"
-      ],
-      "titles": [
-        "Angus Taylor urged to copy Victorian Liberal playbook to defeat federal Labor"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-11-29",
-        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e23",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics"
@@ -1028,11 +925,11 @@
         "tof",
         "inetanyahu",
         "andiscuss",
-        "talksaidifferences",
-        "withelection"
+        "talksaid",
+        "withelectiono"
       ],
       "article_ids": [
-        43
+        33
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
@@ -1048,7 +945,7 @@
       "importance": 0.318
     },
     {
-      "id": "e24",
+      "id": "e22",
       "category": "finance",
       "tags": [
         "finance",
@@ -1077,7 +974,7 @@
         "itstrategy"
       ],
       "article_ids": [
-        21
+        18
       ],
       "urls": [
         "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
@@ -1093,48 +990,7 @@
       "importance": 0.273
     },
     {
-      "id": "e25",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 19.2,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 1
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "3小时演出撬动72小时消费，北京冬日演艺经济火了！-中新网",
-      "keywords": [
-        "演出",
-        "北京",
-        "消费",
-        "演艺经",
-        "商圈",
-        "小时"
-      ],
-      "article_ids": [
-        33
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/11-29/10739725.shtml"
-      ],
-      "titles": [
-        "3小时演出撬动72小时消费，北京冬日演艺经济火了！-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e26",
+      "id": "e23",
       "category": "politics",
       "tags": [
         "politics"
@@ -1162,7 +1018,7 @@
         "and"
       ],
       "article_ids": [
-        22
+        19
       ],
       "urls": [
         "https://www.atlanticcouncil.org/blogs/ukrainealert/export-permits-are-not-enough-ukraine-needs-a-wartime-defense-sales-system/"
@@ -1178,46 +1034,7 @@
       "importance": 0.318
     },
     {
-      "id": "e27",
-      "category": "other",
-      "tags": [],
-      "score": 18.31,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实",
-      "keywords": [
-        "游戏",
-        "开发已达到工",
-        "工作室预定进",
-        "陶德称",
-        "上古卷轴",
-        "哨兵"
-      ],
-      "article_ids": [
-        44
-      ],
-      "urls": [
-        "https://www.ithome.com/1/034/244.htm"
-      ],
-      "titles": [
-        "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e28",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics"
@@ -1245,7 +1062,7 @@
         "所有"
       ],
       "article_ids": [
-        0
+        1
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86022"
@@ -1258,7 +1075,7 @@
       "importance": 0.0
     },
     {
-      "id": "e29",
+      "id": "e25",
       "category": "politics",
       "tags": [
         "politics"
@@ -1286,7 +1103,7 @@
         "美中友"
       ],
       "article_ids": [
-        37
+        28
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/11-29/10739757.shtml"
@@ -1299,7 +1116,7 @@
       "importance": 0.0
     },
     {
-      "id": "e30",
+      "id": "e26",
       "category": "politics",
       "tags": [
         "politics"
@@ -1327,7 +1144,7 @@
         "russiastalls"
       ],
       "article_ids": [
-        42
+        32
       ],
       "urls": [
         "https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-stalls-in-ukraine-putin-escalates-against-europe/"
@@ -1343,7 +1160,7 @@
       "importance": 0.318
     },
     {
-      "id": "e31",
+      "id": "e27",
       "category": "finance",
       "tags": [
         "finance"
@@ -1371,7 +1188,7 @@
         "is"
       ],
       "article_ids": [
-        6
+        5
       ],
       "urls": [
         "https://english.elpais.com/health/2026-11-29/the-luxury-of-longevity-clinics-living-better-and-perhaps-longer-if-you-can-afford-it.html"
@@ -1387,7 +1204,7 @@
       "importance": 0.273
     },
     {
-      "id": "e32",
+      "id": "e28",
       "category": "finance",
       "tags": [
         "finance",
@@ -1416,7 +1233,7 @@
         "itower"
       ],
       "article_ids": [
-        45
+        34
       ],
       "urls": [
         "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds"
@@ -1432,48 +1249,49 @@
       "importance": 0.273
     },
     {
-      "id": "e33",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 17.91,
-      "source_tier": "cn",
+      "id": "e29",
+      "category": "other",
+      "tags": [],
+      "score": 17.54,
+      "source_tier": "core",
       "hard_news": 0.78,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 3,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "中新网-财经"
+        "BBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "中俄经贸往来升温 专家建议延伸产业链合作-中新网",
+      "representative_title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
       "keywords": [
-        "中国",
-        "俄罗斯市",
-        "中俄经贸往来升",
-        "市场",
-        "合作",
-        "产业链合"
+        "her",
+        "ton",
+        "in",
+        "anduring",
+        "catherine",
+        "children"
       ],
       "article_ids": [
-        3
+        0
       ],
       "urls": [
-        "https://www.chinanews.com.cn/cj/2026/11-29/10739763.shtml"
+        "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss"
       ],
       "titles": [
-        "中俄经贸往来升温 专家建议延伸产业链合作-中新网"
+        "Catherine wipes away tears listening to her children's messages during mountain challenge"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.219
     },
     {
-      "id": "e34",
+      "id": "e30",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1499,7 +1317,7 @@
         "监禁"
       ],
       "article_ids": [
-        28
+        25
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml"
@@ -1512,7 +1330,7 @@
       "importance": 0.0
     },
     {
-      "id": "e35",
+      "id": "e31",
       "category": "other",
       "tags": [],
       "score": 16.7,
@@ -1538,7 +1356,7 @@
         "myou"
       ],
       "article_ids": [
-        27
+        24
       ],
       "urls": [
         "https://english.elpais.com/culture/2026-11-29/christine-baranski-i-have-one-piece-of-advice-for-women-dont-apologize.html"
@@ -1554,51 +1372,7 @@
       "importance": 0.219
     },
     {
-      "id": "e36",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 15.72,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 2
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "“人工智能+” 战略：一道加法题，云南怎么做？-中新网",
-      "keywords": [
-        "云南怎",
-        "智能",
-        "人工智算",
-        "算力",
-        "产业",
-        "绿电"
-      ],
-      "article_ids": [
-        38
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml"
-      ],
-      "titles": [
-        "“人工智能+” 战略：一道加法题，云南怎么做？-中新网"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-11-26",
-        "title": "专家学者齐聚广州共探人工智能与硬科技产业协同-中新网"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e37",
+      "id": "e32",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -1624,7 +1398,7 @@
         "运行的"
       ],
       "article_ids": [
-        25
+        22
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86021"
