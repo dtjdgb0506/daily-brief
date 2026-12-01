@@ -1,0 +1,2551 @@
+{
+  "generated_at": "2026-12-02T06:58:20",
+  "run_date": "2026-12-02",
+  "window_hours": 24,
+  "content_day": "2026-12-01",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-01 当天：68/81 篇）",
+  "article_total": 68,
+  "event_total": 58,
+  "selected": [
+    "e1",
+    "e6",
+    "e13",
+    "e20",
+    "e23"
+  ],
+  "followup": "e12",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 33.07,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
+      "keywords": [
+        "美国家安",
+        "英伟达",
+        "芯片",
+        "公司",
+        "中国的",
+        "安全"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.ithome.com/1/035/371.htm"
+      ],
+      "titles": [
+        "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 31.19,
+      "source_tier": "analysis",
+      "hard_news": 1.08,
+      "article_count": 2,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Foreign Policy"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Melania Trump's Ukraine Ceasefire Was a Trap by RussiaSearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky",
+      "keywords": [
+        "the",
+        "tofromelaniare",
+        "in",
+        "and",
+        "ukraine",
+        "withospital"
+      ],
+      "article_ids": [
+        26,
+        60
+      ],
+      "urls": [
+        "https://foreignpolicy.com/2026/12/01/melania-trump-russia-ukraine-war-diplomacy-cease-fire/",
+        "https://foreignpolicy.com/2026/12/01/ukraine-women-birth-winter-war/"
+      ],
+      "titles": [
+        "Melania Trump's Ukraine Ceasefire Was a Trap by RussiaSearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky",
+        "Giving Birth in Ukraine During Winter Has Become a DisasterSearch IconShare iconCopy Link iconEmail iconFacebook iconBlu"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "U.N. says Israel may have committed crimes against humanity in Lebanon",
+      "keywords": [
+        "the",
+        "and",
+        "in",
+        "israelebanon",
+        "of",
+        "to"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+      ],
+      "titles": [
+        "U.N. says Israel may have committed crimes against humanity in Lebanon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+      "keywords": [
+        "the",
+        "ofor",
+        "inativity",
+        "and",
+        "ton",
+        "church"
+      ],
+      "article_ids": [
+        56
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+      ],
+      "titles": [
+        "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 27.69,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Earth just spent a full week above 2° C of warming for the first time",
+      "keywords": [
+        "thel",
+        "toforecord",
+        "init",
+        "and",
+        "global",
+        "temperaturesaid."
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
+      ],
+      "titles": [
+        "Earth just spent a full week above 2° C of warming for the first time"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e6",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 27.22,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Google 宣布扩大短信验证以解锁被封禁的账号",
+      "keywords": [
+        "google",
+        "封禁的账",
+        "账号",
+        "宣布扩",
+        "扩大短",
+        "短信验证以解锁被"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86043"
+      ],
+      "titles": [
+        "Google 宣布扩大短信验证以解锁被封禁的账号"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 27.19,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Spain's vote-winner Feijóo vows to govern but not cling to power at all costs",
+      "keywords": [
+        "thelection",
+        "tofeij",
+        "and",
+        "inot",
+        "on",
+        "spain"
+      ],
+      "article_ids": [
+        1,
+        52
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+        "https://www.theguardian.com/world/2026/dec/01/feijoo-speech-spain-election-peoples-party-vox"
+      ],
+      "titles": [
+        "Spain's vote-winner Feijóo vows to govern but not cling to power at all costs",
+        "Feijóo omits mention of Vox as he vows to govern for all Spaniards"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e8",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 27.19,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Up First briefing: Schumer and Van Hollen; Jensen Huang; FAA; SCOTUS",
+      "keywords": [
+        "the",
+        "tofor",
+        "and",
+        "huang",
+        "invidiare",
+        "on"
+      ],
+      "article_ids": [
+        27,
+        53
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+        "https://english.elpais.com/usa/2026-12-01/jensen-huang-tells-congress-he-never-believed-alice-huang-was-a-spy.html"
+      ],
+      "titles": [
+        "Up First briefing: Schumer and Van Hollen; Jensen Huang; FAA; SCOTUS",
+        "Jensen Huang tells Congress he never believed Alice Huang was ‘a spy’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e9",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 27.19,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World",
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+      "keywords": [
+        "the",
+        "inorthis",
+        "tofor",
+        "kim",
+        "and",
+        "on"
+      ],
+      "article_ids": [
+        50,
+        62
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+        "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+      ],
+      "titles": [
+        "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+        "North Korea-China: Xi hosts Kim Jong Un in historic state visit"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e10",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese",
+      "keywords": [
+        "the",
+        "ton",
+        "and",
+        "laboreally",
+        "in",
+        "mpsomething"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/dec/02/a-gas-tax-is-something-i-really-support-cracks-appear-in-federal-labor-as-mps-call-for-bold-action-from-albanese"
+      ],
+      "titles": [
+        "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.95,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Anthropic finds vulnerable cryptography standards, but pose no threat",
+      "keywords": [
+        "the",
+        "tofor",
+        "and",
+        "ino",
+        "said",
+        "quantumudie"
+      ],
+      "article_ids": [
+        64
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+      ],
+      "titles": [
+        "Anthropic finds vulnerable cryptography standards, but pose no threat"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.61,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Raising the stakes for enterprise networks with AI modernization",
+      "keywords": [
+        "thenterprise",
+        "andatare",
+        "ais",
+        "toforeportechnology",
+        "with",
+        "by"
+      ],
+      "article_ids": [
+        40,
+        46
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+        "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+      ],
+      "titles": [
+        "Raising the stakes for enterprise networks with AI modernization",
+        "Securing the enterprise with AI detection and response"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.492
+    },
+    {
+      "id": "e13",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.32,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "俄方宣布驱逐丹麦驻俄国防武官-中新网",
+      "keywords": [
+        "丹麦驻俄国",
+        "国防武官",
+        "俄方宣",
+        "驱逐丹",
+        "外交部",
+        "宣布驱"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-01/10740970.shtml"
+      ],
+      "titles": [
+        "俄方宣布驱逐丹麦驻俄国防武官-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "keywords": [
+        "the",
+        "oforeplicants",
+        "blade",
+        "runner",
+        "and",
+        "ito"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/"
+      ],
+      "titles": [
+        "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Pure raises $12.5 million to build a modern market for precious metals",
+      "keywords": [
+        "the",
+        "tof",
+        "for",
+        "and",
+        "pure",
+        "is"
+      ],
+      "article_ids": [
+        65
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"
+      ],
+      "titles": [
+        "Pure raises $12.5 million to build a modern market for precious metals"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russian strikes kill at least 5 in Kyiv",
+      "keywords": [
+        "the",
+        "andnipro",
+        "in",
+        "kyiv",
+        "ato",
+        "of"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.politico.eu/article/russia-strikes-kill-at-least-5-kyiv-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Russian strikes kill at least 5 in Kyiv"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e17",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ford to end vehicle production in Germany, take $2.2B in charges",
+      "keywords": [
+        "thend",
+        "in",
+        "tof",
+        "and",
+        "said",
+        "vehicle"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+      ],
+      "titles": [
+        "Ford to end vehicle production in Germany, take $2.2B in charges"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e18",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 24.34,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Prada rebrands as 1913 Group after Versace acquisitionStock Chart Icon",
+      "keywords": [
+        "the",
+        "groupradas",
+        "iname",
+        "versace",
+        "of",
+        "and"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html"
+      ],
+      "titles": [
+        "Prada rebrands as 1913 Group after Versace acquisitionStock Chart Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e19",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China restricts exports of humanoid robots",
+      "keywords": [
+        "thexports",
+        "and",
+        "oforestricts",
+        "robots",
+        "humanoid",
+        "ton"
+      ],
+      "article_ids": [
+        67
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+      ],
+      "titles": [
+        "China restricts exports of humanoid robots"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e20",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱",
+      "keywords": [
+        "座舱",
+        "nevo",
+        "概念车全",
+        "长安启源",
+        "方向盘",
+        "未来座"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.ithome.com/1/035/374.htm"
+      ],
+      "titles": [
+        "长安启源 NEVO X 概念车全球首秀：可折叠方向盘 + 无 B 柱，聚焦 L4 级未来座舱"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e21",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 23.24,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Saxo's 2027 'outrageous' predictions: S&P 500 bear market, AI-driven inflation shock",
+      "keywords": [
+        "the",
+        "tofor",
+        "and",
+        "inot",
+        "on",
+        "they"
+      ],
+      "article_ids": [
+        61
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html"
+      ],
+      "titles": [
+        "Saxo's 2027 'outrageous' predictions: S&P 500 bear market, AI-driven inflation shock"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e22",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Canadian government detects suspected AI-assisted cyberattack",
+      "keywords": [
+        "the",
+        "andetectsuspectedetected",
+        "governmentof",
+        "said",
+        "canadianot",
+        "thatools"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+      ],
+      "titles": [
+        "Canadian government detects suspected AI-assisted cyberattack"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "At least 9 killed in Ukraine as Russia downs near-record number of drones"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e23",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 22.64,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "国际刑警组织全体大会一致通过设“银色通报” 助全球追踪犯罪资产-中新网",
+      "keywords": [
+        "犯罪资",
+        "组织全",
+        "通报",
+        "资产",
+        "国际刑警组",
+        "银色通"
+      ],
+      "article_ids": [
+        55
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-01/10740942.shtml"
+      ],
+      "titles": [
+        "国际刑警组织全体大会一致通过设“银色通报” 助全球追踪犯罪资产-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.27,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "泰国内阁批准延长对最不发达国家免税待遇6年-中新网",
+      "keywords": [
+        "泰国家免",
+        "延长对最",
+        "最不发达国内",
+        "计划",
+        "商品",
+        "内阁批"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-01/10741013.shtml"
+      ],
+      "titles": [
+        "泰国内阁批准延长对最不发达国家免税待遇6年-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e25",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Threads now lets users propose and vote on new communities, adds recommendations",
+      "keywords": [
+        "the",
+        "tonow",
+        "and",
+        "communities",
+        "threads",
+        "willets"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"
+      ],
+      "titles": [
+        "Threads now lets users propose and vote on new communities, adds recommendations"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Huang defends China chip strategy, denies national security violations",
+      "keywords": [
+        "the",
+        "tofor",
+        "huang",
+        "andenies",
+        "chinai",
+        "that"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+      ],
+      "titles": [
+        "Huang defends China chip strategy, denies national security violations"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e27",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "keywords": [
+        "the",
+        "andepartmentsecurity",
+        "governmenton",
+        "ofollowing",
+        "in",
+        "thatake"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+      ],
+      "titles": [
+        "Canada may take some public services offline following AI-powered hacks on government departments"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Rodrigo Duterte's defence dismiss death squad accusations as 'folklore' at ex-Philippine president's murder trial",
+      "keywords": [
+        "the",
+        "oforodrigo",
+        "inot",
+        "duterte",
+        "andeathe",
+        "ton"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Rodrigo Duterte's defence dismiss death squad accusations as 'folklore' at ex-Philippine president's murder trial"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russia strikes key Ukrainian bridge in major daytime attack",
+      "keywords": [
+        "the",
+        "in",
+        "ofive",
+        "on",
+        "to",
+        "andaytime"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Russia strikes key Ukrainian bridge in major daytime attack"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e30",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Congo rebels pause southern advance towards strategic city after key gains",
+      "keywords": [
+        "the",
+        "ofor",
+        "rebelsaid",
+        "ton",
+        "and",
+        "in"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains"
+      ],
+      "titles": [
+        "Congo rebels pause southern advance towards strategic city after key gains"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e31",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.26,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
+      "keywords": [
+        "日本最大电",
+        "电力企",
+        "企业",
+        "数据被窃",
+        "jera",
+        "黑客攻"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://www.ithome.com/1/035/372.htm"
+      ],
+      "titles": [
+        "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e32",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "If You Only Read One Book About Shitty Men, Make It This",
+      "keywords": [
+        "the",
+        "and",
+        "oforonson",
+        "he",
+        "waso",
+        "to"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/"
+      ],
+      "titles": [
+        "If You Only Read One Book About Shitty Men, Make It This"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e33",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Building the next cognitive network",
+      "keywords": [
+        "the",
+        "and",
+        "tofor",
+        "asystemsays",
+        "are",
+        "agents"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+      ],
+      "titles": [
+        "Building the next cognitive network"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e34",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "为什么大家不爱发朋友圈了 教授：好友增多后人们发动态时更谨慎--快科技--科技改变未来",
+      "keywords": [
+        "朋友圈了",
+        "好友",
+        "科技",
+        "微信",
+        "分享",
+        "快科"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1170/1170086.htm"
+      ],
+      "titles": [
+        "为什么大家不爱发朋友圈了 教授：好友增多后人们发动态时更谨慎--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e35",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Fears About AI Cannot Be Ignored by Dambisa Moyo",
+      "keywords": [
+        "the",
+        "aignoredambisand",
+        "be",
+        "fearshare",
+        "aboutoforegister",
+        "cannothat"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/ai-firms-must-earn-public-trust-by-addressing-legitimate-fears-about-its-consequences-by-dambisa-moyo-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Fears About AI Cannot Be Ignored by Dambisa Moyo"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e36",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Could New Tensions Between China and the US Destabilize Asia’s AI Buildout?",
+      "keywords": [
+        "thexportighter",
+        "and",
+        "tofirms",
+        "ainewith",
+        "that",
+        "u.s."
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/could-new-tensions-between-china-and-the-us-destabilize-asias-ai-buildout/"
+      ],
+      "titles": [
+        "Could New Tensions Between China and the US Destabilize Asia’s AI Buildout?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e37",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "NATO's new Arctic force drills with Finnish troops for first time",
+      "keywords": [
+        "the",
+        "toforussia",
+        "force",
+        "inato",
+        "with",
+        "troopsweden"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/natos-new-arctic-force-drills-with-finnish-troops-for-first-time"
+      ],
+      "titles": [
+        "NATO's new Arctic force drills with Finnish troops for first time"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e38",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Estonia closes Russia road border, says other countries could follow",
+      "keywords": [
+        "thestoniat",
+        "borderussian",
+        "and",
+        "ofollow",
+        "on",
+        "in"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+      ],
+      "titles": [
+        "Estonia closes Russia road border, says other countries could follow"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e39",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet",
+      "keywords": [
+        "tofleethat",
+        "the",
+        "andisrupt",
+        "shadowestern",
+        "russiallieship",
+        "more"
+      ],
+      "article_ids": [
+        63
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/western-allies-to-weigh-more-ship-boardings-to-disrupt-russias-shadow-fleet"
+      ],
+      "titles": [
+        "Western allies to weigh more ship boardings to disrupt Russia’s shadow fleet"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e40",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI内容生态大会：在浙江温州龙湾看见“人”的作用-中新网",
+      "keywords": [
+        "创作者",
+        "温州",
+        "内容生",
+        "ai",
+        "生态大",
+        "创意"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-01/10741027.shtml"
+      ],
+      "titles": [
+        "AI内容生态大会：在浙江温州龙湾看见“人”的作用-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e41",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ukrainians adapt to Russian attacks on railway system",
+      "keywords": [
+        "the",
+        "tof",
+        "ino",
+        "on",
+        "train",
+        "we"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system"
+      ],
+      "titles": [
+        "Ukrainians adapt to Russian attacks on railway system"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e42",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ibrahim Traoré': Why content creators are visiting Burkina Faso",
+      "keywords": [
+        "the",
+        "ofromenafam",
+        "in",
+        "ton",
+        "burkinand",
+        "has"
+      ],
+      "article_ids": [
+        59
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Ibrahim Traoré': Why content creators are visiting Burkina Faso"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "Nvidia’s Liability Problem Isn’t Going Away by Luigi Zingales"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e43",
+      "category": "other",
+      "tags": [],
+      "score": 19.18,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "猛禽能猎杀重达 20 公斤的成年狒狒",
+      "keywords": [
+        "狒狒",
+        "猛禽能猎杀重达",
+        "公斤的成",
+        "成年狒",
+        "体重",
+        "所有"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86044"
+      ],
+      "titles": [
+        "猛禽能猎杀重达 20 公斤的成年狒狒"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e44",
+      "category": "other",
+      "tags": [],
+      "score": 19.18,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "曾靠不限速走红 123云盘发公告：用户不再默认获得免费下载流量--快科技--科技改变未来",
+      "keywords": [
+        "用户",
+        "云盘发",
+        "免费用",
+        "科技",
+        "下载流量",
+        "快科"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1170/1170085.htm"
+      ],
+      "titles": [
+        "曾靠不限速走红 123云盘发公告：用户不再默认获得免费下载流量--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e45",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.12,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "普京：俄近期首要任务是启动新一轮投资周期-中新网",
+      "keywords": [
+        "投资周期首",
+        "普京",
+        "新一轮投",
+        "近期",
+        "首要任务是启",
+        "启动新"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-01/10741033.shtml"
+      ],
+      "titles": [
+        "普京：俄近期首要任务是启动新一轮投资周期-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e46",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "后 AI 时代，创造力即生产力",
+      "keywords": [
+        "打印机器",
+        "设计师",
+        "拓竹",
+        "p3c",
+        "创造",
+        "需要"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.ifanr.com/1697035?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "后 AI 时代，创造力即生产力"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-26",
+        "title": "拓竹 P3C 发布：国补后 6374 元起，下一代 3D 打印机开始卷性价比"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e47",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
+      "keywords": [
+        "创作",
+        "libtv",
+        "画布",
+        "就能",
+        "手机",
+        "节点"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e48",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」",
+      "keywords": [
+        "机器人的工",
+        "技能够",
+        "逐际动力",
+        "价值",
+        "需要",
+        "生产线"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.ifanr.com/1696879?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "逐际动力提出机器人岗位价值的衡量标准，开始回答「一台机器人，究竟值多少钱？」"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e49",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？",
+      "keywords": [
+        "系统",
+        "ai",
+        "应用户",
+        "鸿蒙",
+        "开发者",
+        "直接"
+      ],
+      "article_ids": [
+        54
+      ],
+      "urls": [
+        "https://www.ifanr.com/1696832?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "告别读屏「外挂」与按次烧算力，把 AI 塞进操作系统之后发生了什么？"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e50",
+      "category": "other",
+      "tags": [],
+      "score": 18.37,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "El Nino-fuelled storm begins soaking Los Angeles",
+      "keywords": [
+        "thel",
+        "of",
+        "tonino-fuelled",
+        "andecaliforniasoaking",
+        "angelestorm",
+        "losaid"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/united-states/el-nino-fuelled-storm-begins-soaking-los-angeles"
+      ],
+      "titles": [
+        "El Nino-fuelled storm begins soaking Los Angeles"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e51",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.35,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Is accountability coming for Trump administration's war on science?",
+      "keywords": [
+        "the",
+        "in",
+        "and",
+        "thatofor",
+        "been",
+        "science"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/"
+      ],
+      "titles": [
+        "Is accountability coming for Trump administration's war on science?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e52",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来",
+      "keywords": [
+        "科技",
+        "日本璃",
+        "格斗女",
+        "家暴男",
+        "男友被无",
+        "璃奈"
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1170/1170088.htm"
+      ],
+      "titles": [
+        "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e53",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Australia, Solomon Islands Sign New Security Treaty",
+      "keywords": [
+        "the",
+        "and",
+        "security",
+        "tofor",
+        "solomonewill",
+        "islands"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/australia-solomon-islands-sign-new-security-treaty/"
+      ],
+      "titles": [
+        "Australia, Solomon Islands Sign New Security Treaty"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e54",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Spanish Foreign Policy After Sánchez by Ana Palacio",
+      "keywords": [
+        "spanish",
+        "foreignchez",
+        "afteregister",
+        "the",
+        "policy",
+        "ofoundations"
+      ],
+      "article_ids": [
+        58
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/new-spanish-government-must-recalibrate-foreign-policy-by-ana-palacio-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Spanish Foreign Policy After Sánchez by Ana Palacio"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e55",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 18.08,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 1
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "广电总局部署微短剧专项治理，切实解决低俗化等问题",
+      "keywords": [
+        "短剧",
+        "微短",
+        "治理",
+        "内容",
+        "低俗",
+        "管理"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15397054.html"
+      ],
+      "titles": [
+        "广电总局部署微短剧专项治理，切实解决低俗化等问题"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e56",
+      "category": "other",
+      "tags": [],
+      "score": 16.6,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "keywords": [
+        "anduon",
+        "the",
+        "yeohereplicant",
+        "tofor",
+        "schaferunner",
+        "blade"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/"
+      ],
+      "titles": [
+        "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e57",
+      "category": "other",
+      "tags": [],
+      "score": 16.46,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "室内环境富含微塑料和纳米塑料",
+      "keywords": [
+        "塑料和纳米塑",
+        "微塑",
+        "室内环境富含微",
+        "灰尘样本",
+        "所有",
+        "的微"
+      ],
+      "article_ids": [
+        57
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86045"
+      ],
+      "titles": [
+        "室内环境富含微塑料和纳米塑料"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e58",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 14.94,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 3
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "全国首票进境保税维修直升机成品内销业务落地苏州-中新网",
+      "keywords": [
+        "维修直",
+        "苏州",
+        "保税维",
+        "直升机成",
+        "落地苏",
+        "业务落"
+      ],
+      "article_ids": [
+        66
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-01/10741017.shtml"
+      ],
+      "titles": [
+        "全国首票进境保税维修直升机成品内销业务落地苏州-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
