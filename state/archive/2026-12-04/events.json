@@ -1,0 +1,2899 @@
+{
+  "generated_at": "2026-12-04T05:55:08",
+  "run_date": "2026-12-04",
+  "window_hours": 24,
+  "content_day": "2026-12-03",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-03 当天：75/86 篇）",
+  "article_total": 75,
+  "event_total": 66,
+  "selected": [
+    "e16",
+    "e17",
+    "e18",
+    "e35",
+    "e53"
+  ],
+  "followup": "e22",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 49.55,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 4,
+      "source_count": 4,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World",
+        "Project Syndicate",
+        "SCMP",
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "keywords": [
+        "tofor",
+        "the",
+        "and",
+        "huang",
+        "invidiastatesecurity",
+        "on"
+      ],
+      "article_ids": [
+        0,
+        29,
+        36,
+        56
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+        "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
+        "https://www.project-syndicate.org/commentary/trump-role-in-jensen-huang-reinstatement-show-dangers-of-politicizing-business-by-anne-o-krueger-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+        "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
+      ],
+      "titles": [
+        "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+        "US senators attack Jensen Huang as he responds to questions on security risks, affairs",
+        "Trump’s Hostile Takeover of Corporate America by Anne O. Krueger",
+        "Up First briefing: AR-15; FAA's Sean Duffy; Jensen Huang; Nolan Wells"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.575
+    },
+    {
+      "id": "e2",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 33.26,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Tech companies issue urgent call for advanced security over AI threat",
+      "keywords": [
+        "thencryption",
+        "tofor",
+        "ain",
+        "thatechad",
+        "and",
+        "security"
+      ],
+      "article_ids": [
+        68
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Tech companies issue urgent call for advanced security over AI threat"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 31.75,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Governments, central banks push for encryption upgrade plans as AI risks mount",
+      "keywords": [
+        "thencryptionational",
+        "toforisks",
+        "and",
+        "ain",
+        "that",
+        "with"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/governments-central-banks-push-for-encryption-upgrade-plans-as-ai-risks-mount"
+      ],
+      "titles": [
+        "Governments, central banks push for encryption upgrade plans as AI risks mount"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e4",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 31.75,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "British police fly to Grenada to investigate suspicious death of UK national",
+      "keywords": [
+        "ton",
+        "the",
+        "in",
+        "grenadandeathis",
+        "wasuspicious",
+        "police"
+      ],
+      "article_ids": [
+        58
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national"
+      ],
+      "titles": [
+        "British police fly to Grenada to investigate suspicious death of UK national"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e5",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 29.26,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "'Crazy' November record heat hit levels not expected until the 2030s",
+      "keywords": [
+        "thelevels",
+        "tofahrenheithat",
+        "andegreescientists",
+        "climate",
+        "forecordegree",
+        "november"
+      ],
+      "article_ids": [
+        60
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+      ],
+      "titles": [
+        "'Crazy' November record heat hit levels not expected until the 2030s"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e6",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 28.62,
+      "source_tier": "tech",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ford issues massive recall after exhaust leaks kill two",
+      "keywords": [
+        "thexhausthatwof",
+        "ford",
+        "and",
+        "in",
+        "afterecalleaks",
+        "withe"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/"
+      ],
+      "titles": [
+        "Ford issues massive recall after exhaust leaks kill two"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
+      "keywords": [
+        "the",
+        "nuclear",
+        "tofor",
+        "treaty",
+        "andespite",
+        "on"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise"
+      ],
+      "titles": [
+        "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e8",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "EU Parliament’s centrists turn to Commission to prevent coalition rifts, draft deal shows",
+      "keywords": [
+        "theuropean",
+        "tofrom",
+        "andrafthree",
+        "in",
+        "with",
+        "parliamenthat"
+      ],
+      "article_ids": [
+        64
+      ],
+      "urls": [
+        "https://www.politico.eu/article/eu-parliament-centrists-coalition-rift-epp-commission-draft-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "EU Parliament’s centrists turn to Commission to prevent coalition rifts, draft deal shows"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "At least 9 killed in Ukraine as Russia downs near-record number of drones"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 26.43,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
+      "keywords": [
+        "mattress",
+        "and",
+        "the",
+        "withelix",
+        "for",
+        "offoamattresses"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/"
+      ],
+      "titles": [
+        "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "keywords": [
+        "the",
+        "amd",
+        "ofor",
+        "ryzenewithas",
+        "inone",
+        "and"
+      ],
+      "article_ids": [
+        50
+      ],
+      "urls": [
+        "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/"
+      ],
+      "titles": [
+        "AMD gives Ryzen 8000 lineup a second run with 7 new variants"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e11",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 25.17,
+      "source_tier": "analysis",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China’s Expanding Counter-Sanctions Regime Is Blunting US Economic Power",
+      "keywords": [
+        "theconomiccp",
+        "ofirmstate",
+        "ton",
+        "and",
+        "in",
+        "u.s."
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/chinas-expanding-counter-sanctions-regime-is-blunting-us-economic-power/"
+      ],
+      "titles": [
+        "China’s Expanding Counter-Sanctions Regime Is Blunting US Economic Power"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e12",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "US-backed Gaza peacekeeping force to deploy in 60 days",
+      "keywords": [
+        "the",
+        "toforce",
+        "andeploy",
+        "gazasaid",
+        "in",
+        "hamas"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says"
+      ],
+      "titles": [
+        "US-backed Gaza peacekeeping force to deploy in 60 days"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 24.77,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Anthropic, Microsoft and others urge post-quantum encryption pushStock Chart Icon",
+      "keywords": [
+        "tonothisystems",
+        "thencryptiono",
+        "ando",
+        "in",
+        "anthropicloudflare",
+        "post-quantumicrosofthat"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+      ],
+      "titles": [
+        "Anthropic, Microsoft and others urge post-quantum encryption pushStock Chart Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "France’s Lescure says Europe ‘can win’ AI race, rebuking Bessent",
+      "keywords": [
+        "theuropeuropean",
+        "in",
+        "ais",
+        "ton",
+        "we",
+        "and"
+      ],
+      "article_ids": [
+        71
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html"
+      ],
+      "titles": [
+        "France’s Lescure says Europe ‘can win’ AI race, rebuking Bessent"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
+      "keywords": [
+        "绿联云官宣",
+        "鸿蒙生",
+        "支持",
+        "应用户",
+        "生态",
+        "文件"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.ithome.com/1/036/668.htm"
+      ],
+      "titles": [
+        "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-03",
+        "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "如何让“AI时代”成为“人的时代”？2026 S大会寻找“解法”-中新网",
+      "keywords": [
+        "时代",
+        "大会价",
+        "ai",
+        "社会寻找",
+        "价值",
+        "如何让"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml"
+      ],
+      "titles": [
+        "如何让“AI时代”成为“人的时代”？2026 S大会寻找“解法”-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
+      "keywords": [
+        "arc",
+        "pro",
+        "b65",
+        "英特尔发布",
+        "super",
+        "显卡"
+      ],
+      "article_ids": [
+        69
+      ],
+      "urls": [
+        "https://www.ithome.com/1/036/669.htm"
+      ],
+      "titles": [
+        "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+      "keywords": [
+        "发射合",
+        "亚马逊与",
+        "合同",
+        "次发表",
+        "签订",
+        "blue"
+      ],
+      "article_ids": [
+        74
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86068"
+      ],
+      "titles": [
+        "亚马逊与 Blue Origin 签订 120 次发射合同"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e19",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.89,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+      "keywords": [
+        "密码学",
+        "量子计",
+        "安全",
+        "美国家",
+        "研究",
+        "计算法"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-02",
+        "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e20",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI, quantum computing and encryption security explained",
+      "keywords": [
+        "thencryptionsa",
+        "tofor",
+        "and",
+        "thatech",
+        "isecurity",
+        "in"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"
+      ],
+      "titles": [
+        "AI, quantum computing and encryption security explained"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e21",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 22.8,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+      "keywords": [
+        "m4",
+        "模型",
+        "minimax",
+        "直接",
+        "代码",
+        "工作"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "新王 MiniMax M4 突袭！3T，谁说国模掉队了？"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e22",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.8,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里",
+      "keywords": [
+        "华为乾",
+        "乾崑",
+        "辅助驾驶月活用户占比",
+        "累计",
+        "里程",
+        "亿公里"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://www.ithome.com/1/036/657.htm"
+      ],
+      "titles": [
+        "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓"
+      },
+      "importance": 0.608
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.3,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
+      "keywords": [
+        "the",
+        "chinese",
+        "and",
+        "ofirms",
+        "toveretail",
+        "inigerian"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.14,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Why Yalta 2.0 Didn’t Happen by Joschka Fischer",
+      "keywords": [
+        "the",
+        "ofischer",
+        "yaltand",
+        "why",
+        "didn",
+        "happen"
+      ],
+      "article_ids": [
+        67
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/us-china-russia-shenzhen-yalta-2-wasnt-to-be-by-joschka-fischer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Why Yalta 2.0 Didn’t Happen by Joschka Fischer"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e25",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Spotify Wrapped highlights the gender gap in music: ‘Discrimination is reproduced in algorithms’",
+      "keywords": [
+        "the",
+        "in",
+        "ofor",
+        "and",
+        "ton",
+        "ispotify"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://english.elpais.com/culture/2026-12-03/spotify-wrapped-highlights-the-gender-gap-in-music-discrimination-is-reproduced-in-algorithms.html"
+      ],
+      "titles": [
+        "Spotify Wrapped highlights the gender gap in music: ‘Discrimination is reproduced in algorithms’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
+      "keywords": [
+        "the",
+        "tofor",
+        "andatacentres",
+        "copyrighthat",
+        "ait",
+        "is"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition"
+      ],
+      "titles": [
+        "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e27",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China proposes ‘emotions kill switch’ for robot companions",
+      "keywords": [
+        "themotions",
+        "in",
+        "and",
+        "roboton",
+        "oforobotswitch",
+        "chinas"
+      ],
+      "article_ids": [
+        59
+      ],
+      "urls": [
+        "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+      ],
+      "titles": [
+        "China proposes ‘emotions kill switch’ for robot companions"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e28",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+      "keywords": [
+        "the",
+        "tofor",
+        "andriver",
+        "ford",
+        "thathis",
+        "on"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/"
+      ],
+      "titles": [
+        "Cheaper, better, more efficient? Ford’s next hands-free assist."
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e29",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Dew's new web browser is an Arc alternative with AI agents",
+      "keywords": [
+        "the",
+        "tonew",
+        "andewith",
+        "browser",
+        "ais",
+        "can"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+      ],
+      "titles": [
+        "Dew's new web browser is an Arc alternative with AI agents"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e30",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "keywords": [
+        "the",
+        "andesignexthat",
+        "tof",
+        "automattican",
+        "ain",
+        "an"
+      ],
+      "article_ids": [
+        54
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+      ],
+      "titles": [
+        "Amid reorganization, Automattic buys an AI design tool for WordPress"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e31",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "keywords": [
+        "the",
+        "ofrydnes",
+        "inobel",
+        "committee",
+        "and",
+        "tonot"
+      ],
+      "article_ids": [
+        53
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Norway ousts Nobel Peace Prize chair in rare move"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e32",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russia urges diplomats to leave Kyiv after strikes hit embassy sites",
+      "keywords": [
+        "thembassy",
+        "ton",
+        "androne",
+        "in",
+        "ofrom",
+        "kyiv"
+      ],
+      "article_ids": [
+        62
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+      ],
+      "titles": [
+        "Russia urges diplomats to leave Kyiv after strikes hit embassy sites"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "‘Millions starving’ in Yemen’s north as funding shortfall and restrictions impact aid delivery"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e33",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "keywords": [
+        "the",
+        "andisplaced",
+        "in",
+        "toforain",
+        "gaza",
+        "on"
+      ],
+      "article_ids": [
+        73
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.91,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Defense One"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China’s recent space test adds to orbital weapon drumbeat",
+      "keywords": [
+        "the",
+        "space",
+        "tofor",
+        "thatest",
+        "weaponsaid",
+        "chinand"
+      ],
+      "article_ids": [
+        61
+      ],
+      "urls": [
+        "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/"
+      ],
+      "titles": [
+        "China’s recent space test adds to orbital weapon drumbeat"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e35",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 20.87,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "美股网络安全ETF涨幅扩大至8.5%",
+      "keywords": [
+        "美股网络安全",
+        "涨幅扩大至历",
+        "etf",
+        "汽车",
+        "评论",
+        "分享"
+      ],
+      "article_ids": [
+        66
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15406864.html"
+      ],
+      "titles": [
+        "美股网络安全ETF涨幅扩大至8.5%"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e36",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+      "keywords": [
+        "the",
+        "applayful",
+        "and",
+        "ofor",
+        "year",
+        "thatonot"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
+      ],
+      "titles": [
+        "Apple’s iPhone App of the Year is a playful camera app that shuns AI"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e37",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Rethinking governance for AI at scale",
+      "keywords": [
+        "aiscale",
+        "the",
+        "tof",
+        "by",
+        "governance",
+        "forethinking"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+      ],
+      "titles": [
+        "Rethinking governance for AI at scale"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e38",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "keywords": [
+        "tofor",
+        "the",
+        "is",
+        "and",
+        "thathis",
+        "in"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
+      ],
+      "titles": [
+        "That Dystopian AI Breakup Service Is Actually a Marketing Stunt"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e39",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Building for two complementary modes of AI work",
+      "keywords": [
+        "the",
+        "tofor",
+        "aishould",
+        "and",
+        "twor",
+        "an"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+      ],
+      "titles": [
+        "Building for two complementary modes of AI work"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e40",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "泰国女歌手遭醉汉当众咸猪手！直接飞踢对方脸部--快科技--科技改变未来",
+      "keywords": [
+        "科技",
+        "泰国女歌",
+        "歌手遭醉汉当众咸猪手",
+        "对方脸部",
+        "快科",
+        "qq"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1170/1170718.htm"
+      ],
+      "titles": [
+        "泰国女歌手遭醉汉当众咸猪手！直接飞踢对方脸部--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-28",
+        "title": "马斯克又放豪言！SpaceX未来市值或达128000000000000000000美元--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e41",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "War on the Rocks"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Money, Machines, and Malice: The AI Race Against Ourselves",
+      "keywords": [
+        "the",
+        "and",
+        "ain",
+        "race",
+        "money",
+        "machinesulmeyeryan"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/"
+      ],
+      "titles": [
+        "Money, Machines, and Malice: The AI Race Against Ourselves"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e42",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI Sovereignty Is an Illusion by Siyi Liu & Aleksei Turobov",
+      "keywords": [
+        "aisovereignty",
+        "the",
+        "anational",
+        "illusion",
+        "tofor",
+        "in"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/sovereign-ai-an-illusion-no-one-can-control-whole-supply-chain-by-siyi-liu-and-aleksei-turobov-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "AI Sovereignty Is an Illusion by Siyi Liu & Aleksei Turobov"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e43",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Employers Are Thinking About AI Wrong by Simon Johnson",
+      "keywords": [
+        "ais",
+        "themployersimon",
+        "aremployees",
+        "wrong",
+        "thinking",
+        "abouton"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/employers-should-hire-young-workers-to-innovate-with-ai-by-simon-johnson-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Employers Are Thinking About AI Wrong by Simon Johnson"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e44",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Foreign Policy"
+      ],
+      "freshness": 0.25,
+      "representative_title": "How U.S. and Chinese AI Labs Can Cooperate on SafetySearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky ic",
+      "keywords": [
+        "the",
+        "and",
+        "ain",
+        "tofor",
+        "chinese",
+        "on"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://foreignpolicy.com/2026/12/03/ai-safety-cooperation-china-us-labs/"
+      ],
+      "titles": [
+        "How U.S. and Chinese AI Labs Can Cooperate on SafetySearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky ic"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e45",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Three charged over Forgemasters security breach attempt",
+      "keywords": [
+        "tover",
+        "the",
+        "three",
+        "inationalst",
+        "chargedec",
+        "forgemastersecurity"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/uk-police-charge-three-british-nationals-with-trying-to-enter-defence-ministry-owned-steelworks"
+      ],
+      "titles": [
+        "Three charged over Forgemasters security breach attempt"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e46",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Lockheed Martin unveils cheaper long-range JASSM missile",
+      "keywords": [
+        "the",
+        "ofor",
+        "ton",
+        "missile",
+        "andefense",
+        "martin"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
+      ],
+      "titles": [
+        "Lockheed Martin unveils cheaper long-range JASSM missile"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Safeguards against Russian interference and cyberattack threats ahead of November 29 elections in Spain"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e47",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russia threatens Poland over proposal to shoot down missiles over Ukraine",
+      "keywords": [
+        "toverussiairspace",
+        "the",
+        "onatof",
+        "ukraine",
+        "polandown",
+        "proposal"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Russia threatens Poland over proposal to shoot down missiles over Ukraine"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "At least 9 killed in Ukraine as Russia downs near-record number of drones"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e48",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says",
+      "keywords": [
+        "the",
+        "in",
+        "tover",
+        "forecruitedec",
+        "mexicon",
+        "withad"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says"
+      ],
+      "titles": [
+        "Mexico in talks with Russia over citizens recruited for Ukraine war, president says"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e49",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Le Pen says she and Meloni ‘share the same vision’ for Europe ahead of rare meeting",
+      "keywords": [
+        "theuropeu",
+        "tofor",
+        "le",
+        "penot",
+        "she",
+        "and"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.politico.eu/article/we-share-the-same-vision-le-pen-makes-eyes-at-meloni/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Le Pen says she and Meloni ‘share the same vision’ for Europe ahead of rare meeting"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e50",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+      "keywords": [
+        "thexpansion",
+        "ofor",
+        "in",
+        "parliamentover",
+        "modindiandrawscrutiny",
+        "more"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+      ],
+      "titles": [
+        "India's parliament expansion draws scrutiny over gerrymandering, Modi gains"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e51",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统",
+      "keywords": [
+        "奔驰车型",
+        "系统",
+        "智能",
+        "车主",
+        "一套",
+        "中国"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e52",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "keywords": [
+        "oforussia-ukraine",
+        "tother",
+        "rubionator",
+        "the",
+        "war",
+        "marco"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+      ],
+      "titles": [
+        "Marco Rubio says Russia-Ukraine war could spill into other countries"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e53",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Présidentielle : comment les autorités se préparent face à la désinformation et aux cyberattaques",
+      "keywords": [
+        "den",
+        "laux",
+        "lese",
+        "let",
+        "desidentielle",
+        "pre"
+      ],
+      "article_ids": [
+        55
+      ],
+      "urls": [
+        "https://www.politico.eu/article/presidentielle-le-gouvernement-se-prepare-a-faire-face-a-la-desinformation-et-aux-ingerences-dans-la-campagne/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Présidentielle : comment les autorités se préparent face à la désinformation et aux cyberattaques"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e54",
+      "category": "other",
+      "tags": [],
+      "score": 19.18,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "水熊虫如何在无水条件下存活 30 年",
+      "keywords": [
+        "细胞",
+        "水熊虫如",
+        "状态",
+        "蛋白质",
+        "所有",
+        "如何在无水条"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86071"
+      ],
+      "titles": [
+        "水熊虫如何在无水条件下存活 30 年"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e55",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.09,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Pesticides From the EU Harming Workers in Asia",
+      "keywords": [
+        "theu",
+        "toforights",
+        "in",
+        "and",
+        "on",
+        "pesticideshould"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/pesticides-from-the-eu-harming-workers-in-asia/"
+      ],
+      "titles": [
+        "Pesticides From the EU Harming Workers in Asia"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e56",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.08,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Warren Buffett mourned as far more than a great investorZoom In IconZoom In IconZoom In IconZoom In IconZoom In IconZoom",
+      "keywords": [
+        "in",
+        "the",
+        "warren",
+        "and",
+        "buffetton",
+        "ofor"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
+      ],
+      "titles": [
+        "Warren Buffett mourned as far more than a great investorZoom In IconZoom In IconZoom In IconZoom In IconZoom In IconZoom"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e57",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+      "keywords": [
+        "微信完美",
+        "iphone",
+        "屏幕",
+        "duo",
+        "界面积",
+        "适配"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e58",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 18.35,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Farts Are Taking Over the Internet",
+      "keywords": [
+        "the",
+        "tofarthat",
+        "andollike",
+        "in",
+        "she",
+        "content"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.wired.com/story/farts-are-taking-over-the-internet/"
+      ],
+      "titles": [
+        "Farts Are Taking Over the Internet"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e59",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本民众集会反对政府“再军事化”动向-中新网",
+      "keywords": [
+        "集会参加者",
+        "日本民",
+        "反对政",
+        "政府",
+        "军事化",
+        "社会反"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-03/10742359.shtml"
+      ],
+      "titles": [
+        "日本民众集会反对政府“再军事化”动向-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e60",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "War on the Rocks"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.",
+      "keywords": [
+        "the",
+        "androne",
+        "tofor",
+        "thatrust",
+        "are",
+        "bureaucracyou"
+      ],
+      "article_ids": [
+        63
+      ],
+      "urls": [
+        "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously/"
+      ],
+      "titles": [
+        "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously."
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "A left-wing victory and other possible surprises in Spain’s election, according to the polls"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e61",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日媒：日本即将在北海道部署远程导弹-中新网",
+      "keywords": [
+        "日本即将",
+        "导弹",
+        "部署远",
+        "北海道部",
+        "远程导",
+        "驻屯地"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-03/10742343.shtml"
+      ],
+      "titles": [
+        "日媒：日本即将在北海道部署远程导弹-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e62",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "印尼总统普拉博沃再提打造“印尼的深圳”-中新网",
+      "keywords": [
+        "印尼的深",
+        "深圳",
+        "普拉博沃再提打",
+        "打造",
+        "中国",
+        "总统普"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-03/10742335.shtml"
+      ],
+      "titles": [
+        "印尼总统普拉博沃再提打造“印尼的深圳”-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e63",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.04,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Atlantic Council"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Will a million more satellites end astronomy’s golden age?",
+      "keywords": [
+        "thend",
+        "ofor",
+        "satellites",
+        "ton",
+        "and",
+        "in"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.atlanticcouncil.org/blogs/geotech-cues/will-a-million-more-satellites-end-astronomys-golden-age/"
+      ],
+      "titles": [
+        "Will a million more satellites end astronomy’s golden age?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-11-29",
+        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e64",
+      "category": "other",
+      "tags": [],
+      "score": 16.46,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "美国男性的睾酮水平过去十年略有上升",
+      "keywords": [
+        "男性的睾",
+        "水平过",
+        "睾酮水",
+        "过去十年略有上升",
+        "美国男",
+        "所有"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86069"
+      ],
+      "titles": [
+        "美国男性的睾酮水平过去十年略有上升"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e65",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 16.35,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "DARPA 测试轨道装配和制造",
+      "keywords": [
+        "制造",
+        "darpa",
+        "轨道装配和制",
+        "所有",
+        "测试轨",
+        "项目"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86070"
+      ],
+      "titles": [
+        "DARPA 测试轨道装配和制造"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e66",
+      "category": "other",
+      "tags": [],
+      "score": 15.75,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "英国提前迎来季节性流感潮 住院患者升至近年同期高位-中新网",
+      "keywords": [
+        "英国提",
+        "流感潮",
+        "住院患者升",
+        "提前迎来季",
+        "接种",
+        "季节性流"
+      ],
+      "article_ids": [
+        72
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-03/10742395.shtml"
+      ],
+      "titles": [
+        "英国提前迎来季节性流感潮 住院患者升至近年同期高位-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
