@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:55:08",
+  "generated_at": "2026-12-04T06:53:16",
   "run_date": "2026-12-04",
   "window_hours": 24,
   "content_day": "2026-12-03",
@@ -12,10 +12,12 @@
     "e17",
     "e18",
     "e35",
-    "e53"
+    "e50"
   ],
   "followup": "e22",
-  "warnings": [],
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
   "events": [
     {
       "id": "e1",
@@ -51,8 +53,8 @@
       ],
       "article_ids": [
         0,
-        29,
-        36,
+        30,
+        37,
         56
       ],
       "urls": [
@@ -324,7 +326,7 @@
         "on"
       ],
       "article_ids": [
-        41
+        42
       ],
       "urls": [
         "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise"
@@ -413,7 +415,7 @@
         "offoamattresses"
       ],
       "article_ids": [
-        45
+        46
       ],
       "urls": [
         "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/"
@@ -546,7 +548,7 @@
         "hamas"
       ],
       "article_ids": [
-        40
+        41
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/foreign-peacekeepers-to-deploy-to-gaza-within-60-days-commander-says"
@@ -591,7 +593,7 @@
         "post-quantumicrosofthat"
       ],
       "article_ids": [
-        24
+        25
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
@@ -723,7 +725,7 @@
         "如何让"
       ],
       "article_ids": [
-        20
+        21
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml"
@@ -891,7 +893,7 @@
         "in"
       ],
       "article_ids": [
-        21
+        22
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"
@@ -936,7 +938,7 @@
         "工作"
       ],
       "article_ids": [
-        15
+        16
       ],
       "urls": [
         "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -977,7 +979,7 @@
         "亿公里"
       ],
       "article_ids": [
-        16
+        17
       ],
       "urls": [
         "https://www.ithome.com/1/036/657.htm"
@@ -1021,7 +1023,7 @@
         "inigerian"
       ],
       "article_ids": [
-        38
+        39
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss"
@@ -1153,7 +1155,7 @@
         "is"
       ],
       "article_ids": [
-        27
+        28
       ],
       "urls": [
         "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition"
@@ -1287,7 +1289,7 @@
         "can"
       ],
       "article_ids": [
-        42
+        43
       ],
       "urls": [
         "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
@@ -1592,7 +1594,7 @@
         "thatonot"
       ],
       "article_ids": [
-        25
+        26
       ],
       "urls": [
         "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
@@ -1636,7 +1638,7 @@
         "forethinking"
       ],
       "article_ids": [
-        30
+        31
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
@@ -1681,7 +1683,7 @@
         "in"
       ],
       "article_ids": [
-        32
+        33
       ],
       "urls": [
         "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/"
@@ -1769,7 +1771,7 @@
         "qq"
       ],
       "article_ids": [
-        28
+        29
       ],
       "urls": [
         "https://news.mydrivers.com/1/1170/1170718.htm"
@@ -1901,7 +1903,7 @@
         "abouton"
       ],
       "article_ids": [
-        39
+        40
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/employers-should-hire-young-workers-to-innovate-with-ai-by-simon-johnson-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1918,50 +1920,6 @@
     },
     {
       "id": "e44",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.48,
-      "source_tier": "analysis",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Foreign Policy"
-      ],
-      "freshness": 0.25,
-      "representative_title": "How U.S. and Chinese AI Labs Can Cooperate on SafetySearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky ic",
-      "keywords": [
-        "the",
-        "and",
-        "ain",
-        "tofor",
-        "chinese",
-        "on"
-      ],
-      "article_ids": [
-        47
-      ],
-      "urls": [
-        "https://foreignpolicy.com/2026/12/03/ai-safety-cooperation-china-us-labs/"
-      ],
-      "titles": [
-        "How U.S. and Chinese AI Labs Can Cooperate on SafetySearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky ic"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-11-29",
-        "title": "Spanish PM candidate Feijóo visits Ceuta during election blackout day"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e45",
       "category": "politics",
       "tags": [
         "politics"
@@ -1989,7 +1947,7 @@
         "forgemastersecurity"
       ],
       "article_ids": [
-        22
+        23
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/uk-police-charge-three-british-nationals-with-trying-to-enter-defence-ministry-owned-steelworks"
@@ -2005,7 +1963,7 @@
       "importance": 0.318
     },
     {
-      "id": "e46",
+      "id": "e45",
       "category": "politics",
       "tags": [
         "politics"
@@ -2033,7 +1991,7 @@
         "martin"
       ],
       "article_ids": [
-        23
+        24
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html"
@@ -2049,7 +2007,7 @@
       "importance": 0.318
     },
     {
-      "id": "e47",
+      "id": "e46",
       "category": "politics",
       "tags": [
         "politics"
@@ -2077,7 +2035,7 @@
         "proposal"
       ],
       "article_ids": [
-        33
+        34
       ],
       "urls": [
         "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -2093,7 +2051,7 @@
       "importance": 0.318
     },
     {
-      "id": "e48",
+      "id": "e47",
       "category": "politics",
       "tags": [
         "politics"
@@ -2121,7 +2079,7 @@
         "withad"
       ],
       "article_ids": [
-        34
+        35
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/mexico-in-talks-with-russia-over-citizens-recruited-for-ukraine-war-president-says"
@@ -2137,7 +2095,7 @@
       "importance": 0.318
     },
     {
-      "id": "e49",
+      "id": "e48",
       "category": "politics",
       "tags": [
         "politics",
@@ -2166,7 +2124,7 @@
         "and"
       ],
       "article_ids": [
-        43
+        44
       ],
       "urls": [
         "https://www.politico.eu/article/we-share-the-same-vision-le-pen-makes-eyes-at-meloni/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -2182,7 +2140,7 @@
       "importance": 0.318
     },
     {
-      "id": "e50",
+      "id": "e49",
       "category": "politics",
       "tags": [
         "politics"
@@ -2210,7 +2168,7 @@
         "more"
       ],
       "article_ids": [
-        46
+        47
       ],
       "urls": [
         "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
@@ -2224,6 +2182,45 @@
         "title": "Explosion at school in eastern Afghanistan kills 10, wounds dozens"
       },
       "importance": 0.318
+    },
+    {
+      "id": "e50",
+      "category": "other",
+      "tags": [],
+      "score": 20.05,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "水熊虫如何在无水条件下存活 30 年",
+      "keywords": [
+        "细胞",
+        "水熊虫如",
+        "状态",
+        "蛋白质",
+        "所有",
+        "如何在无水条"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86071"
+      ],
+      "titles": [
+        "水熊虫如何在无水条件下存活 30 年"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
     },
     {
       "id": "e51",
@@ -2254,7 +2251,7 @@
         "中国"
       ],
       "article_ids": [
-        19
+        20
       ],
       "urls": [
         "https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2295,7 +2292,7 @@
         "marco"
       ],
       "article_ids": [
-        37
+        38
       ],
       "urls": [
         "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
@@ -2353,45 +2350,6 @@
     },
     {
       "id": "e54",
-      "category": "other",
-      "tags": [],
-      "score": 19.18,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Solidot"
-      ],
-      "freshness": 0.25,
-      "representative_title": "水熊虫如何在无水条件下存活 30 年",
-      "keywords": [
-        "细胞",
-        "水熊虫如",
-        "状态",
-        "蛋白质",
-        "所有",
-        "如何在无水条"
-      ],
-      "article_ids": [
-        49
-      ],
-      "urls": [
-        "https://www.solidot.org/story?sid=86071"
-      ],
-      "titles": [
-        "水熊虫如何在无水条件下存活 30 年"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e55",
       "category": "politics",
       "tags": [
         "politics",
@@ -2420,7 +2378,7 @@
         "pesticideshould"
       ],
       "article_ids": [
-        26
+        27
       ],
       "urls": [
         "https://thediplomat.com/2026/12/pesticides-from-the-eu-harming-workers-in-asia/"
@@ -2436,7 +2394,7 @@
       "importance": 0.318
     },
     {
-      "id": "e56",
+      "id": "e55",
       "category": "finance",
       "tags": [
         "finance"
@@ -2480,7 +2438,7 @@
       "importance": 0.273
     },
     {
-      "id": "e57",
+      "id": "e56",
       "category": "tech",
       "tags": [
         "tech"
@@ -2508,13 +2466,54 @@
         "适配"
       ],
       "article_ids": [
-        35
+        36
       ],
       "urls": [
         "https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign"
       ],
       "titles": [
         "刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e57",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 18.69,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 6,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "存储热潮迎拐点？NAND龙头喊话：勿过度关注现货跌价--快科技--科技改变未来",
+      "keywords": [
+        "nand",
+        "市场",
+        "现货价",
+        "价格克",
+        "存储",
+        "科技"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1170/1170717.htm"
+      ],
+      "titles": [
+        "存储热潮迎拐点？NAND龙头喊话：勿过度关注现货跌价--快科技--科技改变未来"
       ],
       "is_followup": false,
       "followup_of": null,
@@ -2550,7 +2549,7 @@
         "content"
       ],
       "article_ids": [
-        18
+        19
       ],
       "urls": [
         "https://www.wired.com/story/farts-are-taking-over-the-internet/"
@@ -2720,7 +2719,7 @@
         "总统普"
       ],
       "article_ids": [
-        44
+        45
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-03/10742335.shtml"
@@ -2799,8 +2798,8 @@
         "水平过",
         "睾酮水",
         "过去十年略有上升",
-        "美国男",
-        "所有"
+        "所有",
+        "美国男"
       ],
       "article_ids": [
         4
@@ -2844,7 +2843,7 @@
         "项目"
       ],
       "article_ids": [
-        17
+        18
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86070"
