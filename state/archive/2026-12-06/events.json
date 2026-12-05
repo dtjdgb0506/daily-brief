@@ -1,0 +1,2152 @@
+{
+  "generated_at": "2026-12-06T06:53:11",
+  "run_date": "2026-12-06",
+  "window_hours": 24,
+  "content_day": "2026-12-05",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-05 当天：55/77 篇）",
+  "article_total": 55,
+  "event_total": 51,
+  "selected": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5"
+  ],
+  "followup": "e15",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 32.43,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News",
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "比特币币值跌至 4.1 万美元左右",
+      "keywords": [
+        "thencryption",
+        "tof",
+        "bitcoin",
+        "and",
+        "比特币值跌至",
+        "in"
+      ],
+      "article_ids": [
+        20,
+        36
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86088",
+        "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+      ],
+      "titles": [
+        "比特币币值跌至 4.1 万美元左右",
+        "Bitcoin falls below $41,000 on AI encryption fears Stock Chart IconStock Chart Icon"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e2",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 30.79,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+      "keywords": [
+        "气发电机",
+        "居民",
+        "中心",
+        "起诉微",
+        "微软",
+        "数据中"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.ithome.com/1/037/556.htm"
+      ],
+      "titles": [
+        "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 29.26,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "keywords": [
+        "the",
+        "oforussiat",
+        "and",
+        "to",
+        "in",
+        "ais"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+      ],
+      "titles": [
+        "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e4",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 28.55,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "OpenAI's annualized revenue reportedly hovers at $50B",
+      "keywords": [
+        "the",
+        "openainewas",
+        "ton",
+        "oforeportedly",
+        "revenue",
+        "that"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      ],
+      "titles": [
+        "OpenAI's annualized revenue reportedly hovers at $50B"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Hezbollah vows protests over Lebanese government move",
+      "keywords": [
+        "the",
+        "and",
+        "hezbollahad",
+        "ton",
+        "lebanese",
+        "governmenthat"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government"
+      ],
+      "titles": [
+        "Hezbollah vows protests over Lebanese government move"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e6",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 27.34,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书-中新网",
+      "keywords": [
+        "华尔兹出",
+        "新闻秘书",
+        "特朗普宣",
+        "白宫新网",
+        "美国",
+        "宣布迈"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml"
+      ],
+      "titles": [
+        "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 27.19,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump names Michael Waltz as White House press secretary",
+      "keywords": [
+        "the",
+        "inational",
+        "waltz",
+        "and",
+        "ton",
+        "trumpressecretary"
+      ],
+      "article_ids": [
+        27,
+        42
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+        "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Trump names Michael Waltz as White House press secretary",
+        "Mike Waltz: Who is Trump's new White House press secretary?"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e8",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 27.09,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
+      "keywords": [
+        "奥里尔斯",
+        "壁纸",
+        "windows",
+        "xp",
+        "微软",
+        "bliss"
+      ],
+      "article_ids": [
+        52
+      ],
+      "urls": [
+        "https://www.ithome.com/1/037/555.htm"
+      ],
+      "titles": [
+        "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 26.43,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "keywords": [
+        "the",
+        "tofor",
+        "anduon",
+        "your",
+        "that",
+        "you"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
+      ],
+      "titles": [
+        "8 more iPhone Duo apps that put its foldable screen to good use"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.95,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Nvidia CEO Huang said he couldn’t recall key details about Megaspeed",
+      "keywords": [
+        "huang",
+        "thexport",
+        "of",
+        "he",
+        "thaton",
+        "saidetails"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+      ],
+      "titles": [
+        "Nvidia CEO Huang said he couldn’t recall key details about Megaspeed"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e11",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.32,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "伊朗外长：与美方谈判的所有渠道仍敞开",
+      "keywords": [
+        "伊朗外长",
+        "美方谈",
+        "谈判的所",
+        "所有渠",
+        "渠道仍敞",
+        "敞开"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15412996.html"
+      ],
+      "titles": [
+        "伊朗外长：与美方谈判的所有渠道仍敞开"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+      "keywords": [
+        "p-256",
+        "加密标准",
+        "ecc",
+        "存在弱点",
+        "椭圆曲线加",
+        "确认存"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86085"
+      ],
+      "titles": [
+        "椭圆曲线加密标准 ECC P-256 确认存在弱点"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
+      "keywords": [
+        "逻辑运算",
+        "量子纠",
+        "表面码逻",
+        "操作",
+        "比特",
+        "实现"
+      ],
+      "article_ids": [
+        50
+      ],
+      "urls": [
+        "https://www.ithome.com/1/037/558.htm"
+      ],
+      "titles": [
+        "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostafe about two dozen still hostage : N",
+      "keywords": [
+        "the",
+        "andozen",
+        "in",
+        "ofor",
+        "balochistan",
+        "said"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+      ],
+      "titles": [
+        "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostafe about two dozen still hostage : N"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 24.12,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 1
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "华为等车企们笑而不语！6.4万的特斯拉FSD中国开推 车主们实测像外国老司机--快科技--科技改变未来",
+      "keywords": [
+        "特斯拉",
+        "中国开",
+        "科技",
+        "快科",
+        "fsd",
+        "实测"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1171/1171174.htm"
+      ],
+      "titles": [
+        "华为等车企们笑而不语！6.4万的特斯拉FSD中国开推 车主们实测像外国老司机--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-02",
+        "title": "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "歼35A当着全场记者的镜头隐身消失 但这只是光学上的“隐身”--快科技--科技改变未来",
+      "keywords": [
+        "科技",
+        "镜头隐",
+        "隐身消",
+        "快科",
+        "记者的",
+        "的镜"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1171/1171173.htm"
+      ],
+      "titles": [
+        "歼35A当着全场记者的镜头隐身消失 但这只是光学上的“隐身”--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-02",
+        "title": "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 23.44,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "keywords": [
+        "the",
+        "nvidiand",
+        "inew",
+        "tofor",
+        "itsaid",
+        "ithat"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      ],
+      "titles": [
+        "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Unclaimed money: Why state listings can hide large sums",
+      "keywords": [
+        "the",
+        "tofor",
+        "and",
+        "unclaimed",
+        "ithatheir",
+        "money"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html"
+      ],
+      "titles": [
+        "Unclaimed money: Why state listings can hide large sums"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e19",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "keywords": [
+        "the",
+        "ofor",
+        "and",
+        "ain",
+        "thato",
+        "ithen"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+      ],
+      "titles": [
+        "A Zimbabwean writer won a prestigious literary award, then came the AI allegations"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e20",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Watch: Why did this woman let her face be used to make viral AI chatbot?",
+      "keywords": [
+        "ai",
+        "to",
+        "viralet",
+        "face",
+        "why",
+        "did"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Watch: Why did this woman let her face be used to make viral AI chatbot?"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e21",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+      "keywords": [
+        "the",
+        "of",
+        "and",
+        "in",
+        "ton",
+        "march"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+      ],
+      "titles": [
+        "‘Unified across the political spectrum’: protesters march in London to demand AI regulation"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e22",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "keywords": [
+        "the",
+        "and",
+        "toforesearchers",
+        "thatiktok",
+        "in",
+        "withow"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
+      ],
+      "titles": [
+        "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e23",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.53,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "用了 AI 之后，我变得不幸福了",
+      "keywords": [
+        "ai",
+        "自己的",
+        "技能力",
+        "使用户",
+        "的人",
+        "访者"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "用了 AI 之后，我变得不幸福了"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.45,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Confident Kim’s State Visit to China",
+      "keywords": [
+        "the",
+        "tofor",
+        "inorth",
+        "and",
+        "on",
+        "percent"
+      ],
+      "article_ids": [
+        13,
+        21
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/",
+        "https://thediplomat.com/2026/12/what-australians-think-about-china-and-the-us/"
+      ],
+      "titles": [
+        "Confident Kim’s State Visit to China",
+        "What Australians Think About China and the US"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e25",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Houthis threaten Riyadh tower and Aramco HQ",
+      "keywords": [
+        "the",
+        "of",
+        "in",
+        "andec",
+        "houthisaudi",
+        "coalition"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/houthis-threatens-to-target-skyscraper-aramco-hq-in-saudi-capital"
+      ],
+      "titles": [
+        "Houthis threaten Riyadh tower and Aramco HQ"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e26",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+      "keywords": [
+        "the",
+        "oforussia",
+        "in",
+        "andrones",
+        "ton",
+        "people"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+      ],
+      "titles": [
+        "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e27",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Machado convoy targeted with stones and bottles",
+      "keywords": [
+        "the",
+        "andecorinafter",
+        "machadopposition",
+        "ton",
+        "convoy",
+        "venezuela"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles"
+      ],
+      "titles": [
+        "Machado convoy targeted with stones and bottles"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e28",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "keywords": [
+        "the",
+        "andyson",
+        "ithato",
+        "of",
+        "in",
+        "camerajetoothbrushaso"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/"
+      ],
+      "titles": [
+        "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "keywords": [
+        "thencryption",
+        "tofromore",
+        "and",
+        "in",
+        "this",
+        "that"
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+      ],
+      "titles": [
+        "Vagueposting Is Fueling AI-Related Encryption Panic"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e30",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "在皮尔巴拉看中澳携手“绿”动矿山-中新网",
+      "keywords": [
+        "集团",
+        "矿山",
+        "福德士河集",
+        "澳大利亚",
+        "皮尔巴拉",
+        "中新社"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-05/10743512.shtml"
+      ],
+      "titles": [
+        "在皮尔巴拉看中澳携手“绿”动矿山-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e31",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗--快科技--科技改变未来",
+      "keywords": [
+        "ai",
+        "科技",
+        "盖茨",
+        "比尔盖",
+        "快科",
+        "qq"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1171/1171176.htm"
+      ],
+      "titles": [
+        "比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-02",
+        "title": "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e32",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "keywords": [
+        "thexecutiono",
+        "in",
+        "firing",
+        "squadeath",
+        "of",
+        "and"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "'There's no way to prepare': The Americans who have witnessed firing squad executions"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e33",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Elon Musk’s father Errol hospitalised in Rome after suspected mini-stroke",
+      "keywords": [
+        "musk",
+        "afteromerrol",
+        "elon",
+        "fatheremains",
+        "in",
+        "suspectedect"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/elon-musks-father-errol-hospitalised-in-rome-after-suspected-mini-stroke"
+      ],
+      "titles": [
+        "Elon Musk’s father Errol hospitalised in Rome after suspected mini-stroke"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+      "keywords": [
+        "the",
+        "tonot",
+        "andefeat",
+        "in",
+        "that",
+        "of"
+      ],
+      "article_ids": [
+        53
+      ],
+      "urls": [
+        "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e35",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov",
+      "keywords": [
+        "the",
+        "of",
+        "and",
+        "inaton",
+        "to",
+        "thatalks"
+      ],
+      "article_ids": [
+        54
+      ],
+      "urls": [
+        "https://www.politico.eu/article/russia-sergey-lavrov-never-accept-ukraine-nato-membership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e36",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 19.92,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "巴菲特最赚钱的两笔中国投资一览：在比亚迪身上赚了53320000000元--快科技--科技改变未来",
+      "keywords": [
+        "比亚迪",
+        "科技",
+        "快科",
+        "中国投",
+        "两笔中",
+        "亿美元"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1171/1171175.htm"
+      ],
+      "titles": [
+        "巴菲特最赚钱的两笔中国投资一览：在比亚迪身上赚了53320000000元--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-02",
+        "title": "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e37",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "加州居民有权要求与大公司的真人客服对话",
+      "keywords": [
+        "客服对话",
+        "加州居民有",
+        "真人客",
+        "有权要求与大公",
+        "公司的真",
+        "法律"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86086"
+      ],
+      "titles": [
+        "加州居民有权要求与大公司的真人客服对话"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e38",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "天问二号完成首次小行星采样",
+      "keywords": [
+        "采样",
+        "小行星采",
+        "天问二号完",
+        "完成首",
+        "首次小",
+        "探测器于"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86087"
+      ],
+      "titles": [
+        "天问二号完成首次小行星采样"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e39",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Infrastructure becomes the West’s biggest vulnerability",
+      "keywords": [
+        "the",
+        "ofor",
+        "and",
+        "inothey",
+        "ton",
+        "that"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-12-05/infrastructure-becomes-the-wests-biggest-vulnerability.html"
+      ],
+      "titles": [
+        "Infrastructure becomes the West’s biggest vulnerability"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e40",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Republican defeat opens the door to a new era for the US Supreme Court",
+      "keywords": [
+        "the",
+        "toforepublican",
+        "courtrump",
+        "inewith",
+        "supreme",
+        "andemocrats"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://english.elpais.com/usa/2026-12-05/republican-defeat-opens-the-door-to-a-new-era-for-the-us-supreme-court.html"
+      ],
+      "titles": [
+        "Republican defeat opens the door to a new era for the US Supreme Court"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e41",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Angst um die Ukraine und Deutschlands Führungsrolle. Mit Claudia Major",
+      "keywords": [
+        "dieinein",
+        "under",
+        "ukraine",
+        "mit",
+        "das",
+        "angst"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.politico.eu/podcast/berlin-playbook-podcast/angst-um-die-ukraine-und-deutschlands-fuhrungsrolle-mit-claudia-major/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Angst um die Ukraine und Deutschlands Führungsrolle. Mit Claudia Major"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e42",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.27,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+      "keywords": [
+        "the",
+        "of",
+        "toldest",
+        "in",
+        "redotspace",
+        "theyearscientists"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"
+      ],
+      "titles": [
+        "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e43",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.2,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "11月中国仓储指数重回扩张区间 行业运行企稳向好-中新网",
+      "keywords": [
+        "指数重",
+        "仓储指",
+        "中国仓",
+        "扩张区间",
+        "业务",
+        "行业运"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml"
+      ],
+      "titles": [
+        "11月中国仓储指数重回扩张区间 行业运行企稳向好-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e44",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.94,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”-中新网",
+      "keywords": [
+        "中国",
+        "正大集团从",
+        "在中新网",
+        "投资中",
+        "为中",
+        "上海"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml"
+      ],
+      "titles": [
+        "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e45",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中外科学家云南腾冲论道通用人工智能-中新网",
+      "keywords": [
+        "智能",
+        "科学家云",
+        "腾冲论道通",
+        "云南腾",
+        "人工智",
+        "通用人"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml"
+      ],
+      "titles": [
+        "中外科学家云南腾冲论道通用人工智能-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e46",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "泰国总理提出拓展泰丝和泰服国际市场-中新网",
+      "keywords": [
+        "泰国织",
+        "织物",
+        "产品",
+        "市场",
+        "阿努廷",
+        "传统服"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-05/10743523.shtml"
+      ],
+      "titles": [
+        "泰国总理提出拓展泰丝和泰服国际市场-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-05",
+        "title": "“海南鲜品”冬交会亮出品牌体系拓展海外市场-中新网"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e47",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.08,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 1
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "keywords": [
+        "电脑",
+        "teleagent",
+        "云电信",
+        "ai",
+        "agent",
+        "一台"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e48",
+      "category": "other",
+      "tags": [],
+      "score": 15.81,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+      "keywords": [
+        "thextremeven",
+        "tofrom",
+        "in",
+        "and",
+        "their",
+        "are"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/"
+      ],
+      "titles": [
+        "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e49",
+      "category": "other",
+      "tags": [],
+      "score": 15.75,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中外嘉宾河南郑州共探航空业绿色转型路径-中新网",
+      "keywords": [
+        "航空业绿",
+        "绿色转型路径",
+        "郑州",
+        "嘉宾河",
+        "河南郑",
+        "中国"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml"
+      ],
+      "titles": [
+        "中外嘉宾河南郑州共探航空业绿色转型路径-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e50",
+      "category": "other",
+      "tags": [],
+      "score": 15.66,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "JAI Ho: A Strategic Triad Is Finally Coming Together in the Indo-Pacific",
+      "keywords": [
+        "the",
+        "in",
+        "ofor",
+        "ton",
+        "andefense",
+        "indo-pacific"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/jai-ho-a-strategic-triad-is-finally-coming-together-in-the-indo-pacific/"
+      ],
+      "titles": [
+        "JAI Ho: A Strategic Triad Is Finally Coming Together in the Indo-Pacific"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e51",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 13.08,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 2
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "耐克续约上马，跑步赛道竞争火药味十足",
+      "keywords": [
+        "跑步",
+        "耐克",
+        "品牌",
+        "产品",
+        "马拉松",
+        "运动品"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15412919.html"
+      ],
+      "titles": [
+        "耐克续约上马，跑步赛道竞争火药味十足"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-05",
+        "title": "“海南鲜品”冬交会亮出品牌体系拓展海外市场-中新网"
+      },
+      "importance": 0.273
+    }
+  ]
+}
