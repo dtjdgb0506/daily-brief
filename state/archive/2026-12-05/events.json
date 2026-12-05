@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T06:53:15",
+  "generated_at": "2026-12-05T11:55:22",
   "run_date": "2026-12-05",
   "window_hours": 24,
   "content_day": "2026-12-04",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-04 当天：66/76 篇）",
-  "article_total": 66,
-  "event_total": 58,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-04 当天：65/75 篇）",
+  "article_total": 65,
+  "event_total": 57,
   "selected": [
     "e12",
-    "e13",
-    "e21",
+    "e20",
+    "e40",
     "e41",
     "e42"
   ],
@@ -50,7 +50,7 @@
       ],
       "article_ids": [
         17,
-        58
+        57
       ],
       "urls": [
         "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
@@ -321,7 +321,7 @@
         "ithis"
       ],
       "article_ids": [
-        55
+        54
       ],
       "urls": [
         "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/"
@@ -501,7 +501,7 @@
         "million"
       ],
       "article_ids": [
-        51
+        50
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
@@ -518,47 +518,6 @@
     },
     {
       "id": "e12",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 22.64,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
-      "keywords": [
-        "英仕派内",
-        "内饰官图公",
-        "公布",
-        "东风本田英",
-        "正式上市",
-        "款英"
-      ],
-      "article_ids": [
-        48
-      ],
-      "urls": [
-        "https://www.ithome.com/1/037/310.htm"
-      ],
-      "titles": [
-        "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e13",
       "category": "politics",
       "tags": [
         "politics",
@@ -600,7 +559,7 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
+      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -644,7 +603,7 @@
       "importance": 0.408
     },
     {
-      "id": "e15",
+      "id": "e14",
       "category": "tech",
       "tags": [
         "tech"
@@ -688,7 +647,7 @@
       "importance": 0.408
     },
     {
-      "id": "e16",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech"
@@ -732,7 +691,7 @@
       "importance": 0.408
     },
     {
-      "id": "e17",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics",
@@ -777,7 +736,7 @@
       "importance": 0.318
     },
     {
-      "id": "e18",
+      "id": "e17",
       "category": "politics",
       "tags": [
         "politics"
@@ -821,7 +780,7 @@
       "importance": 0.318
     },
     {
-      "id": "e19",
+      "id": "e18",
       "category": "politics",
       "tags": [
         "politics"
@@ -849,7 +808,7 @@
         "israel"
       ],
       "article_ids": [
-        54
+        53
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
@@ -865,7 +824,7 @@
       "importance": 0.318
     },
     {
-      "id": "e20",
+      "id": "e19",
       "category": "politics",
       "tags": [
         "politics"
@@ -893,7 +852,7 @@
         "witkoff"
       ],
       "article_ids": [
-        60
+        59
       ],
       "urls": [
         "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -909,7 +868,7 @@
       "importance": 0.318
     },
     {
-      "id": "e21",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics",
@@ -951,7 +910,7 @@
       "importance": 0.0
     },
     {
-      "id": "e22",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech",
@@ -996,7 +955,7 @@
       "importance": 0.408
     },
     {
-      "id": "e23",
+      "id": "e22",
       "category": "tech",
       "tags": [
         "tech",
@@ -1041,7 +1000,7 @@
       "importance": 0.408
     },
     {
-      "id": "e24",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech"
@@ -1069,7 +1028,7 @@
         "on"
       ],
       "article_ids": [
-        61
+        60
       ],
       "urls": [
         "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
@@ -1085,7 +1044,7 @@
       "importance": 0.408
     },
     {
-      "id": "e25",
+      "id": "e24",
       "category": "tech",
       "tags": [
         "tech"
@@ -1129,7 +1088,7 @@
       "importance": 0.408
     },
     {
-      "id": "e26",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech"
@@ -1173,7 +1132,7 @@
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1217,7 +1176,7 @@
       "importance": 0.408
     },
     {
-      "id": "e28",
+      "id": "e27",
       "category": "tech",
       "tags": [
         "tech"
@@ -1261,7 +1220,7 @@
       "importance": 0.408
     },
     {
-      "id": "e29",
+      "id": "e28",
       "category": "tech",
       "tags": [
         "tech"
@@ -1305,7 +1264,7 @@
       "importance": 0.408
     },
     {
-      "id": "e30",
+      "id": "e29",
       "category": "tech",
       "tags": [
         "tech"
@@ -1333,7 +1292,7 @@
         "people"
       ],
       "article_ids": [
-        63
+        62
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/how-to-support-communities-affected-by-super-el-nino-by-michael-chapman-and-hannes-einsporn-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1349,7 +1308,7 @@
       "importance": 0.408
     },
     {
-      "id": "e31",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -1393,7 +1352,7 @@
       "importance": 0.318
     },
     {
-      "id": "e32",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics"
@@ -1437,7 +1396,7 @@
       "importance": 0.318
     },
     {
-      "id": "e33",
+      "id": "e32",
       "category": "politics",
       "tags": [
         "politics"
@@ -1481,7 +1440,7 @@
       "importance": 0.318
     },
     {
-      "id": "e34",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1525,7 +1484,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics",
@@ -1570,7 +1529,7 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e35",
       "category": "politics",
       "tags": [
         "politics"
@@ -1598,7 +1557,7 @@
         "world"
       ],
       "article_ids": [
-        50
+        49
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss"
@@ -1614,7 +1573,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics",
@@ -1643,7 +1602,7 @@
         "as"
       ],
       "article_ids": [
-        52
+        51
       ],
       "urls": [
         "https://www.politico.eu/article/ulf-kristersson-sweden-prime-minister-euro-debate-minority-coalition/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1659,7 +1618,7 @@
       "importance": 0.318
     },
     {
-      "id": "e38",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics"
@@ -1687,7 +1646,7 @@
         "in"
       ],
       "article_ids": [
-        64
+        63
       ],
       "urls": [
         "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation"
@@ -1703,7 +1662,7 @@
       "importance": 0.318
     },
     {
-      "id": "e39",
+      "id": "e38",
       "category": "finance",
       "tags": [
         "finance",
@@ -1748,7 +1707,7 @@
       "importance": 0.273
     },
     {
-      "id": "e40",
+      "id": "e39",
       "category": "finance",
       "tags": [
         "finance",
@@ -1777,7 +1736,7 @@
         "french"
       ],
       "article_ids": [
-        65
+        64
       ],
       "urls": [
         "https://www.politico.eu/article/dropping-air-france-from-airlines-corporate-name-riles-french-right/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1793,7 +1752,7 @@
       "importance": 0.273
     },
     {
-      "id": "e41",
+      "id": "e40",
       "category": "tech",
       "tags": [
         "tech"
@@ -1834,7 +1793,7 @@
       "importance": 0.0
     },
     {
-      "id": "e42",
+      "id": "e41",
       "category": "tech",
       "tags": [
         "tech"
@@ -1875,7 +1834,7 @@
       "importance": 0.0
     },
     {
-      "id": "e43",
+      "id": "e42",
       "category": "tech",
       "tags": [
         "tech"
@@ -1916,7 +1875,7 @@
       "importance": 0.0
     },
     {
-      "id": "e44",
+      "id": "e43",
       "category": "politics",
       "tags": [
         "politics"
@@ -1960,7 +1919,7 @@
       "importance": 0.318
     },
     {
-      "id": "e45",
+      "id": "e44",
       "category": "politics",
       "tags": [
         "politics"
@@ -2004,7 +1963,7 @@
       "importance": 0.318
     },
     {
-      "id": "e46",
+      "id": "e45",
       "category": "politics",
       "tags": [
         "politics"
@@ -2048,7 +2007,7 @@
       "importance": 0.318
     },
     {
-      "id": "e47",
+      "id": "e46",
       "category": "finance",
       "tags": [
         "finance",
@@ -2077,7 +2036,7 @@
         "huang"
       ],
       "article_ids": [
-        57
+        56
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
@@ -2093,7 +2052,7 @@
       "importance": 0.273
     },
     {
-      "id": "e48",
+      "id": "e47",
       "category": "other",
       "tags": [],
       "score": 18.37,
@@ -2135,7 +2094,7 @@
       "importance": 0.219
     },
     {
-      "id": "e49",
+      "id": "e48",
       "category": "politics",
       "tags": [
         "politics"
@@ -2176,7 +2135,7 @@
       "importance": 0.0
     },
     {
-      "id": "e50",
+      "id": "e49",
       "category": "politics",
       "tags": [
         "politics"
@@ -2220,7 +2179,7 @@
       "importance": 0.318
     },
     {
-      "id": "e51",
+      "id": "e50",
       "category": "politics",
       "tags": [
         "politics"
@@ -2264,7 +2223,7 @@
       "importance": 0.318
     },
     {
-      "id": "e52",
+      "id": "e51",
       "category": "politics",
       "tags": [
         "politics"
@@ -2292,7 +2251,7 @@
         "centreuro"
       ],
       "article_ids": [
-        56
+        55
       ],
       "urls": [
         "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-cited-in-centre-for-international-governance-innovation-report-on-chinas-digital-renminbi-development-and-the-potential-for-a-digital-euro/"
@@ -2308,7 +2267,7 @@
       "importance": 0.318
     },
     {
-      "id": "e53",
+      "id": "e52",
       "category": "finance",
       "tags": [
         "finance"
@@ -2336,7 +2295,7 @@
         "经合组"
       ],
       "article_ids": [
-        49
+        48
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml"
@@ -2349,7 +2308,7 @@
       "importance": 0.0
     },
     {
-      "id": "e54",
+      "id": "e53",
       "category": "finance",
       "tags": [
         "finance",
@@ -2394,11 +2353,10 @@
       "importance": 0.273
     },
     {
-      "id": "e55",
+      "id": "e54",
       "category": "finance",
       "tags": [
-        "finance",
-        "tech"
+        "finance"
       ],
       "score": 16.35,
       "source_tier": "cn",
@@ -2436,7 +2394,7 @@
       "importance": 0.0
     },
     {
-      "id": "e56",
+      "id": "e55",
       "category": "other",
       "tags": [],
       "score": 15.75,
@@ -2475,7 +2433,7 @@
       "importance": 0.0
     },
     {
-      "id": "e57",
+      "id": "e56",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -2514,7 +2472,7 @@
       "importance": 0.0
     },
     {
-      "id": "e58",
+      "id": "e57",
       "category": "other",
       "tags": [],
       "score": 14.32,
@@ -2540,7 +2498,7 @@
         "小时级"
       ],
       "article_ids": [
-        53
+        52
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-04/10743118.shtml"
