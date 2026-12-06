@@ -1,0 +1,1633 @@
+{
+  "generated_at": "2026-12-07T06:52:54",
+  "run_date": "2026-12-07",
+  "window_hours": 24,
+  "content_day": "2026-12-06",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-06 当天：41/52 篇）",
+  "article_total": 41,
+  "event_total": 37,
+  "selected": [
+    "e9",
+    "e13",
+    "e15",
+    "e20",
+    "e22"
+  ],
+  "followup": "e2",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 33.66,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 3,
+      "source_count": 3,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "NPR World",
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Hamas military chief killed in overnight Gaza strike",
+      "keywords": [
+        "the",
+        "in",
+        "hamastrike",
+        "of",
+        "gazand",
+        "killed"
+      ],
+      "article_ids": [
+        16,
+        29,
+        32
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+        "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Hamas military chief killed in overnight Gaza strike",
+        "Israeli strike kills Hamas military chief in Gaza",
+        "Israel says it killed Hamas military chief in Gaza strike"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.485
+    },
+    {
+      "id": "e2",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 33.41,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 2,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "一屋子显卡横跨40年！玩家晒百张珍藏：ATI、3dfx、AMD、Intel、NVIDIA齐聚--快科技--科技改变未来",
+      "keywords": [
+        "显卡",
+        "科技改",
+        "amd",
+        "快科",
+        "nvidia",
+        "出货量"
+      ],
+      "article_ids": [
+        25,
+        40
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1171/1171284.htm",
+        "https://news.mydrivers.com/1/1171/1171281.htm"
+      ],
+      "titles": [
+        "一屋子显卡横跨40年！玩家晒百张珍藏：ATI、3dfx、AMD、Intel、NVIDIA齐聚--快科技--科技改变未来",
+        "显卡涨到大家都不买了！全球独显出货大跌近10%：AMD逆势抢下NVIDIA份额--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-02",
+        "title": "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来"
+      },
+      "importance": 0.692
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 29.54,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
+      "keywords": [
+        "theuropeanot",
+        "tonegotiations",
+        "and",
+        "in",
+        "ofor",
+        "russiasecurity"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Ukraine peace talks plan includes path to ease sanctions on Russia"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "keywords": [
+        "the",
+        "in",
+        "tunnel",
+        "fire",
+        "ofrom",
+        "and"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+      ],
+      "titles": [
+        "Fire breaks out in Chinese traffic tunnel, killing 26"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Mercedes rules out closing German factories after deal with unions",
+      "keywords": [
+        "the",
+        "in",
+        "german",
+        "with",
+        "factoriesector",
+        "afterules"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Mercedes rules out closing German factories after deal with unions"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e6",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+      "keywords": [
+        "the",
+        "ton",
+        "rate",
+        "in",
+        "clearance",
+        "foreserve"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting"
+      ],
+      "titles": [
+        "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 27.16,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "keywords": [
+        "the",
+        "and",
+        "in",
+        "oforeign",
+        "pakistan",
+        "toperations"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+      ],
+      "titles": [
+        "Canada's Barrick suspends Pakistan mining operations after militants kill 8"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e8",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.06,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 4,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁",
+      "keywords": [
+        "密码学研",
+        "ai",
+        "安全",
+        "研究",
+        "声明",
+        "anthropic"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "刚刚，OpenAI和Anthropic罕见联手声明：AI发现互联网密码学底层弱点，暂不构成威胁"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-05",
+        "title": "AI 已经能「开盒」所有人"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+      "keywords": [
+        "macbook",
+        "iphone",
+        "苹果",
+        "产品线",
+        "更新平",
+        "air"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.ithome.com/1/037/792.htm"
+      ],
+      "titles": [
+        "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e10",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Republican 2028 race opens after midterm losses",
+      "keywords": [
+        "the",
+        "toforepublicansenator",
+        "are",
+        "in",
+        "and",
+        "is"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/united-states/republican-midterm-losses-bring-new-openings-and-risks-for-2028-presidential-candidates"
+      ],
+      "titles": [
+        "Republican 2028 race opens after midterm losses"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e11",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
+      "keywords": [
+        "the",
+        "tof",
+        "inew",
+        "andemocratichuck",
+        "schumer",
+        "for"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+      ],
+      "titles": [
+        "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e12",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 24.34,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+      "keywords": [
+        "thexchanges",
+        "trading",
+        "ton",
+        "and",
+        "u.s.",
+        "in"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+      ],
+      "titles": [
+        "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Trump names Michael Waltz as White House press secretary"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Linux 5.x 系列内核终止支持",
+      "keywords": [
+        "linux",
+        "系列内存",
+        "lts",
+        "支持",
+        "内核终止支",
+        "版本"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86089"
+      ],
+      "titles": [
+        "Linux 5.x 系列内核终止支持"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "What happens if Google and Microsoft go down at the same time? The global economy has mortgaged itself to a handful of s",
+      "keywords": [
+        "the",
+        "and",
+        "tofor",
+        "inot",
+        "iservicesame",
+        "microsofthatime"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://english.elpais.com/technology/2026-12-06/what-happens-if-google-and-microsoft-go-down-at-the-same-time-the-global-economy-has-mortgaged-itself-to-a-handful-of-servers.html"
+      ],
+      "titles": [
+        "What happens if Google and Microsoft go down at the same time? The global economy has mortgaged itself to a handful of s"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "8 more iPhone Duo apps that put its foldable screen to good use"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e15",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 21.82,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
+      "keywords": [
+        "交易时间",
+        "市场",
+        "美股",
+        "全天候开放",
+        "易所",
+        "小时交"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.ithome.com/1/037/790.htm"
+      ],
+      "titles": [
+        "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "keywords": [
+        "the",
+        "ofromore",
+        "to",
+        "andust",
+        "ithathis",
+        "inew"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/"
+      ],
+      "titles": [
+        "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e17",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Iran launches motorcycle licensing scheme for women",
+      "keywords": [
+        "andec",
+        "tof",
+        "the",
+        "womenothem",
+        "foriding",
+        "withad"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/iran-launches-long-delayed-motorcycle-licensing-scheme-for-women"
+      ],
+      "titles": [
+        "Iran launches motorcycle licensing scheme for women"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e18",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Surfer dies in shark attack in eastern Australia",
+      "keywords": [
+        "inarooma",
+        "theastern",
+        "shark",
+        "andied",
+        "attack",
+        "ofor"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Surfer dies in shark attack in eastern Australia"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostafe about two dozen still hostage : N"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e19",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Drone strikes Riyadh’s Faisaliah Tower",
+      "keywords": [
+        "the",
+        "in",
+        "ofaisaliahadrone",
+        "on",
+        "toweriyadhouthi",
+        "to"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower"
+      ],
+      "titles": [
+        "Drone strikes Riyadh’s Faisaliah Tower"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e20",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+      "keywords": [
+        "zelenskyy",
+        "ukraine",
+        "army",
+        "day",
+        "inewill",
+        "attendsaid"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss"
+      ],
+      "titles": [
+        "Zelenskyy attends Ukraine’s Army Day in Kyiv"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Bolsonaro sentence reduction backed by Brazil court",
+      "keywords": [
+        "bolsonarof",
+        "the",
+        "sentence",
+        "ton",
+        "by",
+        "brazilawho"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/majority-of-brazils-top-court-backs-law-that-could-reduce-ex-president-bolsonaros-prison-term"
+      ],
+      "titles": [
+        "Bolsonaro sentence reduction backed by Brazil court"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e22",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+      "keywords": [
+        "苹果公",
+        "智能助",
+        "应用户",
+        "公司正",
+        "人工智",
+        "助手打"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.ithome.com/1/037/793.htm"
+      ],
+      "titles": [
+        "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Mexico walks a fine line between fighting cartels and resisting US intervention",
+      "keywords": [
+        "thel",
+        "of",
+        "and",
+        "in",
+        "ton",
+        "mexico"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-12-06/mexico-walks-a-fine-line-between-fighting-cartels-and-resisting-us-intervention.html"
+      ],
+      "titles": [
+        "Mexico walks a fine line between fighting cartels and resisting US intervention"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "New York police search for man who punched one-year-old at Brooklyn mall",
+      "keywords": [
+        "the",
+        "manewhon",
+        "ato",
+        "brooklyn",
+        "in",
+        "yorkings"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt"
+      ],
+      "titles": [
+        "New York police search for man who punched one-year-old at Brooklyn mall"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e25",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 19.08,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Australia lags behind Asian trading partners in electrification, report finds",
+      "keywords": [
+        "thenergy",
+        "and",
+        "oforeporthan",
+        "australiasian",
+        "ton",
+        "in"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification"
+      ],
+      "titles": [
+        "Australia lags behind Asian trading partners in electrification, report finds"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Trump names Michael Waltz as White House press secretary"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "你的音乐年度报告，怎么越来越有 AI 味了？",
+      "keywords": [
+        "spotify",
+        "年度报",
+        "报告",
+        "音乐",
+        "ai",
+        "听歌报"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.ifanr.com/1698533?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "你的音乐年度报告，怎么越来越有 AI 味了？"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e27",
+      "category": "other",
+      "tags": [],
+      "score": 18.37,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "keywords": [
+        "thebolandr",
+        "of",
+        "in",
+        "outbreak",
+        "is",
+        "whouthan"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本在野党高层强调应坚持“无核三原则”-中新网",
+      "keywords": [
+        "日本在",
+        "原则",
+        "无核三原",
+        "坚持",
+        "在野党高层强",
+        "强调应"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-06/10743941.shtml"
+      ],
+      "titles": [
+        "日本在野党高层强调应坚持“无核三原则”-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本政府推防卫手册进校园 反响寥寥-中新网",
+      "keywords": [
+        "日本政府推防",
+        "防卫手",
+        "手册进校",
+        "教育",
+        "校园",
+        "寥寥"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-06/10743943.shtml"
+      ],
+      "titles": [
+        "日本政府推防卫手册进校园 反响寥寥-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e30",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.91,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Intel史上最具竞争力CPU！新至强值得期待：陈立武深度参与、外部团队助阵--快科技--科技改变未来",
+      "keywords": [
+        "intel",
+        "科技",
+        "rapids",
+        "至强",
+        "快科",
+        "cpu"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1171/1171283.htm"
+      ],
+      "titles": [
+        "Intel史上最具竞争力CPU！新至强值得期待：陈立武深度参与、外部团队助阵--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-02",
+        "title": "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e31",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 17.91,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "已获退款！华人女子买头等舱：却被美航要求降舱给白人让座--快科技--科技改变未来",
+      "keywords": [
+        "头等舱",
+        "科技",
+        "要求降",
+        "降舱",
+        "退款",
+        "快科"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1171/1171282.htm"
+      ],
+      "titles": [
+        "已获退款！华人女子买头等舱：却被美航要求降舱给白人让座--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-02",
+        "title": "日本“格斗女神”涉嫌家暴男友被捕 被无限期禁赛--快科技--科技改变未来"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e32",
+      "category": "other",
+      "tags": [],
+      "score": 17.54,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "One year on from Bondi Beach shooting, Australia remembers",
+      "keywords": [
+        "on",
+        "from",
+        "shootingathered",
+        "thevent",
+        "bondin",
+        "beachave"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "One year on from Bondi Beach shooting, Australia remembers"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e33",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.2,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "keywords": [
+        "the",
+        "tofesthatoldeveloperelease",
+        "next",
+        "we",
+        "andevelopers",
+        "in"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+      ],
+      "titles": [
+        "Steam's canceled Next Fest leaves indie developers scrambling to survive"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e34",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 16.35,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "证监会将保持整治违规占用担保高压态势-中新网",
+      "keywords": [
+        "证监会将",
+        "占用担",
+        "违规占",
+        "担保持整治违",
+        "公司",
+        "将保高压态势"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-06/10743902.shtml"
+      ],
+      "titles": [
+        "证监会将保持整治违规占用担保高压态势-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e35",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 15.58,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "民调：美国人对美军信心跌至新低-中新网",
+      "keywords": [
+        "美军信",
+        "美国人",
+        "对美",
+        "信心跌至新低",
+        "人对",
+        "调查"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-06/10743944.shtml"
+      ],
+      "titles": [
+        "民调：美国人对美军信心跌至新低-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e36",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 14.33,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能-中新网",
+      "keywords": [
+        "中国经",
+        "经济",
+        "动能",
+        "产业",
+        "观察丨开局之年新",
+        "赛道活"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-06/10743912.shtml"
+      ],
+      "titles": [
+        "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-03",
+        "title": "银发经济风口之下 AI如何为康养产业破局-中新网"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e37",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 9.81,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 11
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "稳中求进实现经济持续向新向优向好-中新网",
+      "keywords": [
+        "经济持稳",
+        "发展",
+        "求进",
+        "稳中求",
+        "持续向",
+        "向好发"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-06/10743824.shtml"
+      ],
+      "titles": [
+        "稳中求进实现经济持续向新向优向好-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
