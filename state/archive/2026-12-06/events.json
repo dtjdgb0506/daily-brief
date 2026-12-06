@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T06:53:11",
+  "generated_at": "2026-12-06T11:34:57",
   "run_date": "2026-12-06",
   "window_hours": 24,
   "content_day": "2026-12-05",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-05 当天：55/77 篇）",
-  "article_total": 55,
-  "event_total": 51,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-05 当天：52/74 篇）",
+  "article_total": 52,
+  "event_total": 48,
   "selected": [
     "e1",
     "e2",
@@ -14,7 +14,7 @@
     "e4",
     "e5"
   ],
-  "followup": "e15",
+  "followup": "e13",
   "warnings": [],
   "events": [
     {
@@ -48,8 +48,8 @@
         "in"
       ],
       "article_ids": [
-        20,
-        36
+        18,
+        33
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86088",
@@ -92,7 +92,7 @@
         "数据中"
       ],
       "article_ids": [
-        1
+        0
       ],
       "urls": [
         "https://www.ithome.com/1/037/556.htm"
@@ -134,7 +134,7 @@
         "ais"
       ],
       "article_ids": [
-        9
+        8
       ],
       "urls": [
         "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
@@ -176,7 +176,7 @@
         "that"
       ],
       "article_ids": [
-        47
+        44
       ],
       "urls": [
         "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
@@ -217,7 +217,7 @@
         "governmenthat"
       ],
       "article_ids": [
-        33
+        30
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/hezbollah-chief-vows-more-protests-against-lebanese-government"
@@ -258,7 +258,7 @@
         "宣布迈"
       ],
       "article_ids": [
-        34
+        31
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml"
@@ -300,8 +300,8 @@
         "trumpressecretary"
       ],
       "article_ids": [
-        27,
-        42
+        25,
+        39
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
@@ -344,7 +344,7 @@
         "bliss"
       ],
       "article_ids": [
-        52
+        49
       ],
       "urls": [
         "https://www.ithome.com/1/037/555.htm"
@@ -386,7 +386,7 @@
         "you"
       ],
       "article_ids": [
-        17
+        15
       ],
       "urls": [
         "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/"
@@ -400,89 +400,6 @@
     },
     {
       "id": "e10",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 25.95,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Nvidia CEO Huang said he couldn’t recall key details about Megaspeed",
-      "keywords": [
-        "huang",
-        "thexport",
-        "of",
-        "he",
-        "thaton",
-        "saidetails"
-      ],
-      "article_ids": [
-        0
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
-      ],
-      "titles": [
-        "Nvidia CEO Huang said he couldn’t recall key details about Megaspeed"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e11",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 25.32,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "伊朗外长：与美方谈判的所有渠道仍敞开",
-      "keywords": [
-        "伊朗外长",
-        "美方谈",
-        "谈判的所",
-        "所有渠",
-        "渠道仍敞",
-        "敞开"
-      ],
-      "article_ids": [
-        28
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15412996.html"
-      ],
-      "titles": [
-        "伊朗外长：与美方谈判的所有渠道仍敞开"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e12",
       "category": "tech",
       "tags": [
         "tech",
@@ -511,7 +428,7 @@
         "确认存"
       ],
       "article_ids": [
-        22
+        20
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86085"
@@ -524,7 +441,7 @@
       "importance": 0.0
     },
     {
-      "id": "e13",
+      "id": "e11",
       "category": "tech",
       "tags": [
         "tech"
@@ -552,7 +469,7 @@
         "实现"
       ],
       "article_ids": [
-        50
+        47
       ],
       "urls": [
         "https://www.ithome.com/1/037/558.htm"
@@ -565,7 +482,7 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
+      "id": "e12",
       "category": "politics",
       "tags": [
         "politics"
@@ -593,7 +510,7 @@
         "said"
       ],
       "article_ids": [
-        3
+        2
       ],
       "urls": [
         "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
@@ -606,7 +523,7 @@
       "importance": 0.0
     },
     {
-      "id": "e15",
+      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -634,7 +551,7 @@
         "实测"
       ],
       "article_ids": [
-        4
+        3
       ],
       "urls": [
         "https://news.mydrivers.com/1/1171/1171174.htm"
@@ -650,7 +567,7 @@
       "importance": 0.408
     },
     {
-      "id": "e16",
+      "id": "e14",
       "category": "tech",
       "tags": [
         "tech"
@@ -678,7 +595,7 @@
         "的镜"
       ],
       "article_ids": [
-        14
+        12
       ],
       "urls": [
         "https://news.mydrivers.com/1/1171/1171173.htm"
@@ -694,7 +611,7 @@
       "importance": 0.408
     },
     {
-      "id": "e17",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech",
@@ -723,7 +640,7 @@
         "ithat"
       ],
       "article_ids": [
-        35
+        32
       ],
       "urls": [
         "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
@@ -736,7 +653,7 @@
       "importance": 0.0
     },
     {
-      "id": "e18",
+      "id": "e16",
       "category": "tech",
       "tags": [
         "tech",
@@ -765,7 +682,7 @@
         "money"
       ],
       "article_ids": [
-        5
+        4
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html"
@@ -778,7 +695,7 @@
       "importance": 0.0
     },
     {
-      "id": "e19",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -806,7 +723,7 @@
         "ithen"
       ],
       "article_ids": [
-        24
+        22
       ],
       "urls": [
         "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
@@ -819,7 +736,7 @@
       "importance": 0.0
     },
     {
-      "id": "e20",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -847,7 +764,7 @@
         "did"
       ],
       "article_ids": [
-        38
+        35
       ],
       "urls": [
         "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss"
@@ -860,7 +777,7 @@
       "importance": 0.0
     },
     {
-      "id": "e21",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech",
@@ -889,7 +806,7 @@
         "march"
       ],
       "article_ids": [
-        41
+        38
       ],
       "urls": [
         "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
@@ -902,7 +819,7 @@
       "importance": 0.0
     },
     {
-      "id": "e22",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -930,7 +847,7 @@
         "withow"
       ],
       "article_ids": [
-        49
+        46
       ],
       "urls": [
         "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
@@ -943,7 +860,7 @@
       "importance": 0.0
     },
     {
-      "id": "e23",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech"
@@ -971,7 +888,7 @@
         "访者"
       ],
       "article_ids": [
-        46
+        43
       ],
       "urls": [
         "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -984,7 +901,7 @@
       "importance": 0.0
     },
     {
-      "id": "e24",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics"
@@ -1012,8 +929,8 @@
         "percent"
       ],
       "article_ids": [
-        13,
-        21
+        11,
+        19
       ],
       "urls": [
         "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/",
@@ -1028,7 +945,7 @@
       "importance": 0.0
     },
     {
-      "id": "e25",
+      "id": "e23",
       "category": "politics",
       "tags": [
         "politics",
@@ -1057,7 +974,7 @@
         "coalition"
       ],
       "article_ids": [
-        25
+        23
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/houthis-threatens-to-target-skyscraper-aramco-hq-in-saudi-capital"
@@ -1070,7 +987,7 @@
       "importance": 0.0
     },
     {
-      "id": "e26",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics"
@@ -1098,7 +1015,7 @@
         "people"
       ],
       "article_ids": [
-        37
+        34
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
@@ -1111,7 +1028,7 @@
       "importance": 0.0
     },
     {
-      "id": "e27",
+      "id": "e25",
       "category": "politics",
       "tags": [
         "politics",
@@ -1134,13 +1051,13 @@
       "keywords": [
         "the",
         "andecorinafter",
-        "machadopposition",
+        "of",
         "ton",
-        "convoy",
-        "venezuela"
+        "in",
+        "opposition"
       ],
       "article_ids": [
-        43
+        40
       ],
       "urls": [
         "https://www.straitstimes.com/world/convoy-of-venezuelan-opposition-leader-machado-targeted-with-stones-bottles"
@@ -1153,7 +1070,7 @@
       "importance": 0.0
     },
     {
-      "id": "e28",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech",
@@ -1182,7 +1099,7 @@
         "camerajetoothbrushaso"
       ],
       "article_ids": [
-        32
+        29
       ],
       "urls": [
         "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/"
@@ -1195,7 +1112,7 @@
       "importance": 0.0
     },
     {
-      "id": "e29",
+      "id": "e27",
       "category": "tech",
       "tags": [
         "tech"
@@ -1223,7 +1140,7 @@
         "that"
       ],
       "article_ids": [
-        51
+        48
       ],
       "urls": [
         "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
@@ -1236,7 +1153,7 @@
       "importance": 0.0
     },
     {
-      "id": "e30",
+      "id": "e28",
       "category": "tech",
       "tags": [
         "tech",
@@ -1265,7 +1182,7 @@
         "中新社"
       ],
       "article_ids": [
-        40
+        37
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-05/10743512.shtml"
@@ -1278,7 +1195,7 @@
       "importance": 0.0
     },
     {
-      "id": "e31",
+      "id": "e29",
       "category": "tech",
       "tags": [
         "tech"
@@ -1306,7 +1223,7 @@
         "qq"
       ],
       "article_ids": [
-        45
+        42
       ],
       "urls": [
         "https://news.mydrivers.com/1/1171/1171176.htm"
@@ -1322,7 +1239,7 @@
       "importance": 0.408
     },
     {
-      "id": "e32",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -1350,7 +1267,7 @@
         "and"
       ],
       "article_ids": [
-        7
+        6
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
@@ -1363,7 +1280,7 @@
       "importance": 0.0
     },
     {
-      "id": "e33",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics"
@@ -1391,7 +1308,7 @@
         "suspectedect"
       ],
       "article_ids": [
-        8
+        7
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/elon-musks-father-errol-hospitalised-in-rome-after-suspected-mini-stroke"
@@ -1404,7 +1321,7 @@
       "importance": 0.0
     },
     {
-      "id": "e34",
+      "id": "e32",
       "category": "politics",
       "tags": [
         "politics"
@@ -1432,7 +1349,7 @@
         "of"
       ],
       "article_ids": [
-        53
+        50
       ],
       "urls": [
         "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1445,7 +1362,7 @@
       "importance": 0.0
     },
     {
-      "id": "e35",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1473,7 +1390,7 @@
         "thatalks"
       ],
       "article_ids": [
-        54
+        51
       ],
       "urls": [
         "https://www.politico.eu/article/russia-sergey-lavrov-never-accept-ukraine-nato-membership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1486,7 +1403,7 @@
       "importance": 0.0
     },
     {
-      "id": "e36",
+      "id": "e34",
       "category": "finance",
       "tags": [
         "finance",
@@ -1515,7 +1432,7 @@
         "亿美元"
       ],
       "article_ids": [
-        26
+        24
       ],
       "urls": [
         "https://news.mydrivers.com/1/1171/1171175.htm"
@@ -1531,7 +1448,7 @@
       "importance": 0.273
     },
     {
-      "id": "e37",
+      "id": "e35",
       "category": "tech",
       "tags": [
         "tech",
@@ -1560,7 +1477,7 @@
         "法律"
       ],
       "article_ids": [
-        16
+        14
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86086"
@@ -1573,7 +1490,7 @@
       "importance": 0.0
     },
     {
-      "id": "e38",
+      "id": "e36",
       "category": "tech",
       "tags": [
         "tech"
@@ -1601,7 +1518,7 @@
         "探测器于"
       ],
       "article_ids": [
-        29
+        26
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86087"
@@ -1614,7 +1531,7 @@
       "importance": 0.0
     },
     {
-      "id": "e39",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics",
@@ -1643,7 +1560,7 @@
         "that"
       ],
       "article_ids": [
-        15
+        13
       ],
       "urls": [
         "https://english.elpais.com/international/2026-12-05/infrastructure-becomes-the-wests-biggest-vulnerability.html"
@@ -1656,7 +1573,7 @@
       "importance": 0.0
     },
     {
-      "id": "e40",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics"
@@ -1684,7 +1601,7 @@
         "andemocrats"
       ],
       "article_ids": [
-        23
+        21
       ],
       "urls": [
         "https://english.elpais.com/usa/2026-12-05/republican-defeat-opens-the-door-to-a-new-era-for-the-us-supreme-court.html"
@@ -1697,7 +1614,7 @@
       "importance": 0.0
     },
     {
-      "id": "e41",
+      "id": "e39",
       "category": "politics",
       "tags": [
         "politics"
@@ -1725,7 +1642,7 @@
         "angst"
       ],
       "article_ids": [
-        39
+        36
       ],
       "urls": [
         "https://www.politico.eu/podcast/berlin-playbook-podcast/angst-um-die-ukraine-und-deutschlands-fuhrungsrolle-mit-claudia-major/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1738,7 +1655,7 @@
       "importance": 0.0
     },
     {
-      "id": "e42",
+      "id": "e40",
       "category": "politics",
       "tags": [
         "politics"
@@ -1766,7 +1683,7 @@
         "theyearscientists"
       ],
       "article_ids": [
-        30
+        27
       ],
       "urls": [
         "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"
@@ -1779,7 +1696,7 @@
       "importance": 0.0
     },
     {
-      "id": "e43",
+      "id": "e41",
       "category": "finance",
       "tags": [
         "finance"
@@ -1807,7 +1724,7 @@
         "行业运"
       ],
       "article_ids": [
-        31
+        28
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml"
@@ -1820,7 +1737,7 @@
       "importance": 0.0
     },
     {
-      "id": "e44",
+      "id": "e42",
       "category": "tech",
       "tags": [
         "tech"
@@ -1848,7 +1765,7 @@
         "上海"
       ],
       "article_ids": [
-        6
+        5
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml"
@@ -1861,7 +1778,7 @@
       "importance": 0.0
     },
     {
-      "id": "e45",
+      "id": "e43",
       "category": "tech",
       "tags": [
         "tech"
@@ -1889,7 +1806,7 @@
         "通用人"
       ],
       "article_ids": [
-        11
+        9
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml"
@@ -1902,7 +1819,7 @@
       "importance": 0.0
     },
     {
-      "id": "e46",
+      "id": "e44",
       "category": "politics",
       "tags": [
         "politics"
@@ -1930,7 +1847,7 @@
         "传统服"
       ],
       "article_ids": [
-        44
+        41
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-05/10743523.shtml"
@@ -1946,7 +1863,7 @@
       "importance": 0.318
     },
     {
-      "id": "e47",
+      "id": "e45",
       "category": "tech",
       "tags": [
         "tech"
@@ -1974,7 +1891,7 @@
         "一台"
       ],
       "article_ids": [
-        19
+        17
       ],
       "urls": [
         "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1987,7 +1904,7 @@
       "importance": 0.0
     },
     {
-      "id": "e48",
+      "id": "e46",
       "category": "other",
       "tags": [],
       "score": 15.81,
@@ -2013,7 +1930,7 @@
         "are"
       ],
       "article_ids": [
-        2
+        1
       ],
       "urls": [
         "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/"
@@ -2026,7 +1943,7 @@
       "importance": 0.0
     },
     {
-      "id": "e49",
+      "id": "e47",
       "category": "other",
       "tags": [],
       "score": 15.75,
@@ -2052,7 +1969,7 @@
         "中国"
       ],
       "article_ids": [
-        12
+        10
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml"
@@ -2065,7 +1982,7 @@
       "importance": 0.0
     },
     {
-      "id": "e50",
+      "id": "e48",
       "category": "other",
       "tags": [],
       "score": 15.66,
@@ -2091,7 +2008,7 @@
         "indo-pacific"
       ],
       "article_ids": [
-        48
+        45
       ],
       "urls": [
         "https://thediplomat.com/2026/12/jai-ho-a-strategic-triad-is-finally-coming-together-in-the-indo-pacific/"
@@ -2102,51 +2019,6 @@
       "is_followup": false,
       "followup_of": null,
       "importance": 0.0
-    },
-    {
-      "id": "e51",
-      "category": "finance",
-      "tags": [
-        "finance",
-        "tech"
-      ],
-      "score": 13.08,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 2
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "耐克续约上马，跑步赛道竞争火药味十足",
-      "keywords": [
-        "跑步",
-        "耐克",
-        "品牌",
-        "产品",
-        "马拉松",
-        "运动品"
-      ],
-      "article_ids": [
-        10
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15412919.html"
-      ],
-      "titles": [
-        "耐克续约上马，跑步赛道竞争火药味十足"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-05",
-        "title": "“海南鲜品”冬交会亮出品牌体系拓展海外市场-中新网"
-      },
-      "importance": 0.273
     }
   ]
 }
