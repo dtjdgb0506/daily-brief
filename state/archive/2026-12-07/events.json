@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-07T06:52:54",
+  "generated_at": "2026-12-07T11:51:33",
   "run_date": "2026-12-07",
   "window_hours": 24,
   "content_day": "2026-12-06",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-06 当天：41/52 篇）",
-  "article_total": 41,
-  "event_total": 37,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-06 当天：38/48 篇）",
+  "article_total": 38,
+  "event_total": 34,
   "selected": [
-    "e9",
-    "e13",
-    "e15",
-    "e20",
-    "e22"
+    "e12",
+    "e23",
+    "e25",
+    "e26",
+    "e31"
   ],
   "followup": "e2",
-  "warnings": [],
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
   "events": [
     {
       "id": "e1",
@@ -38,34 +40,34 @@
         "Politico Europe"
       ],
       "freshness": 0.25,
-      "representative_title": "Hamas military chief killed in overnight Gaza strike",
+      "representative_title": "Israel says it killed Hamas military chief in Gaza strike",
       "keywords": [
         "the",
         "in",
         "hamastrike",
-        "of",
+        "ofor",
         "gazand",
-        "killed"
+        "military"
       ],
       "article_ids": [
-        16,
-        29,
-        32
+        14,
+        27,
+        29
       ],
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
         "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
         "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
       ],
       "titles": [
-        "Hamas military chief killed in overnight Gaza strike",
+        "Hamas military chief killed in overnight Gaza strike, says IDF",
         "Israeli strike kills Hamas military chief in Gaza",
         "Israel says it killed Hamas military chief in Gaza strike"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
       },
       "importance": 0.485
     },
@@ -99,8 +101,8 @@
         "出货量"
       ],
       "article_ids": [
-        25,
-        40
+        22,
+        37
       ],
       "urls": [
         "https://news.mydrivers.com/1/1171/1171284.htm",
@@ -190,7 +192,7 @@
         "and"
       ],
       "article_ids": [
-        26
+        23
       ],
       "urls": [
         "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
@@ -235,7 +237,7 @@
         "afterules"
       ],
       "article_ids": [
-        28
+        25
       ],
       "urls": [
         "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -280,7 +282,7 @@
         "foreserve"
       ],
       "article_ids": [
-        36
+        35
       ],
       "urls": [
         "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting"
@@ -297,51 +299,6 @@
     },
     {
       "id": "e7",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 27.16,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "NPR World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-      "keywords": [
-        "the",
-        "and",
-        "in",
-        "oforeign",
-        "pakistan",
-        "toperations"
-      ],
-      "article_ids": [
-        13
-      ],
-      "urls": [
-        "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
-      ],
-      "titles": [
-        "Canada's Barrick suspends Pakistan mining operations after militants kill 8"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e8",
       "category": "tech",
       "tags": [
         "tech"
@@ -369,7 +326,7 @@
         "anthropic"
       ],
       "article_ids": [
-        22
+        19
       ],
       "urls": [
         "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -385,48 +342,52 @@
       "importance": 0.408
     },
     {
-      "id": "e9",
-      "category": "tech",
+      "id": "e8",
+      "category": "finance",
       "tags": [
-        "tech"
+        "finance",
+        "politics"
       ],
-      "score": 25.08,
-      "source_tier": "cn",
-      "hard_news": 0.95,
+      "score": 25.16,
+      "source_tier": "core",
+      "hard_news": 1.08,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 2,
+        "opinion": 0,
         "jargon": 0
       },
       "source_names": [
-        "IT之家"
+        "Politico Europe"
       ],
       "freshness": 0.25,
-      "representative_title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+      "representative_title": "The owl has landed: Europe’s new bank chief is no Draghi or Lagarde",
       "keywords": [
-        "macbook",
-        "iphone",
-        "苹果",
-        "产品线",
-        "更新平",
-        "air"
+        "thecbank",
+        "tofor",
+        "ino",
+        "andeconomicentral",
+        "heurope",
+        "cos"
       ],
       "article_ids": [
-        11
+        34
       ],
       "urls": [
-        "https://www.ithome.com/1/037/792.htm"
+        "https://www.politico.eu/article/pablo-hernandez-de-cos-new-european-central-bank-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
       ],
       "titles": [
-        "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列"
+        "The owl has landed: Europe’s new bank chief is no Draghi or Lagarde"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Confident Kim’s State Visit to China"
+      },
+      "importance": 0.273
     },
     {
-      "id": "e10",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics",
@@ -471,7 +432,7 @@
       "importance": 0.318
     },
     {
-      "id": "e11",
+      "id": "e10",
       "category": "politics",
       "tags": [
         "politics"
@@ -499,7 +460,7 @@
         "for"
       ],
       "article_ids": [
-        23
+        20
       ],
       "urls": [
         "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
@@ -515,7 +476,7 @@
       "importance": 0.318
     },
     {
-      "id": "e12",
+      "id": "e11",
       "category": "finance",
       "tags": [
         "finance"
@@ -543,7 +504,7 @@
         "in"
       ],
       "article_ids": [
-        35
+        33
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
@@ -559,7 +520,7 @@
       "importance": 0.273
     },
     {
-      "id": "e13",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech"
@@ -587,7 +548,7 @@
         "版本"
       ],
       "article_ids": [
-        34
+        32
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86089"
@@ -600,7 +561,7 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
+      "id": "e13",
       "category": "tech",
       "tags": [
         "tech",
@@ -645,48 +606,51 @@
       "importance": 0.408
     },
     {
-      "id": "e15",
-      "category": "finance",
+      "id": "e14",
+      "category": "politics",
       "tags": [
-        "finance"
+        "politics"
       ],
-      "score": 21.82,
-      "source_tier": "cn",
-      "hard_news": 0.95,
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 3,
+        "opinion": 2,
         "jargon": 0
       },
       "source_names": [
-        "IT之家"
+        "NPR World"
       ],
       "freshness": 0.25,
-      "representative_title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
+      "representative_title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
       "keywords": [
-        "交易时间",
-        "市场",
-        "美股",
-        "全天候开放",
-        "易所",
-        "小时交"
+        "the",
+        "andeadly",
+        "oforeignaqvi",
+        "in",
+        "said",
+        "pakistan"
       ],
       "article_ids": [
-        38
+        26
       ],
       "urls": [
-        "https://www.ithome.com/1/037/790.htm"
+        "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
       ],
       "titles": [
-        "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放"
+        "Pakistan accuses Indian spy agency of orchestrating deadly mine attack"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostafe about two dozen still hostage : N"
+      },
+      "importance": 0.318
     },
     {
-      "id": "e16",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech",
@@ -715,7 +679,7 @@
         "inew"
       ],
       "article_ids": [
-        33
+        30
       ],
       "urls": [
         "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/"
@@ -731,7 +695,7 @@
       "importance": 0.408
     },
     {
-      "id": "e17",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics"
@@ -759,7 +723,7 @@
         "withad"
       ],
       "article_ids": [
-        17
+        15
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/iran-launches-long-delayed-motorcycle-licensing-scheme-for-women"
@@ -775,7 +739,7 @@
       "importance": 0.318
     },
     {
-      "id": "e18",
+      "id": "e17",
       "category": "politics",
       "tags": [
         "politics"
@@ -795,7 +759,7 @@
       "freshness": 0.25,
       "representative_title": "Surfer dies in shark attack in eastern Australia",
       "keywords": [
-        "inarooma",
+        "inew",
         "theastern",
         "shark",
         "andied",
@@ -803,7 +767,7 @@
         "ofor"
       ],
       "article_ids": [
-        18
+        16
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
@@ -814,12 +778,12 @@
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostafe about two dozen still hostage : N"
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
       },
       "importance": 0.318
     },
     {
-      "id": "e19",
+      "id": "e18",
       "category": "politics",
       "tags": [
         "politics"
@@ -847,7 +811,7 @@
         "to"
       ],
       "article_ids": [
-        31
+        28
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower"
@@ -863,7 +827,7 @@
       "importance": 0.318
     },
     {
-      "id": "e20",
+      "id": "e19",
       "category": "politics",
       "tags": [
         "politics"
@@ -878,33 +842,36 @@
         "jargon": 0
       },
       "source_names": [
-        "Al Jazeera"
+        "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+      "representative_title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
       "keywords": [
-        "zelenskyy",
-        "ukraine",
-        "army",
-        "day",
-        "inewill",
-        "attendsaid"
+        "the",
+        "inow",
+        "toforuling",
+        "andivorce",
+        "thathisupreme",
+        "indianot"
       ],
       "article_ids": [
-        37
+        31
       ],
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss"
+        "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk"
       ],
       "titles": [
-        "Zelenskyy attends Ukraine’s Army Day in Kyiv"
+        "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Infrastructure becomes the West’s biggest vulnerability"
+      },
+      "importance": 0.318
     },
     {
-      "id": "e21",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics"
@@ -932,7 +899,7 @@
         "brazilawho"
       ],
       "article_ids": [
-        39
+        36
       ],
       "urls": [
         "https://www.straitstimes.com/world/majority-of-brazils-top-court-backs-law-that-could-reduce-ex-president-bolsonaros-prison-term"
@@ -948,48 +915,7 @@
       "importance": 0.318
     },
     {
-      "id": "e22",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 19.66,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
-      "keywords": [
-        "苹果公",
-        "智能助",
-        "应用户",
-        "公司正",
-        "人工智",
-        "助手打"
-      ],
-      "article_ids": [
-        19
-      ],
-      "urls": [
-        "https://www.ithome.com/1/037/793.htm"
-      ],
-      "titles": [
-        "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e23",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics"
@@ -1017,7 +943,7 @@
         "mexico"
       ],
       "article_ids": [
-        15
+        13
       ],
       "urls": [
         "https://english.elpais.com/international/2026-12-06/mexico-walks-a-fine-line-between-fighting-cartels-and-resisting-us-intervention.html"
@@ -1033,52 +959,7 @@
       "importance": 0.318
     },
     {
-      "id": "e24",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "New York police search for man who punched one-year-old at Brooklyn mall",
-      "keywords": [
-        "the",
-        "manewhon",
-        "ato",
-        "brooklyn",
-        "in",
-        "yorkings"
-      ],
-      "article_ids": [
-        30
-      ],
-      "urls": [
-        "https://www.theguardian.com/us-news/2026/dec/06/new-york-child-punched-mall-manhunt"
-      ],
-      "titles": [
-        "New York police search for man who punched one-year-old at Brooklyn mall"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e25",
+      "id": "e22",
       "category": "finance",
       "tags": [
         "finance",
@@ -1107,7 +988,7 @@
         "in"
       ],
       "article_ids": [
-        24
+        21
       ],
       "urls": [
         "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification"
@@ -1123,7 +1004,7 @@
       "importance": 0.273
     },
     {
-      "id": "e26",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech"
@@ -1164,7 +1045,7 @@
       "importance": 0.0
     },
     {
-      "id": "e27",
+      "id": "e24",
       "category": "other",
       "tags": [],
       "score": 18.37,
@@ -1206,7 +1087,7 @@
       "importance": 0.219
     },
     {
-      "id": "e28",
+      "id": "e25",
       "category": "politics",
       "tags": [
         "politics"
@@ -1247,7 +1128,7 @@
       "importance": 0.0
     },
     {
-      "id": "e29",
+      "id": "e26",
       "category": "politics",
       "tags": [
         "politics"
@@ -1288,7 +1169,7 @@
       "importance": 0.0
     },
     {
-      "id": "e30",
+      "id": "e27",
       "category": "finance",
       "tags": [
         "finance"
@@ -1316,7 +1197,7 @@
         "cpu"
       ],
       "article_ids": [
-        21
+        18
       ],
       "urls": [
         "https://news.mydrivers.com/1/1171/1171283.htm"
@@ -1332,7 +1213,7 @@
       "importance": 0.273
     },
     {
-      "id": "e31",
+      "id": "e28",
       "category": "finance",
       "tags": [
         "finance",
@@ -1361,7 +1242,7 @@
         "快科"
       ],
       "article_ids": [
-        27
+        24
       ],
       "urls": [
         "https://news.mydrivers.com/1/1171/1171282.htm"
@@ -1377,7 +1258,7 @@
       "importance": 0.273
     },
     {
-      "id": "e32",
+      "id": "e29",
       "category": "other",
       "tags": [],
       "score": 17.54,
@@ -1419,7 +1300,7 @@
       "importance": 0.219
     },
     {
-      "id": "e33",
+      "id": "e30",
       "category": "finance",
       "tags": [
         "finance"
@@ -1463,7 +1344,7 @@
       "importance": 0.273
     },
     {
-      "id": "e34",
+      "id": "e31",
       "category": "finance",
       "tags": [
         "finance"
@@ -1504,7 +1385,7 @@
       "importance": 0.0
     },
     {
-      "id": "e35",
+      "id": "e32",
       "category": "finance",
       "tags": [
         "finance"
@@ -1532,7 +1413,7 @@
         "调查"
       ],
       "article_ids": [
-        20
+        17
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-06/10743944.shtml"
@@ -1545,7 +1426,7 @@
       "importance": 0.0
     },
     {
-      "id": "e36",
+      "id": "e33",
       "category": "finance",
       "tags": [
         "finance"
@@ -1589,7 +1470,7 @@
       "importance": 0.273
     },
     {
-      "id": "e37",
+      "id": "e34",
       "category": "finance",
       "tags": [
         "finance"
@@ -1617,7 +1498,7 @@
         "向好发"
       ],
       "article_ids": [
-        12
+        11
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-06/10743824.shtml"
