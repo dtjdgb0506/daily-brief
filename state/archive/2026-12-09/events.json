@@ -1,24 +1,71 @@
 {
-  "generated_at": "2026-12-09T06:53:06",
+  "generated_at": "2026-12-09T15:15:49",
   "run_date": "2026-12-09",
   "window_hours": 24,
   "content_day": "2026-12-08",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-08 当天：79/89 篇）",
-  "article_total": 79,
-  "event_total": 66,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-08 当天：58/67 篇）",
+  "article_total": 58,
+  "event_total": 48,
   "selected": [
-    "e10",
     "e11",
+    "e15",
     "e16",
-    "e20",
-    "e45"
+    "e47",
+    "e48"
   ],
-  "followup": "e31",
-  "warnings": [],
+  "followup": "e25",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
   "events": [
     {
       "id": "e1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 37.56,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Nvidia chip sellers target U.S. data center deals as China curbs hit",
+      "keywords": [
+        "the",
+        "toforules",
+        "u.s.",
+        "chipeople",
+        "nvidiandataccess",
+        "asellersources"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
+      ],
+      "titles": [
+        "Nvidia chip sellers target U.S. data center deals as China curbs hit"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e2",
       "category": "tech",
       "tags": [
         "tech"
@@ -46,7 +93,7 @@
         "withis"
       ],
       "article_ids": [
-        59
+        43
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html"
@@ -62,7 +109,52 @@
       "importance": 0.408
     },
     {
-      "id": "e2",
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 31.6,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump faced up to $104 million in Nvidia-linked stock losses",
+      "keywords": [
+        "the",
+        "trump",
+        "tofinancial",
+        "and",
+        "astock",
+        "invidiat"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+      ],
+      "titles": [
+        "Trump faced up to $104 million in Nvidia-linked stock losses"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Trump names Michael Waltz as White House press secretary"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e4",
       "category": "tech",
       "tags": [
         "tech",
@@ -91,7 +183,7 @@
         "and"
       ],
       "article_ids": [
-        76
+        54
       ],
       "urls": [
         "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals"
@@ -107,7 +199,7 @@
       "importance": 0.408
     },
     {
-      "id": "e3",
+      "id": "e5",
       "category": "tech",
       "tags": [
         "tech",
@@ -137,8 +229,8 @@
         "inot"
       ],
       "article_ids": [
-        18,
-        25
+        16,
+        21
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/us-like-china-but-not-more-state-capitalist-by-ian-bremmer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
@@ -156,7 +248,7 @@
       "importance": 0.492
     },
     {
-      "id": "e4",
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech",
@@ -179,13 +271,13 @@
       "keywords": [
         "the",
         "aitsues",
-        "tonework",
-        "ofor",
-        "thatimespacexain",
-        "and"
+        "ton",
+        "nework",
+        "for",
+        "of"
       ],
       "article_ids": [
-        32
+        25
       ],
       "urls": [
         "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
@@ -201,7 +293,51 @@
       "importance": 0.408
     },
     {
-      "id": "e5",
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "keywords": [
+        "inamed",
+        "thethiopian",
+        "ofirehiwothathishe",
+        "her",
+        "wasuspect",
+        "andeathusband"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese"
+      ],
+      "titles": [
+        "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e8",
       "category": "politics",
       "tags": [
         "politics"
@@ -229,7 +365,7 @@
         "andec"
       ],
       "article_ids": [
-        58
+        42
       ],
       "urls": [
         "https://www.straitstimes.com/world/special-canada-elections-give-carney-a-boost-as-well-as-a-warning"
@@ -245,98 +381,7 @@
       "importance": 0.318
     },
     {
-      "id": "e6",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 27.36,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 5,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
-      "keywords": [
-        "变压器",
-        "数据中心",
-        "桥梁",
-        "万磅",
-        "承重",
-        "美国"
-      ],
-      "article_ids": [
-        10
-      ],
-      "urls": [
-        "https://www.ithome.com/1/038/944.htm"
-      ],
-      "titles": [
-        "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e7",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 27.23,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 2,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 1
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "华为星芒OSTA O1 Pro迎来重磅升级！一口气带来30多项优化--快科技--科技改变未来",
-      "keywords": [
-        "华为星",
-        "科技",
-        "快科",
-        "purai",
-        "星芒",
-        "prosta"
-      ],
-      "article_ids": [
-        36,
-        61
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1171/1171853.htm",
-        "https://news.mydrivers.com/1/1171/1171854.htm"
-      ],
-      "titles": [
-        "华为星芒OSTA O1 Pro迎来重磅升级！一口气带来30多项优化--快科技--科技改变未来",
-        "华为Pura 90系列激活量逼近200万：一抹橘子海 网友眼中的最美Pura--快科技--科技改变未来"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-03",
-        "title": "虚空脸模通关《影之刃零》激动落泪！本人很反差巨漂亮--快科技--科技改变未来"
-      },
-      "importance": 0.492
-    },
-    {
-      "id": "e8",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics"
@@ -364,7 +409,7 @@
         "is"
       ],
       "article_ids": [
-        52
+        38
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss"
@@ -380,7 +425,7 @@
       "importance": 0.318
     },
     {
-      "id": "e9",
+      "id": "e10",
       "category": "politics",
       "tags": [
         "politics"
@@ -395,78 +440,37 @@
         "jargon": 0
       },
       "source_names": [
-        "Guardian World",
-        "NPR World"
+        "BBC World",
+        "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "A far-right party will lead a German state for the first time since the Nazi era",
+      "representative_title": "Trump threatens to cut Ukraine military aid if government shuts down",
       "keywords": [
-        "the",
-        "in",
-        "ofor",
-        "ton",
+        "theurope",
+        "tofromilitary",
         "and",
-        "state"
+        "inot",
+        "ukraine",
+        "on"
       ],
       "article_ids": [
-        43,
-        54
+        12,
+        18
       ],
       "urls": [
-        "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-        "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+        "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
       ],
       "titles": [
-        "A far-right party will lead a German state for the first time since the Nazi era",
-        "Far-right politician elected as German state premier for first time since 1945"
+        "Trump threatens to cut Ukraine military aid if government shuts down",
+        "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
+        "title": "Infrastructure becomes the West’s biggest vulnerability"
       },
       "importance": 0.402
-    },
-    {
-      "id": "e10",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 25.92,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能",
-      "keywords": [
-        "共享网",
-        "功能",
-        "蓝牙共",
-        "网络",
-        "版本",
-        "新增"
-      ],
-      "article_ids": [
-        6
-      ],
-      "urls": [
-        "https://www.ithome.com/1/038/946.htm"
-      ],
-      "titles": [
-        "又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
     },
     {
       "id": "e11",
@@ -497,7 +501,7 @@
         "paradox"
       ],
       "article_ids": [
-        55
+        40
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86114"
@@ -511,51 +515,6 @@
     },
     {
       "id": "e12",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 25.08,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "内存末日烧到二手卡！RTX 3090报价9000元四小时秒出：25人发消息不砍价--快科技--科技改变未来",
-      "keywords": [
-        "科技",
-        "rtx",
-        "显卡",
-        "二手卡",
-        "内存末日烧到二",
-        "快科"
-      ],
-      "article_ids": [
-        57
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1171/1171852.htm"
-      ],
-      "titles": [
-        "内存末日烧到二手卡！RTX 3090报价9000元四小时秒出：25人发消息不砍价--快科技--科技改变未来"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-03",
-        "title": "虚空脸模通关《影之刃零》激动落泪！本人很反差巨漂亮--快科技--科技改变未来"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e13",
       "category": "politics",
       "tags": [
         "politics",
@@ -584,7 +543,7 @@
         "traders"
       ],
       "article_ids": [
-        46
+        34
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html"
@@ -600,51 +559,51 @@
       "importance": 0.318
     },
     {
-      "id": "e14",
-      "category": "finance",
+      "id": "e13",
+      "category": "politics",
       "tags": [
-        "finance"
+        "politics"
       ],
-      "score": 24.34,
+      "score": 24.8,
       "source_tier": "core",
       "hard_news": 0.95,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 2,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
         "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "Australia pauses rate hikes at 18-year high as economy cools",
+      "representative_title": "U.S. Navy sees 14 suicides among aircraft-carrier-deployed in Iran war",
       "keywords": [
-        "theconomy",
+        "the",
+        "andeathsuicideservice",
         "tofor",
-        "asaid",
-        "in",
-        "yearate",
-        "and"
+        "inavy",
+        "attemptsuicide",
+        "warecorded"
       ],
       "article_ids": [
-        26
+        35
       ],
       "urls": [
-        "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html"
+        "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html"
       ],
       "titles": [
-        "Australia pauses rate hikes at 18-year high as economy cools"
+        "U.S. Navy sees 14 suicides among aircraft-carrier-deployed in Iran war"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+        "title": "8 more iPhone Duo apps that put its foldable screen to good use"
       },
-      "importance": 0.273
+      "importance": 0.318
     },
     {
-      "id": "e15",
+      "id": "e14",
       "category": "politics",
       "tags": [
         "politics",
@@ -673,8 +632,8 @@
         "with"
       ],
       "article_ids": [
-        8,
-        45
+        6,
+        33
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/08/india-modi-trade-eu-us-canada-west-economy-geopolitics-alignment/",
@@ -692,7 +651,7 @@
       "importance": 0.402
     },
     {
-      "id": "e16",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech"
@@ -720,7 +679,7 @@
         "镜头"
       ],
       "article_ids": [
-        22
+        19
       ],
       "urls": [
         "https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -733,7 +692,7 @@
       "importance": 0.0
     },
     {
-      "id": "e17",
+      "id": "e16",
       "category": "tech",
       "tags": [
         "tech",
@@ -762,7 +721,7 @@
         "索尔"
       ],
       "article_ids": [
-        70
+        50
       ],
       "urls": [
         "https://www.ifanr.com/1699618?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -775,7 +734,7 @@
       "importance": 0.0
     },
     {
-      "id": "e18",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -803,7 +762,7 @@
         "hackers"
       ],
       "article_ids": [
-        67
+        47
       ],
       "urls": [
         "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
@@ -819,7 +778,7 @@
       "importance": 0.408
     },
     {
-      "id": "e19",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -844,10 +803,10 @@
         "tofrom",
         "ithathere",
         "nvidiain",
-        "on"
+        "out"
       ],
       "article_ids": [
-        66
+        46
       ],
       "urls": [
         "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
@@ -858,16 +817,16 @@
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostafe about two dozen still hostage : N"
       },
       "importance": 0.408
     },
     {
-      "id": "e20",
+      "id": "e19",
       "category": "finance",
       "tags": [
         "finance",
-        "politics"
+        "tech"
       ],
       "score": 22.13,
       "source_tier": "core",
@@ -879,33 +838,36 @@
         "jargon": 0
       },
       "source_names": [
-        "Politico Europe"
+        "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "En 2027, l’Etat mobilisera des moyens hors norme pour la présidentielle et les législatives",
+      "representative_title": "S&P 500 on pace for average 2026 returnZoom In IconZoom In Icon",
       "keywords": [
-        "det",
-        "desidentielleurosure",
-        "laun",
-        "len",
-        "pr",
-        "lesest"
+        "the",
+        "ofor",
+        "in",
+        "on",
+        "to",
+        "is"
       ],
       "article_ids": [
-        4
+        55
       ],
       "urls": [
-        "https://www.politico.eu/article/en-2027-letat-mobilisera-des-moyens-hors-norme-pour-la-presidentielle-et-les-legislatives/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
       ],
       "titles": [
-        "En 2027, l’Etat mobilisera des moyens hors norme pour la présidentielle et les législatives"
+        "S&P 500 on pace for average 2026 returnZoom In IconZoom In Icon"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.273
     },
     {
-      "id": "e21",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -933,7 +895,7 @@
         "she"
       ],
       "article_ids": [
-        51
+        37
       ],
       "urls": [
         "https://english.elpais.com/society/2026-12-08/they-took-away-her-innocent-view-of-the-world-the-family-of-a-meta-content-moderator-who-died-by-suicide-takes-on-big-tech.html"
@@ -949,7 +911,7 @@
       "importance": 0.408
     },
     {
-      "id": "e22",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech"
@@ -967,7 +929,7 @@
         "TechCrunch"
       ],
       "freshness": 0.25,
-      "representative_title": "Roblox brings its AI game creation tool Build to the US",
+      "representative_title": "Roblox brings its AI game-creation tool Build to the US",
       "keywords": [
         "the",
         "tofor",
@@ -983,7 +945,7 @@
         "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
       ],
       "titles": [
-        "Roblox brings its AI game creation tool Build to the US"
+        "Roblox brings its AI game-creation tool Build to the US"
       ],
       "is_followup": true,
       "followup_of": {
@@ -993,223 +955,7 @@
       "importance": 0.408
     },
     {
-      "id": "e23",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 21.53,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒",
-      "keywords": [
-        "中国家安",
-        "王毅会见蒙",
-        "蒙古国",
-        "中蒙方",
-        "发展",
-        "安全委"
-      ],
-      "article_ids": [
-        49
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15424094.html"
-      ],
-      "titles": [
-        "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e24",
-      "category": "other",
-      "tags": [],
-      "score": 21.36,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report rev",
-      "keywords": [
-        "and",
-        "the",
-        "inearly",
-        "ofromenopause",
-        "reporton",
-        "women"
-      ],
-      "article_ids": [
-        24
-      ],
-      "urls": [
-        "https://www.theguardian.com/society/2026/dec/09/heavy-periods-responsible-for-nearly-35000-hospitalisations-in-australia-in-a-single-year-new-report-reveals"
-      ],
-      "titles": [
-        "Bleeding from heavy periods responsible for nearly 35,000 hospitalisations in Australia in a single year, new report rev"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.219
-    },
-    {
-      "id": "e25",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 21.33,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Stalling the restoration of parliament would be a ‘travesty’ for disabled people, says MP",
-      "keywords": [
-        "the",
-        "oforestoration",
-        "ton",
-        "and",
-        "in",
-        "would"
-      ],
-      "article_ids": [
-        17
-      ],
-      "urls": [
-        "https://www.politico.eu/article/uk-labour-mp-westminster-restoration-improve-accessibility-disabled-people/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Stalling the restoration of parliament would be a ‘travesty’ for disabled people, says MP"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e26",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 21.33,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "India's SpiceJet sees auditor quit, flights grounded as Iran war weighs",
-      "keywords": [
-        "the",
-        "tofinancial",
-        "spicejethat",
-        "and",
-        "airline",
-        "in"
-      ],
-      "article_ids": [
-        30
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html"
-      ],
-      "titles": [
-        "India's SpiceJet sees auditor quit, flights grounded as Iran war weighs"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e27",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 21.33,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "China's imports surge most in over five years as exports slow for second month",
-      "keywords": [
-        "thexportsecond",
-        "and",
-        "in",
-        "tofromonthave",
-        "for",
-        "as"
-      ],
-      "article_ids": [
-        31
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html"
-      ],
-      "titles": [
-        "China's imports surge most in over five years as exports slow for second month"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e28",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics"
@@ -1237,7 +983,7 @@
         "of"
       ],
       "article_ids": [
-        71
+        51
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
@@ -1253,7 +999,7 @@
       "importance": 0.318
     },
     {
-      "id": "e29",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech",
@@ -1282,7 +1028,7 @@
         "ithathis"
       ],
       "article_ids": [
-        56
+        41
       ],
       "urls": [
         "https://arstechnica.com/cars/2026/12/after-efficiency-and-performance-lucids-new-platform-focuses-on-cost/"
@@ -1298,7 +1044,7 @@
       "importance": 0.408
     },
     {
-      "id": "e30",
+      "id": "e24",
       "category": "tech",
       "tags": [
         "tech",
@@ -1327,7 +1073,7 @@
         "people"
       ],
       "article_ids": [
-        60
+        44
       ],
       "urls": [
         "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/"
@@ -1343,7 +1089,7 @@
       "importance": 0.408
     },
     {
-      "id": "e31",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech",
@@ -1372,7 +1118,7 @@
         "使用"
       ],
       "article_ids": [
-        9
+        8
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86113"
@@ -1388,48 +1134,7 @@
       "importance": 0.608
     },
     {
-      "id": "e32",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.59,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "中新网评：“WANPY顽皮”卖个宠物粮，何须拿AI擦边-中新网",
-      "keywords": [
-        "ai",
-        "生成",
-        "擦边",
-        "品牌",
-        "中新网评",
-        "内容"
-      ],
-      "article_ids": [
-        11
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-08/10745187.shtml"
-      ],
-      "titles": [
-        "中新网评：“WANPY顽皮”卖个宠物粮，何须拿AI擦边-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e33",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1457,7 +1162,7 @@
         "有人味"
       ],
       "article_ids": [
-        37
+        28
       ],
       "urls": [
         "https://www.ifanr.com/1699414?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1470,48 +1175,7 @@
       "importance": 0.0
     },
     {
-      "id": "e34",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.59,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满",
-      "keywords": [
-        "音乐参与",
-        "用户强烈不",
-        "suno",
-        "youtube",
-        "ai",
-        "订阅分"
-      ],
-      "article_ids": [
-        48
-      ],
-      "urls": [
-        "https://www.ithome.com/1/038/945.htm"
-      ],
-      "titles": [
-        "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e35",
+      "id": "e27",
       "category": "politics",
       "tags": [
         "politics"
@@ -1539,7 +1203,7 @@
         "minesince"
       ],
       "article_ids": [
-        7
+        5
       ],
       "urls": [
         "https://english.elpais.com/international/2026-12-08/from-ukraine-to-myanmar-antipersonnel-mines-are-back-as-conflicts-surge-across-the-world.html"
@@ -1555,7 +1219,51 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "keywords": [
+        "theastrapped",
+        "toforefugees",
+        "in",
+        "and",
+        "yemen",
+        "get"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen"
+      ],
+      "titles": [
+        "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -1583,7 +1291,7 @@
         "asparkstars"
       ],
       "article_ids": [
-        27
+        22
       ],
       "urls": [
         "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
@@ -1599,7 +1307,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -1627,7 +1335,7 @@
         "macron"
       ],
       "article_ids": [
-        34
+        26
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/macron-announces-eight-more-french-nuclear-reactors-despite-cost-climate-concerns"
@@ -1643,56 +1351,11 @@
       "importance": 0.318
     },
     {
-      "id": "e38",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics",
         "tech"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "How automating retirement savings can help you stay on track",
-      "keywords": [
-        "tofinancial",
-        "the",
-        "in",
-        "retirementhat",
-        "youp",
-        "youre"
-      ],
-      "article_ids": [
-        40
-      ],
-      "urls": [
-        "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html"
-      ],
-      "titles": [
-        "How automating retirement savings can help you stay on track"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e39",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
       ],
       "score": 20.36,
       "source_tier": "core",
@@ -1711,13 +1374,13 @@
       "keywords": [
         "the",
         "ofrom",
+        "andamascusecurity",
         "in",
         "ton",
-        "andamascusecurity",
         "syriansince"
       ],
       "article_ids": [
-        41
+        29
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/syrians-brave-winter-cold-to-celebrate-two-years-since-assads-fall"
@@ -1733,7 +1396,7 @@
       "importance": 0.318
     },
     {
-      "id": "e40",
+      "id": "e32",
       "category": "politics",
       "tags": [
         "politics"
@@ -1748,80 +1411,36 @@
         "jargon": 0
       },
       "source_names": [
-        "Politico Europe"
+        "NPR World"
       ],
       "freshness": 0.25,
-      "representative_title": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
+      "representative_title": "A far-right party will lead a German state for the first time since the Nazi era",
       "keywords": [
-        "theyes",
-        "tofrench",
-        "inational",
-        "governmenthat",
-        "on",
-        "budget"
+        "theras",
+        "for",
+        "inazi",
+        "ofar-rightime",
+        "state",
+        "germany"
       ],
       "article_ids": [
-        47
+        31
       ],
       "urls": [
-        "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
       ],
       "titles": [
-        "All eyes on Le Pen as French government triggers budget ultimatum in parliament"
+        "A far-right party will lead a German state for the first time since the Nazi era"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "Hezbollah vows protests over Lebanese government move"
+        "title": "Unclaimed money: Why state listings can hide large sums"
       },
       "importance": 0.318
     },
     {
-      "id": "e41",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "LNG tanker attacked in Hormuz; Vance talks U.S. strategy on Iran",
-      "keywords": [
-        "the",
-        "onot",
-        "of",
-        "in",
-        "to",
-        "thatankerisk"
-      ],
-      "article_ids": [
-        62
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
-      ],
-      "titles": [
-        "LNG tanker attacked in Hormuz; Vance talks U.S. strategy on Iran"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e42",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1849,7 +1468,7 @@
         "with"
       ],
       "article_ids": [
-        64
+        45
       ],
       "urls": [
         "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors"
@@ -1865,7 +1484,7 @@
       "importance": 0.318
     },
     {
-      "id": "e43",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics",
@@ -1894,7 +1513,7 @@
         "andec"
       ],
       "article_ids": [
-        68
+        48
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/museum-hopes-to-resume-search-for-viking-ship-in-cuba-if-blockade-eases"
@@ -1910,136 +1529,7 @@
       "importance": 0.318
     },
     {
-      "id": "e44",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "tech"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Doing more for cell therapy patients",
-      "keywords": [
-        "theurope",
-        "and",
-        "inew",
-        "ton",
-        "therapy",
-        "oforeview"
-      ],
-      "article_ids": [
-        72
-      ],
-      "urls": [
-        "https://www.politico.eu/sponsored-content/doing-more-for-cell-therapy-patients/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Doing more for cell therapy patients"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e45",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 20.25,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "日本三季度GDP按年率计算萎缩0.8%-中新网",
-      "keywords": [
-        "日本三",
-        "三季度",
-        "年率计算萎",
-        "萎缩",
-        "gdp",
-        "按年"
-      ],
-      "article_ids": [
-        23
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-08/10745145.shtml"
-      ],
-      "titles": [
-        "日本三季度GDP按年率计算萎缩0.8%-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e46",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 20.25,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "尼泊尔将“8·26”泥石流灾区认定期限延长3个月-中新网",
-      "keywords": [
-        "尼泊尔将",
-        "认定期限延",
-        "灾区认",
-        "延长",
-        "个月",
-        "泥石流灾害"
-      ],
-      "article_ids": [
-        73
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-08/10745205.shtml"
-      ],
-      "titles": [
-        "尼泊尔将“8·26”泥石流灾区认定期限延长3个月-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e47",
+      "id": "e35",
       "category": "finance",
       "tags": [
         "finance"
@@ -2067,7 +1557,7 @@
         "isurvey"
       ],
       "article_ids": [
-        69
+        49
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
@@ -2083,51 +1573,7 @@
       "importance": 0.273
     },
     {
-      "id": "e48",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 19.66,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "机器人营业员上岗！优必选联合中国电信发布小优：计划进驻数万家营业厅--快科技--科技改变未来",
-      "keywords": [
-        "机器人形机",
-        "营业厅",
-        "科技",
-        "电信",
-        "小优必选",
-        "快科"
-      ],
-      "article_ids": [
-        13
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1171/1171855.htm"
-      ],
-      "titles": [
-        "机器人营业员上岗！优必选联合中国电信发布小优：计划进驻数万家营业厅--快科技--科技改变未来"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-03",
-        "title": "虚空脸模通关《影之刃零》激动落泪！本人很反差巨漂亮--快科技--科技改变未来"
-      },
-      "importance": 0.608
-    },
-    {
-      "id": "e49",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics"
@@ -2155,7 +1601,7 @@
         "mercenaries"
       ],
       "article_ids": [
-        14
+        10
       ],
       "urls": [
         "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds"
@@ -2171,7 +1617,7 @@
       "importance": 0.318
     },
     {
-      "id": "e50",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics"
@@ -2186,36 +1632,36 @@
         "jargon": 0
       },
       "source_names": [
-        "BBC World"
+        "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "representative_title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
       "keywords": [
-        "theurope",
-        "tofrom",
-        "and",
-        "inotrump",
-        "us",
-        "on"
+        "thelectoral",
+        "ineweakened",
+        "ofor",
+        "to",
+        "andemocracy",
+        "with"
       ],
       "article_ids": [
-        21
+        13
       ],
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes"
       ],
       "titles": [
-        "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down"
+        "What Modi’s divisive new electoral map means for India’s weakened democracy"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "Trump names Michael Waltz as White House press secretary"
+        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
       },
       "importance": 0.318
     },
     {
-      "id": "e51",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics"
@@ -2243,7 +1689,7 @@
         "atlanticouncil"
       ],
       "article_ids": [
-        5
+        4
       ],
       "urls": [
         "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-names-robert-peters-vice-president-and-senior-director-of-scowcroft-center/"
@@ -2259,7 +1705,7 @@
       "importance": 0.318
     },
     {
-      "id": "e52",
+      "id": "e39",
       "category": "politics",
       "tags": [
         "politics"
@@ -2287,7 +1733,7 @@
         "wasaid"
       ],
       "article_ids": [
-        29
+        24
       ],
       "urls": [
         "https://thediplomat.com/2026/12/the-price-of-protest-in-pakistan-administered-kashmir/"
@@ -2303,7 +1749,7 @@
       "importance": 0.318
     },
     {
-      "id": "e53",
+      "id": "e40",
       "category": "politics",
       "tags": [
         "politics"
@@ -2331,7 +1777,7 @@
         "ukrainiansawhat"
       ],
       "article_ids": [
-        77
+        56
       ],
       "urls": [
         "https://www.atlanticcouncil.org/dispatches/what-i-saw-in-kyiv-and-how-ukrainians-want-the-war-to-end/"
@@ -2347,46 +1793,7 @@
       "importance": 0.318
     },
     {
-      "id": "e54",
-      "category": "other",
-      "tags": [],
-      "score": 18.31,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "巴基斯坦西北部一客车坠谷 至少9死6伤-中新网",
-      "keywords": [
-        "斯坦西北",
-        "巴基斯",
-        "北部一客",
-        "客车坠谷",
-        "至少",
-        "事故"
-      ],
-      "article_ids": [
-        65
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-08/10745117.shtml"
-      ],
-      "titles": [
-        "巴基斯坦西北部一客车坠谷 至少9死6伤-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e55",
+      "id": "e41",
       "category": "politics",
       "tags": [
         "politics",
@@ -2415,7 +1822,7 @@
         "specialike"
       ],
       "article_ids": [
-        42
+        30
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/trump-may-end-up-driving-britain-back-toward-europe-by-charles-tannock-and-wojciech-solak-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2431,7 +1838,7 @@
       "importance": 0.318
     },
     {
-      "id": "e56",
+      "id": "e42",
       "category": "politics",
       "tags": [
         "politics"
@@ -2459,7 +1866,7 @@
         "russias"
       ],
       "article_ids": [
-        44
+        32
       ],
       "urls": [
         "https://www.atlanticcouncil.org/dispatches/not-quite-mercenaries-are-russias-foreign-fighters-mercenaries-combatants-or-trafficking-victims/"
@@ -2475,7 +1882,7 @@
       "importance": 0.318
     },
     {
-      "id": "e57",
+      "id": "e43",
       "category": "politics",
       "tags": [
         "politics",
@@ -2504,7 +1911,7 @@
         "russian"
       ],
       "article_ids": [
-        50
+        36
       ],
       "urls": [
         "https://thediplomat.com/2026/12/can-pakistan-and-russia-turn-political-goodwill-into-an-economic-partnership/"
@@ -2520,7 +1927,7 @@
       "importance": 0.318
     },
     {
-      "id": "e58",
+      "id": "e44",
       "category": "finance",
       "tags": [
         "finance"
@@ -2548,7 +1955,7 @@
         "that"
       ],
       "article_ids": [
-        75
+        53
       ],
       "urls": [
         "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/"
@@ -2564,87 +1971,7 @@
       "importance": 0.273
     },
     {
-      "id": "e59",
-      "category": "other",
-      "tags": [],
-      "score": 17.44,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元",
-      "keywords": [
-        "存储卡发售价",
-        "gblue",
-        "雷克沙",
-        "se",
-        "mb",
-        "之家"
-      ],
-      "article_ids": [
-        63
-      ],
-      "urls": [
-        "https://www.ithome.com/1/038/943.htm"
-      ],
-      "titles": [
-        "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e60",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 17.13,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "柬埔寨第五座“澜湄书屋”在金边启用-中新网",
-      "keywords": [
-        "澜湄书屋",
-        "柬埔寨第五座",
-        "金边启用",
-        "在金",
-        "中国",
-        "柬中新网"
-      ],
-      "article_ids": [
-        16
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-08/10745218.shtml"
-      ],
-      "titles": [
-        "柬埔寨第五座“澜湄书屋”在金边启用-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e61",
+      "id": "e45",
       "category": "finance",
       "tags": [
         "finance"
@@ -2672,7 +1999,7 @@
         "issing"
       ],
       "article_ids": [
-        35
+        27
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/woodford-nobel-prize-should-not-renew-interest-in-forward-guidance-by-otmar-issing-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2688,7 +2015,7 @@
       "importance": 0.273
     },
     {
-      "id": "e62",
+      "id": "e46",
       "category": "finance",
       "tags": [
         "finance"
@@ -2716,7 +2043,7 @@
         "is"
       ],
       "article_ids": [
-        74
+        52
       ],
       "urls": [
         "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/"
@@ -2732,7 +2059,7 @@
       "importance": 0.273
     },
     {
-      "id": "e63",
+      "id": "e47",
       "category": "other",
       "tags": [],
       "score": 16.46,
@@ -2758,7 +2085,7 @@
         "科学家发现一种隐"
       ],
       "article_ids": [
-        15
+        11
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86116"
@@ -2771,48 +2098,7 @@
       "importance": 0.0
     },
     {
-      "id": "e64",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 16.35,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "中外地理标志产品河北保定同台相约寻商机-中新网",
-      "keywords": [
-        "河北保定同台相约寻商机",
-        "地理标志产",
-        "产品河",
-        "中国际",
-        "大会",
-        "中外地"
-      ],
-      "article_ids": [
-        20
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-08/10745207.shtml"
-      ],
-      "titles": [
-        "中外地理标志产品河北保定同台相约寻商机-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e65",
+      "id": "e48",
       "category": "other",
       "tags": [],
       "score": 14.32,
@@ -2838,54 +2124,13 @@
         "保护"
       ],
       "article_ids": [
-        28
+        23
       ],
       "urls": [
         "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign"
       ],
       "titles": [
         "影石终于想明白了，自拍屏该怎么做"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e66",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 11.12,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 4
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "把服务前移至高校科创策源最前沿 第二十届上海“金洽会”闭幕-中新网",
-      "keywords": [
-        "金融资",
-        "服务前移至高",
-        "上海",
-        "金洽会",
-        "高校科创策源",
-        "二十届上"
-      ],
-      "article_ids": [
-        38
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-08/10745193.shtml"
-      ],
-      "titles": [
-        "把服务前移至高校科创策源最前沿 第二十届上海“金洽会”闭幕-中新网"
       ],
       "is_followup": false,
       "followup_of": null,
