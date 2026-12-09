@@ -1,0 +1,2981 @@
+{
+  "generated_at": "2026-12-10T06:53:25",
+  "run_date": "2026-12-10",
+  "window_hours": 24,
+  "content_day": "2026-12-09",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-09 当天：73/81 篇）",
+  "article_total": 73,
+  "event_total": 68,
+  "selected": [
+    "e1",
+    "e4",
+    "e16",
+    "e22",
+    "e37"
+  ],
+  "followup": "e3",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 28.51,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻",
+      "keywords": [
+        "时报起",
+        "纽约时窃",
+        "grok",
+        "所有",
+        "窃取其新闻",
+        "spacex"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86126"
+      ],
+      "titles": [
+        "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Sweden releases Baltic Sea tanker seized over sanctions",
+      "keywords": [
+        "the",
+        "on",
+        "itof",
+        "in",
+        "said",
+        "and"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/sweden-releases-tanker-seized-in-may-on-suspicion-of-sailing-under-false-flag"
+      ],
+      "titles": [
+        "Sweden releases Baltic Sea tanker seized over sanctions"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 27.93,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ohio mother charged in fatal shooting of 2 girls who fought with her daughter",
+      "keywords": [
+        "thelementary",
+        "andaughter",
+        "tof",
+        "inot",
+        "her",
+        "shootingirlsaid"
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/united-states/an-ohio-mother-has-been-charged-in-the-fatal-shooting-of-2-girls-who-fought-with-her-daughter"
+      ],
+      "titles": [
+        "Ohio mother charged in fatal shooting of 2 girls who fought with her daughter"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e4",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 27.22,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级",
+      "keywords": [
+        "享界",
+        "g9",
+        "彭磊宣",
+        "销量前",
+        "宣布享",
+        "suv"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.ithome.com/1/039/548.htm"
+      ],
+      "titles": [
+        "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 27.19,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World",
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "keywords": [
+        "thenergy",
+        "and",
+        "tofor",
+        "in",
+        "iran",
+        "on"
+      ],
+      "article_ids": [
+        31,
+        61
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+        "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
+      ],
+      "titles": [
+        "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+        "Iran shutdown over flu surge and fuel shortages"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e6",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.65,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Defense One",
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China’s Test an Escalation in Space Weaponization",
+      "keywords": [
+        "the",
+        "tof",
+        "thatest",
+        "in",
+        "space",
+        "chinandefense"
+      ],
+      "article_ids": [
+        1,
+        64
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/",
+        "https://www.defenseone.com/threats/2026/12/top-space-force-officer-invokes-chinese-space-weapon-test-budget-plea-congress/417651/"
+      ],
+      "titles": [
+        "China’s Test an Escalation in Space Weaponization",
+        "Top Space Force officer invokes Chinese space weapon test in budget plea to Congress"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e7",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 26.6,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+      "keywords": [
+        "andramacting",
+        "the",
+        "for",
+        "nominations",
+        "bestenzing",
+        "in"
+      ],
+      "article_ids": [
+        69
+      ],
+      "urls": [
+        "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027"
+      ],
+      "titles": [
+        "My Brilliant Career and Tenzing lead 2027 Aacta award nominations"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e8",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.43,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "keywords": [
+        "aiton",
+        "the",
+        "ofor",
+        "in",
+        "and",
+        "thatrack"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+      ],
+      "titles": [
+        "A landmark report forecast AI doom by 2030. We checked if it’s on track"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.43,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+      "keywords": [
+        "ton",
+        "the",
+        "rivian",
+        "andata",
+        "in",
+        "thateslas"
+      ],
+      "article_ids": [
+        62
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+      ],
+      "titles": [
+        "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.43,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "keywords": [
+        "the",
+        "and",
+        "ton",
+        "ain",
+        "agentstartup",
+        "agentphone"
+      ],
+      "article_ids": [
+        65
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+      ],
+      "titles": [
+        "AgentPhone raises $4.5M to give AI agents their own phone numbers"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.95,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "keywords": [
+        "tof",
+        "the",
+        "ais",
+        "and",
+        "that",
+        "for"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Anthropic tries to block Claude AI from being used to crack security systems"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.12,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "keywords": [
+        "the",
+        "toflights",
+        "and",
+        "in",
+        "japan",
+        "airlinesystem"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Flights cancelled across Japan after outage hits travel software firm Amadeus"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "CNBC to launch new digital subscriptions, AI-powered investing tools",
+      "keywords": [
+        "the",
+        "tofrom",
+        "andigitalaunch",
+        "cnbc",
+        "will",
+        "subscriptionew"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html"
+      ],
+      "titles": [
+        "CNBC to launch new digital subscriptions, AI-powered investing tools"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "FBI warns hackers can strike in under three hours as AI speeds attacks",
+      "keywords": [
+        "the",
+        "tofbis",
+        "in",
+        "attacks",
+        "and",
+        "as"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+      ],
+      "titles": [
+        "FBI warns hackers can strike in under three hours as AI speeds attacks"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Wealthy households face AI cyberattack risks",
+      "keywords": [
+        "the",
+        "tofrom",
+        "and",
+        "in",
+        "wealthy",
+        "are"
+      ],
+      "article_ids": [
+        63
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
+      ],
+      "titles": [
+        "Wealthy households face AI cyberattack risks"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "泰国工业园区2026财年投资额创历史新高-中新网",
+      "keywords": [
+        "工业园区",
+        "投资额创",
+        "泰国工",
+        "财年投",
+        "创历史新高",
+        "中新网"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-09/10745846.shtml"
+      ],
+      "titles": [
+        "泰国工业园区2026财年投资额创历史新高-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.89,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
+      "keywords": [
+        "ai",
+        "用户",
+        "工作",
+        "agent",
+        "积累的",
+        "模型"
+      ],
+      "article_ids": [
+        66
+      ],
+      "urls": [
+        "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-04",
+        "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e18",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 23.62,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A new €2.4 billion annual aviation bill",
+      "keywords": [
+        "thets",
+        "ofor",
+        "is",
+        "in",
+        "ton",
+        "and"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.politico.eu/sponsored-content/a-new-e2-4-billion-annual-aviation-bill/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "A new €2.4 billion annual aviation bill"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e19",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 23.59,
+      "source_tier": "analysis",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Atlantic Council"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship",
+      "keywords": [
+        "theconomicanada",
+        "andeals",
+        "oforeviewith",
+        "on",
+        "mexico",
+        "in"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/"
+      ],
+      "titles": [
+        "‘Skinny deals’ are the path forward for the US–Mexico economic relationship"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e20",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.59,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "David Dorfman, the child actor from ‘The Ring,’ is one of the lawyers who questioned Jensen Huang in the Nvidia case",
+      "keywords": [
+        "the",
+        "invidia",
+        "ofrom",
+        "andorfman",
+        "ton",
+        "he"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://english.elpais.com/people/2026-12-09/david-dorfman-the-child-actor-from-the-ring-is-one-of-the-lawyers-who-questioned-jensen-huang-in-the-nvidia-case.html"
+      ],
+      "titles": [
+        "David Dorfman, the child actor from ‘The Ring,’ is one of the lawyers who questioned Jensen Huang in the Nvidia case"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 23.47,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "keywords": [
+        "the",
+        "in",
+        "ofor",
+        "and",
+        "weapons",
+        "ton"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/"
+      ],
+      "titles": [
+        "The UK Plans to Arm Police With £120 Million Worth of Weapons"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e22",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 23.28,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "香港首次在 12 月录得雷暴",
+      "keywords": [
+        "香港首",
+        "录得雷",
+        "雷暴",
+        "首次在",
+        "月录以来",
+        "所有"
+      ],
+      "article_ids": [
+        56
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86124"
+      ],
+      "titles": [
+        "香港首次在 12 月录得雷暴"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 23.25,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Why PM Modi Visited a Disputed Hill in Tamil Nadu on December 6",
+      "keywords": [
+        "the",
+        "inadu",
+        "ton",
+        "ofor",
+        "thathirupparankundram",
+        "modit"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/why-pm-modi-visited-a-disputed-hill-in-tamil-nadu-on-december-6/"
+      ],
+      "titles": [
+        "Why PM Modi Visited a Disputed Hill in Tamil Nadu on December 6"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 23.07,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "三星挤牙膏挤到2028年！曝S28电池仅6000mAh：国产旗舰2024年就做到了--快科技--科技改变未来",
+      "keywords": [
+        "电池容",
+        "mah",
+        "三星挤牙膏挤到",
+        "科技",
+        "国产旗",
+        "快科"
+      ],
+      "article_ids": [
+        57
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1172/1172177.htm"
+      ],
+      "titles": [
+        "三星挤牙膏挤到2028年！曝S28电池仅6000mAh：国产旗舰2024年就做到了--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e25",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.8,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发",
+      "keywords": [
+        "lumen",
+        "iqoo",
+        "版本",
+        "异环",
+        "骁龙",
+        "高通骁"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.ithome.com/1/039/547.htm"
+      ],
+      "titles": [
+        "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.8,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家",
+      "keywords": [
+        "模型的用量",
+        "token",
+        "openrouter",
+        "ai",
+        "agent",
+        "到了"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.ifanr.com/1699870?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "人类已经不是 AI 最大的用户：3130万亿Token智能体接管八成 ，国产模型成最大赢家"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e27",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 22.36,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+      "keywords": [
+        "the",
+        "on",
+        "tofor",
+        "trading",
+        "in",
+        "insider"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/"
+      ],
+      "titles": [
+        "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial."
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.3,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+      "keywords": [
+        "the",
+        "inot",
+        "and",
+        "of",
+        "saudiran-backed",
+        "strike"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+      ],
+      "titles": [
+        "Iran-backed Houthi rebels strike skyscraper in Saudi capital"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 22.14,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Will 2027 Be the Year of the Global Euro? by Barry Eichengreen",
+      "keywords": [
+        "theuron",
+        "tof",
+        "year",
+        "beichengreen",
+        "global",
+        "will"
+      ],
+      "article_ids": [
+        67
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/europe-wants-to-globalize-the-euro-but-not-taking-steps-by-barry-eichengreen-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Will 2027 Be the Year of the Global Euro? by Barry Eichengreen"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e30",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 21.99,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "keywords": [
+        "the",
+        "oforecords",
+        "and",
+        "tor",
+        "in",
+        "vinyl"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/"
+      ],
+      "titles": [
+        "Vinyl in 2026: The state of an unlikely music-industry survivor"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e31",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "and",
+        "aisafety",
+        "trumpresident"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
+      ],
+      "titles": [
+        "The AI industry’s era of ‘tremendous self-policing’ is over"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e32",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.5,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China’s AI Development Hits a Critical Crossroads",
+      "keywords": [
+        "andomestichinese",
+        "the",
+        "ton",
+        "in",
+        "aits",
+        "china"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/chinas-ai-development-hits-a-critical-crossroads/"
+      ],
+      "titles": [
+        "China’s AI Development Hits a Critical Crossroads"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e33",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 21.45,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Foreign Policy"
+      ],
+      "freshness": 0.25,
+      "representative_title": "West Papua Riots Reflect Anger at IndonesiaSearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX iconL",
+      "keywords": [
+        "the",
+        "and",
+        "tofor",
+        "in",
+        "southave",
+        "papuafricathathiskipresident"
+      ],
+      "article_ids": [
+        40,
+        59
+      ],
+      "urls": [
+        "https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/",
+        "https://foreignpolicy.com/2026/12/09/south-africa-us-trump-ramaphosa-g20/"
+      ],
+      "titles": [
+        "West Papua Riots Reflect Anger at IndonesiaSearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX iconL",
+        "America's Seismic Rupture With South Africa and How to Repair ItSearch IconShare iconCopy Link iconEmail iconFacebook ic"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+      "keywords": [
+        "thexpertshe",
+        "oforwandat",
+        "and",
+        "coulibaly",
+        "in",
+        "as"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23"
+      ],
+      "titles": [
+        "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e35",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "European air and defence industry booms amid Russia fears",
+      "keywords": [
+        "theuropean",
+        "in",
+        "tofears",
+        "andefenceurope",
+        "industry",
+        "asaid"
+      ],
+      "article_ids": [
+        70
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/european-air-and-defence-industry-booms-amid-russia-fears"
+      ],
+      "titles": [
+        "European air and defence industry booms amid Russia fears"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e36",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "NATO downplays Kushner’s Ukraine security guarantee talks",
+      "keywords": [
+        "theurope",
+        "natoforussiany",
+        "ton",
+        "security",
+        "andownplaysaid.",
+        "ukraine"
+      ],
+      "article_ids": [
+        72
+      ],
+      "urls": [
+        "https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "NATO downplays Kushner’s Ukraine security guarantee talks"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e37",
+      "category": "other",
+      "tags": [],
+      "score": 20.81,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "顺丰回应被曝明知骗局仍配合发货：涉事人员已停职配合调查 相关商家暂停发货-中新网",
+      "keywords": [
+        "配合调查",
+        "发货",
+        "相关商家",
+        "顺丰回",
+        "涉事人员已",
+        "回应被曝明"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-09/10745852.shtml"
+      ],
+      "titles": [
+        "顺丰回应被曝明知骗局仍配合发货：涉事人员已停职配合调查 相关商家暂停发货-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e38",
+      "category": "other",
+      "tags": [],
+      "score": 20.81,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决-中新网",
+      "keywords": [
+        "阿尔维斯",
+        "西班牙最",
+        "法院",
+        "无罪判",
+        "最高法",
+        "巴西国脚"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-09/10745848.shtml"
+      ],
+      "titles": [
+        "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e39",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "andragosimple",
+        "thaturntag",
+        "was"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+      ],
+      "titles": [
+        "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e40",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else's, too",
+      "keywords": [
+        "theveryone",
+        "tof",
+        "ithathis",
+        "myou",
+        "andevice",
+        "for"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+      ],
+      "titles": [
+        "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else's, too"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "8 more iPhone Duo apps that put its foldable screen to good use"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e41",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Fraud prevention as a catalyst for growth",
+      "keywords": [
+        "the",
+        "tofor",
+        "fraud",
+        "as",
+        "and",
+        "prevention"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+      ],
+      "titles": [
+        "Fraud prevention as a catalyst for growth"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e42",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "keywords": [
+        "andots",
+        "the",
+        "ofor",
+        "with",
+        "google",
+        "to"
+      ],
+      "article_ids": [
+        52
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+      ],
+      "titles": [
+        "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e43",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Valve 更新 Steam 客户端支持后量子加密",
+      "keywords": [
+        "后量子加",
+        "加密算",
+        "客户端支",
+        "steam",
+        "更新",
+        "支持后"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86128"
+      ],
+      "titles": [
+        "Valve 更新 Steam 客户端支持后量子加密"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e44",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求-中新网",
+      "keywords": [
+        "全球副总裁",
+        "卖家持",
+        "中国卖",
+        "需求",
+        "亚马逊全",
+        "持续创"
+      ],
+      "article_ids": [
+        50
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml"
+      ],
+      "titles": [
+        "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e45",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "EU moves to loosen China’s grip on its supply chains",
+      "keywords": [
+        "theu",
+        "tonew",
+        "and",
+        "of",
+        "commission",
+        "tradeuropean"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "EU moves to loosen China’s grip on its supply chains"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e46",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "and",
+        "on",
+        "uk"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
+      ],
+      "titles": [
+        "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e47",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+      "keywords": [
+        "the",
+        "ofindingsaysyndrome",
+        "tofficials",
+        "ciand",
+        "in",
+        "intelligence"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
+      ],
+      "titles": [
+        "House panel says CIA interfered with findings about 'Havana syndrome'"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e48",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Navi Pillay wins Nobel Peace Prize amid Trump row",
+      "keywords": [
+        "the",
+        "and",
+        "tof",
+        "prize",
+        "trumpeace",
+        "southe"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/south-africans-see-nobel-peace-prize-as-a-win-over-trump-laureate-pillay-says"
+      ],
+      "titles": [
+        "Navi Pillay wins Nobel Peace Prize amid Trump row"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e49",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt",
+      "keywords": [
+        "thelect",
+        "in",
+        "thaton",
+        "ofar-righthere",
+        "merz",
+        "cdu"
+      ],
+      "article_ids": [
+        55
+      ],
+      "urls": [
+        "https://www.politico.eu/article/germany-friedrich-merz-denies-cdu-helped-elect-afd-leader-saxony-anhalt/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Elon Musk’s father Errol hospitalised in Rome after suspected mini-stroke"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e50",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Lawrence Weschler, journalist: ‘In Venezuela, the truth will have to be told, but it won’t happen under Trump’",
+      "keywords": [
+        "the",
+        "ofrom",
+        "and",
+        "in",
+        "ton",
+        "weschler"
+      ],
+      "article_ids": [
+        71
+      ],
+      "urls": [
+        "https://english.elpais.com/culture/2026-12-09/lawrence-weschler-journalist-in-venezuela-the-truth-will-have-to-be-told-but-it-wont-happen-under-trump.html"
+      ],
+      "titles": [
+        "Lawrence Weschler, journalist: ‘In Venezuela, the truth will have to be told, but it won’t happen under Trump’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e51",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.99,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Stellantis shares hit record low as cash burn puts comeback in doubtStock Chart Icon",
+      "keywords": [
+        "the",
+        "toforecord",
+        "in",
+        "itstellantishares",
+        "and",
+        "on"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html"
+      ],
+      "titles": [
+        "Stellantis shares hit record low as cash burn puts comeback in doubtStock Chart Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e52",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.92,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意",
+      "keywords": [
+        "极氪",
+        "汽车的",
+        "中国汽",
+        "豪华",
+        "万辆",
+        "万元"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.ifanr.com/1699901?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e53",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Syria celebrates second anniversary of overthrow of dictator Bashar al-Assad",
+      "keywords": [
+        "the",
+        "ofor",
+        "in",
+        "andictator",
+        "on",
+        "syriassad"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary"
+      ],
+      "titles": [
+        "Syria celebrates second anniversary of overthrow of dictator Bashar al-Assad"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e54",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "keywords": [
+        "theastern",
+        "ofor",
+        "in",
+        "and",
+        "afd",
+        "ton"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e55",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 19.27,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+      "keywords": [
+        "thepascientists",
+        "tof",
+        "and",
+        "thathis",
+        "it",
+        "climatemissions"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
+      ],
+      "titles": [
+        "Chiding EPA, scientists say it’s clear climate change impacts health"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e56",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
+      "keywords": [
+        "空间智",
+        "ai",
+        "交互",
+        "智能体",
+        "联合研",
+        "汽车"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.ithome.com/1/039/549.htm"
+      ],
+      "titles": [
+        "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e57",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+      "keywords": [
+        "苹果",
+        "homeview",
+        "ai",
+        "设备",
+        "siri",
+        "机械臂"
+      ],
+      "article_ids": [
+        58
+      ],
+      "urls": [
+        "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-09",
+        "title": "苹果准备开一家没有人味的苹果店，以及开更多有人味的 Apple Store"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e58",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A Night Out With Keynes by Andrés Velasco & Luis Garicano",
+      "keywords": [
+        "keyneshareconomicstandard",
+        "the",
+        "nighto",
+        "out",
+        "with",
+        "andr"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/standard-of-living-play-about-keynes-gets-his-economics-wrong-by-andres-velasco-and-luis-garicano-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "A Night Out With Keynes by Andrés Velasco & Luis Garicano"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostafe about two dozen still hostage : N"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e59",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Where Does the AfD Go Next? by Mark Leonard",
+      "keywords": [
+        "the",
+        "afdoeshare",
+        "where",
+        "gonow",
+        "nextoforegister",
+        "by"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/german-afd-can-traditional-parties-anticipate-stop-its-rise-by-mark-leonard-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Where Does the AfD Go Next? by Mark Leonard"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e60",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "War on the Rocks"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Rethinking European Collective Defense, Without Relying as Much on America",
+      "keywords": [
+        "theuropeanato",
+        "toforethinking",
+        "andefense",
+        "in",
+        "on",
+        "is"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/"
+      ],
+      "titles": [
+        "Rethinking European Collective Defense, Without Relying as Much on America"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Trump names Michael Waltz as White House press secretary"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e61",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 18.17,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Up First briefing: Megaspeed; Third country removals; Fed rates; AOC",
+      "keywords": [
+        "the",
+        "tofed",
+        "and",
+        "in",
+        "yourates",
+        "is"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
+      ],
+      "titles": [
+        "Up First briefing: Megaspeed; Third country removals; Fed rates; AOC"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e62",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.89,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Toward a Just Circular Economy by Johanna Sydow & Alejandro González",
+      "keywords": [
+        "theconomy",
+        "and",
+        "toforecycling",
+        "inoworld",
+        "is",
+        "circular"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/why-we-cannot-recycle-our-way-out-of-the-climate-crisis-by-johanna-sydow-and-alejandro-gonzalez-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Toward a Just Circular Economy by Johanna Sydow & Alejandro González"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e63",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "普京要求俄军继续打击乌军工综合体和后勤设施-中新网",
+      "keywords": [
+        "俄军工综合体",
+        "设施",
+        "打击乌",
+        "乌军",
+        "控制",
+        "普京要"
+      ],
+      "article_ids": [
+        53
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-09/10745847.shtml"
+      ],
+      "titles": [
+        "普京要求俄军继续打击乌军工综合体和后勤设施-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e64",
+      "category": "other",
+      "tags": [],
+      "score": 16.7,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Rare twin tropical cyclones in the Indian Ocean",
+      "keywords": [
+        "the",
+        "in",
+        "indian",
+        "twin",
+        "tropical",
+        "cyclonestorms"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Rare twin tropical cyclones in the Indian Ocean"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e65",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 16.58,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 3
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "《南亚营商环境报告2025/2026》在云南发布-中新网",
+      "keywords": [
+        "南亚营",
+        "报告",
+        "环境报",
+        "营商环",
+        "中国",
+        "云南发"
+      ],
+      "article_ids": [
+        68
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml"
+      ],
+      "titles": [
+        "《南亚营商环境报告2025/2026》在云南发布-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e66",
+      "category": "other",
+      "tags": [],
+      "score": 15.75,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中新网评：顺丰网点岂能沦为坑老骗局的便利通道-中新网",
+      "keywords": [
+        "网点岂",
+        "快递",
+        "骗局的便",
+        "顺丰网评",
+        "中新网",
+        "代收"
+      ],
+      "article_ids": [
+        54
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-09/10745850.shtml"
+      ],
+      "titles": [
+        "中新网评：顺丰网点岂能沦为坑老骗局的便利通道-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e67",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "科学家发现炎症的隐蔽关闭开关",
+      "keywords": [
+        "炎症的隐蔽关闭开关",
+        "科学家发现炎",
+        "所有助于",
+        "举报",
+        "发表",
+        "免疫"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86125"
+      ],
+      "titles": [
+        "科学家发现炎症的隐蔽关闭开关"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e68",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 13.74,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 2
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "最新报告：全球基础研究前沿热度指数美国居首中国第二-中新网",
+      "keywords": [
+        "研究前",
+        "前沿热度指数美",
+        "科学",
+        "中国居",
+        "报告",
+        "美国"
+      ],
+      "article_ids": [
+        60
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-09/10745827.shtml"
+      ],
+      "titles": [
+        "最新报告：全球基础研究前沿热度指数美国居首中国第二-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
