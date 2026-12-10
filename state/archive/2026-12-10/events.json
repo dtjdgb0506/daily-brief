@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-10T06:53:25",
+  "generated_at": "2026-12-10T18:54:59",
   "run_date": "2026-12-10",
   "window_hours": 24,
   "content_day": "2026-12-09",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-09 当天：73/81 篇）",
-  "article_total": 73,
-  "event_total": 68,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-09 当天：49/57 篇）",
+  "article_total": 49,
+  "event_total": 44,
   "selected": [
     "e1",
-    "e4",
-    "e16",
-    "e22",
-    "e37"
+    "e15",
+    "e28",
+    "e32",
+    "e44"
   ],
-  "followup": "e3",
+  "followup": "e4",
   "warnings": [
     "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
   ],
@@ -49,7 +49,7 @@
         "spacex"
       ],
       "article_ids": [
-        10
+        8
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86126"
@@ -63,136 +63,6 @@
     },
     {
       "id": "e2",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 28.2,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Sweden releases Baltic Sea tanker seized over sanctions",
-      "keywords": [
-        "the",
-        "on",
-        "itof",
-        "in",
-        "said",
-        "and"
-      ],
-      "article_ids": [
-        41
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/sweden-releases-tanker-seized-in-may-on-suspicion-of-sailing-under-false-flag"
-      ],
-      "titles": [
-        "Sweden releases Baltic Sea tanker seized over sanctions"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e3",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 27.93,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Ohio mother charged in fatal shooting of 2 girls who fought with her daughter",
-      "keywords": [
-        "thelementary",
-        "andaughter",
-        "tof",
-        "inot",
-        "her",
-        "shootingirlsaid"
-      ],
-      "article_ids": [
-        51
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/united-states/an-ohio-mother-has-been-charged-in-the-fatal-shooting-of-2-girls-who-fought-with-her-daughter"
-      ],
-      "titles": [
-        "Ohio mother charged in fatal shooting of 2 girls who fought with her daughter"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e4",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 27.22,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级",
-      "keywords": [
-        "享界",
-        "g9",
-        "彭磊宣",
-        "销量前",
-        "宣布享",
-        "suv"
-      ],
-      "article_ids": [
-        18
-      ],
-      "urls": [
-        "https://www.ithome.com/1/039/548.htm"
-      ],
-      "titles": [
-        "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e5",
       "category": "politics",
       "tags": [
         "politics"
@@ -221,8 +91,8 @@
         "on"
       ],
       "article_ids": [
-        31,
-        61
+        24,
+        41
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
@@ -240,7 +110,7 @@
       "importance": 0.402
     },
     {
-      "id": "e6",
+      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -269,8 +139,8 @@
         "chinandefense"
       ],
       "article_ids": [
-        1,
-        64
+        0,
+        43
       ],
       "urls": [
         "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/",
@@ -288,52 +158,7 @@
       "importance": 0.402
     },
     {
-      "id": "e7",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 26.6,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
-      "keywords": [
-        "andramacting",
-        "the",
-        "for",
-        "nominations",
-        "bestenzing",
-        "in"
-      ],
-      "article_ids": [
-        69
-      ],
-      "urls": [
-        "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027"
-      ],
-      "titles": [
-        "My Brilliant Career and Tenzing lead 2027 Aacta award nominations"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e8",
+      "id": "e4",
       "category": "tech",
       "tags": [
         "tech"
@@ -361,7 +186,7 @@
         "thatrack"
       ],
       "article_ids": [
-        48
+        35
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
@@ -377,51 +202,7 @@
       "importance": 0.408
     },
     {
-      "id": "e9",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 26.43,
-      "source_tier": "tech",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "TechCrunch"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
-      "keywords": [
-        "ton",
-        "the",
-        "rivian",
-        "andata",
-        "in",
-        "thateslas"
-      ],
-      "article_ids": [
-        62
-      ],
-      "urls": [
-        "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
-      ],
-      "titles": [
-        "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e10",
+      "id": "e5",
       "category": "tech",
       "tags": [
         "tech"
@@ -449,7 +230,7 @@
         "agentphone"
       ],
       "article_ids": [
-        65
+        44
       ],
       "urls": [
         "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
@@ -465,7 +246,7 @@
       "importance": 0.408
     },
     {
-      "id": "e11",
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech"
@@ -493,7 +274,7 @@
         "for"
       ],
       "article_ids": [
-        27
+        21
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
@@ -509,7 +290,7 @@
       "importance": 0.408
     },
     {
-      "id": "e12",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech"
@@ -537,7 +318,7 @@
         "airlinesystem"
       ],
       "article_ids": [
-        9
+        7
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
@@ -553,7 +334,7 @@
       "importance": 0.408
     },
     {
-      "id": "e13",
+      "id": "e8",
       "category": "tech",
       "tags": [
         "tech"
@@ -581,7 +362,7 @@
         "subscriptionew"
       ],
       "article_ids": [
-        17
+        13
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html"
@@ -597,7 +378,7 @@
       "importance": 0.408
     },
     {
-      "id": "e14",
+      "id": "e9",
       "category": "tech",
       "tags": [
         "tech",
@@ -616,33 +397,33 @@
         "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "FBI warns hackers can strike in under three hours as AI speeds attacks",
+      "representative_title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
       "keywords": [
+        "tofor",
         "the",
-        "tofbis",
-        "in",
-        "attacks",
-        "and",
-        "as"
+        "andimon",
+        "ceon",
+        "ain",
+        "saidavid"
       ],
       "article_ids": [
-        44
+        22
       ],
       "urls": [
-        "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+        "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
       ],
       "titles": [
-        "FBI warns hackers can strike in under three hours as AI speeds attacks"
+        "Jamie Dimon, David Solomon to attend White House AI security meeting"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
       },
       "importance": 0.408
     },
     {
-      "id": "e15",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech",
@@ -658,7 +439,7 @@
         "jargon": 0
       },
       "source_names": [
-        "CNBC Top News"
+        "CNBC World"
       ],
       "freshness": 0.25,
       "representative_title": "Wealthy households face AI cyberattack risks",
@@ -671,7 +452,7 @@
         "are"
       ],
       "article_ids": [
-        63
+        42
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
@@ -687,49 +468,7 @@
       "importance": 0.408
     },
     {
-      "id": "e16",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 23.94,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "泰国工业园区2026财年投资额创历史新高-中新网",
-      "keywords": [
-        "工业园区",
-        "投资额创",
-        "泰国工",
-        "财年投",
-        "创历史新高",
-        "中新网"
-      ],
-      "article_ids": [
-        36
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-09/10745846.shtml"
-      ],
-      "titles": [
-        "泰国工业园区2026财年投资额创历史新高-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e17",
+      "id": "e11",
       "category": "tech",
       "tags": [
         "tech"
@@ -757,7 +496,7 @@
         "模型"
       ],
       "article_ids": [
-        66
+        45
       ],
       "urls": [
         "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -773,51 +512,7 @@
       "importance": 0.408
     },
     {
-      "id": "e18",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 23.62,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "A new €2.4 billion annual aviation bill",
-      "keywords": [
-        "thets",
-        "ofor",
-        "is",
-        "in",
-        "ton",
-        "and"
-      ],
-      "article_ids": [
-        0
-      ],
-      "urls": [
-        "https://www.politico.eu/sponsored-content/a-new-e2-4-billion-annual-aviation-bill/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "A new €2.4 billion annual aviation bill"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e19",
+      "id": "e12",
       "category": "finance",
       "tags": [
         "finance"
@@ -845,7 +540,7 @@
         "in"
       ],
       "article_ids": [
-        23
+        18
       ],
       "urls": [
         "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/"
@@ -861,7 +556,7 @@
       "importance": 0.273
     },
     {
-      "id": "e20",
+      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -889,7 +584,7 @@
         "he"
       ],
       "article_ids": [
-        35
+        26
       ],
       "urls": [
         "https://english.elpais.com/people/2026-12-09/david-dorfman-the-child-actor-from-the-ring-is-one-of-the-lawyers-who-questioned-jensen-huang-in-the-nvidia-case.html"
@@ -905,7 +600,7 @@
       "importance": 0.408
     },
     {
-      "id": "e21",
+      "id": "e14",
       "category": "politics",
       "tags": [
         "politics"
@@ -933,7 +628,7 @@
         "ton"
       ],
       "article_ids": [
-        21
+        16
       ],
       "urls": [
         "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/"
@@ -949,7 +644,7 @@
       "importance": 0.318
     },
     {
-      "id": "e22",
+      "id": "e15",
       "category": "politics",
       "tags": [
         "politics"
@@ -977,7 +672,7 @@
         "所有"
       ],
       "article_ids": [
-        56
+        38
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86124"
@@ -990,7 +685,7 @@
       "importance": 0.0
     },
     {
-      "id": "e23",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics"
@@ -1018,7 +713,7 @@
         "modit"
       ],
       "article_ids": [
-        4
+        3
       ],
       "urls": [
         "https://thediplomat.com/2026/12/why-pm-modi-visited-a-disputed-hill-in-tamil-nadu-on-december-6/"
@@ -1034,90 +729,7 @@
       "importance": 0.318
     },
     {
-      "id": "e24",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 23.07,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 1
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "三星挤牙膏挤到2028年！曝S28电池仅6000mAh：国产旗舰2024年就做到了--快科技--科技改变未来",
-      "keywords": [
-        "电池容",
-        "mah",
-        "三星挤牙膏挤到",
-        "科技",
-        "国产旗",
-        "快科"
-      ],
-      "article_ids": [
-        57
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1172/1172177.htm"
-      ],
-      "titles": [
-        "三星挤牙膏挤到2028年！曝S28电池仅6000mAh：国产旗舰2024年就做到了--快科技--科技改变未来"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e25",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.8,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发",
-      "keywords": [
-        "lumen",
-        "iqoo",
-        "版本",
-        "异环",
-        "骁龙",
-        "高通骁"
-      ],
-      "article_ids": [
-        6
-      ],
-      "urls": [
-        "https://www.ithome.com/1/039/547.htm"
-      ],
-      "titles": [
-        "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e26",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -1145,7 +757,7 @@
         "到了"
       ],
       "article_ids": [
-        11
+        9
       ],
       "urls": [
         "https://www.ifanr.com/1699870?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1161,7 +773,7 @@
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e18",
       "category": "politics",
       "tags": [
         "politics",
@@ -1190,7 +802,7 @@
         "insider"
       ],
       "article_ids": [
-        16
+        12
       ],
       "urls": [
         "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/"
@@ -1206,7 +818,7 @@
       "importance": 0.318
     },
     {
-      "id": "e28",
+      "id": "e19",
       "category": "politics",
       "tags": [
         "politics"
@@ -1234,7 +846,7 @@
         "strike"
       ],
       "article_ids": [
-        46
+        34
       ],
       "urls": [
         "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
@@ -1250,7 +862,7 @@
       "importance": 0.318
     },
     {
-      "id": "e29",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics",
@@ -1279,7 +891,7 @@
         "will"
       ],
       "article_ids": [
-        67
+        46
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/europe-wants-to-globalize-the-euro-but-not-taking-steps-by-barry-eichengreen-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1295,7 +907,7 @@
       "importance": 0.318
     },
     {
-      "id": "e30",
+      "id": "e21",
       "category": "finance",
       "tags": [
         "finance",
@@ -1324,7 +936,7 @@
         "vinyl"
       ],
       "article_ids": [
-        7
+        5
       ],
       "urls": [
         "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/"
@@ -1340,51 +952,7 @@
       "importance": 0.273
     },
     {
-      "id": "e31",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 21.84,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "The AI industry’s era of ‘tremendous self-policing’ is over",
-      "keywords": [
-        "the",
-        "tofor",
-        "in",
-        "and",
-        "aisafety",
-        "trumpresident"
-      ],
-      "article_ids": [
-        13
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
-      ],
-      "titles": [
-        "The AI industry’s era of ‘tremendous self-policing’ is over"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e32",
+      "id": "e22",
       "category": "tech",
       "tags": [
         "tech",
@@ -1413,7 +981,7 @@
         "china"
       ],
       "article_ids": [
-        24
+        19
       ],
       "urls": [
         "https://thediplomat.com/2026/12/chinas-ai-development-hits-a-critical-crossroads/"
@@ -1429,7 +997,7 @@
       "importance": 0.408
     },
     {
-      "id": "e33",
+      "id": "e23",
       "category": "politics",
       "tags": [
         "politics",
@@ -1458,8 +1026,8 @@
         "papuafricathathiskipresident"
       ],
       "article_ids": [
-        40,
-        59
+        30,
+        40
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/",
@@ -1477,7 +1045,7 @@
       "importance": 0.402
     },
     {
-      "id": "e34",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics"
@@ -1505,7 +1073,7 @@
         "as"
       ],
       "article_ids": [
-        30
+        23
       ],
       "urls": [
         "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23"
@@ -1521,173 +1089,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 21.33,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "European air and defence industry booms amid Russia fears",
-      "keywords": [
-        "theuropean",
-        "in",
-        "tofears",
-        "andefenceurope",
-        "industry",
-        "asaid"
-      ],
-      "article_ids": [
-        70
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/european-air-and-defence-industry-booms-amid-russia-fears"
-      ],
-      "titles": [
-        "European air and defence industry booms amid Russia fears"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e36",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 21.33,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "NATO downplays Kushner’s Ukraine security guarantee talks",
-      "keywords": [
-        "theurope",
-        "natoforussiany",
-        "ton",
-        "security",
-        "andownplaysaid.",
-        "ukraine"
-      ],
-      "article_ids": [
-        72
-      ],
-      "urls": [
-        "https://www.politico.eu/article/nato-downplays-kushner-ukraine-security-guarantee-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "NATO downplays Kushner’s Ukraine security guarantee talks"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e37",
-      "category": "other",
-      "tags": [],
-      "score": 20.81,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "顺丰回应被曝明知骗局仍配合发货：涉事人员已停职配合调查 相关商家暂停发货-中新网",
-      "keywords": [
-        "配合调查",
-        "发货",
-        "相关商家",
-        "顺丰回",
-        "涉事人员已",
-        "回应被曝明"
-      ],
-      "article_ids": [
-        26
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-09/10745852.shtml"
-      ],
-      "titles": [
-        "顺丰回应被曝明知骗局仍配合发货：涉事人员已停职配合调查 相关商家暂停发货-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e38",
-      "category": "other",
-      "tags": [],
-      "score": 20.81,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决-中新网",
-      "keywords": [
-        "阿尔维斯",
-        "西班牙最",
-        "法院",
-        "无罪判",
-        "最高法",
-        "巴西国脚"
-      ],
-      "article_ids": [
-        34
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-09/10745848.shtml"
-      ],
-      "titles": [
-        "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e39",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech",
@@ -1716,7 +1118,7 @@
         "was"
       ],
       "article_ids": [
-        32
+        25
       ],
       "urls": [
         "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
@@ -1732,51 +1134,7 @@
       "importance": 0.408
     },
     {
-      "id": "e40",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.67,
-      "source_tier": "tech",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "TechCrunch"
-      ],
-      "freshness": 0.25,
-      "representative_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else's, too",
-      "keywords": [
-        "theveryone",
-        "tof",
-        "ithathis",
-        "myou",
-        "andevice",
-        "for"
-      ],
-      "article_ids": [
-        33
-      ],
-      "urls": [
-        "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
-      ],
-      "titles": [
-        "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else's, too"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "8 more iPhone Duo apps that put its foldable screen to good use"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e41",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1804,7 +1162,7 @@
         "prevention"
       ],
       "article_ids": [
-        38
+        28
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
@@ -1820,7 +1178,7 @@
       "importance": 0.408
     },
     {
-      "id": "e42",
+      "id": "e27",
       "category": "tech",
       "tags": [
         "tech"
@@ -1843,12 +1201,12 @@
         "andots",
         "the",
         "ofor",
+        "to",
         "with",
-        "google",
-        "to"
+        "google"
       ],
       "article_ids": [
-        52
+        37
       ],
       "urls": [
         "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
@@ -1864,7 +1222,7 @@
       "importance": 0.408
     },
     {
-      "id": "e43",
+      "id": "e28",
       "category": "tech",
       "tags": [
         "tech"
@@ -1892,7 +1250,7 @@
         "支持后"
       ],
       "article_ids": [
-        2
+        1
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86128"
@@ -1905,92 +1263,7 @@
       "importance": 0.0
     },
     {
-      "id": "e44",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.59,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求-中新网",
-      "keywords": [
-        "全球副总裁",
-        "卖家持",
-        "中国卖",
-        "需求",
-        "亚马逊全",
-        "持续创"
-      ],
-      "article_ids": [
-        50
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml"
-      ],
-      "titles": [
-        "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e45",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "EU moves to loosen China’s grip on its supply chains",
-      "keywords": [
-        "theu",
-        "tonew",
-        "and",
-        "of",
-        "commission",
-        "tradeuropean"
-      ],
-      "article_ids": [
-        12
-      ],
-      "urls": [
-        "https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "EU moves to loosen China’s grip on its supply chains"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e46",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -2018,7 +1291,7 @@
         "uk"
       ],
       "article_ids": [
-        15
+        11
       ],
       "urls": [
         "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
@@ -2034,7 +1307,7 @@
       "importance": 0.318
     },
     {
-      "id": "e47",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -2062,7 +1335,7 @@
         "intelligence"
       ],
       "article_ids": [
-        25
+        20
       ],
       "urls": [
         "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome"
@@ -2078,95 +1351,7 @@
       "importance": 0.318
     },
     {
-      "id": "e48",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Navi Pillay wins Nobel Peace Prize amid Trump row",
-      "keywords": [
-        "the",
-        "and",
-        "tof",
-        "prize",
-        "trumpeace",
-        "southe"
-      ],
-      "article_ids": [
-        47
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/south-africans-see-nobel-peace-prize-as-a-win-over-trump-laureate-pillay-says"
-      ],
-      "titles": [
-        "Navi Pillay wins Nobel Peace Prize amid Trump row"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e49",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt",
-      "keywords": [
-        "thelect",
-        "in",
-        "thaton",
-        "ofar-righthere",
-        "merz",
-        "cdu"
-      ],
-      "article_ids": [
-        55
-      ],
-      "urls": [
-        "https://www.politico.eu/article/germany-friedrich-merz-denies-cdu-helped-elect-afd-leader-saxony-anhalt/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "Elon Musk’s father Errol hospitalised in Rome after suspected mini-stroke"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e50",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics"
@@ -2194,7 +1379,7 @@
         "weschler"
       ],
       "article_ids": [
-        71
+        47
       ],
       "urls": [
         "https://english.elpais.com/culture/2026-12-09/lawrence-weschler-journalist-in-venezuela-the-truth-will-have-to-be-told-but-it-wont-happen-under-trump.html"
@@ -2210,51 +1395,7 @@
       "importance": 0.318
     },
     {
-      "id": "e51",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 19.99,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Stellantis shares hit record low as cash burn puts comeback in doubtStock Chart Icon",
-      "keywords": [
-        "the",
-        "toforecord",
-        "in",
-        "itstellantishares",
-        "and",
-        "on"
-      ],
-      "article_ids": [
-        28
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html"
-      ],
-      "titles": [
-        "Stellantis shares hit record low as cash burn puts comeback in doubtStock Chart Icon"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e52",
+      "id": "e32",
       "category": "finance",
       "tags": [
         "finance"
@@ -2282,7 +1423,7 @@
         "万元"
       ],
       "article_ids": [
-        37
+        27
       ],
       "urls": [
         "https://www.ifanr.com/1699901?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2295,7 +1436,7 @@
       "importance": 0.0
     },
     {
-      "id": "e53",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -2323,7 +1464,7 @@
         "syriassad"
       ],
       "article_ids": [
-        42
+        31
       ],
       "urls": [
         "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary"
@@ -2339,7 +1480,7 @@
       "importance": 0.318
     },
     {
-      "id": "e54",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics"
@@ -2367,7 +1508,7 @@
         "ton"
       ],
       "article_ids": [
-        45
+        33
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
@@ -2383,7 +1524,51 @@
       "importance": 0.318
     },
     {
-      "id": "e55",
+      "id": "e35",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+      "keywords": [
+        "thescaped",
+        "inadu",
+        "tiger",
+        "tofor",
+        "as",
+        "on"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india"
+      ],
+      "titles": [
+        "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics",
@@ -2412,7 +1597,7 @@
         "climatemissions"
       ],
       "article_ids": [
-        20
+        15
       ],
       "urls": [
         "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
@@ -2428,48 +1613,7 @@
       "importance": 0.318
     },
     {
-      "id": "e56",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 18.72,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
-      "keywords": [
-        "空间智",
-        "ai",
-        "交互",
-        "智能体",
-        "联合研",
-        "汽车"
-      ],
-      "article_ids": [
-        29
-      ],
-      "urls": [
-        "https://www.ithome.com/1/039/549.htm"
-      ],
-      "titles": [
-        "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e57",
+      "id": "e37",
       "category": "tech",
       "tags": [
         "tech"
@@ -2497,7 +1641,7 @@
         "机械臂"
       ],
       "article_ids": [
-        58
+        39
       ],
       "urls": [
         "https://www.ifanr.com/1699948?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2513,7 +1657,7 @@
       "importance": 0.408
     },
     {
-      "id": "e58",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics",
@@ -2542,7 +1686,7 @@
         "andr"
       ],
       "article_ids": [
-        3
+        2
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/standard-of-living-play-about-keynes-gets-his-economics-wrong-by-andres-velasco-and-luis-garicano-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2558,7 +1702,7 @@
       "importance": 0.318
     },
     {
-      "id": "e59",
+      "id": "e39",
       "category": "politics",
       "tags": [
         "politics"
@@ -2586,7 +1730,7 @@
         "by"
       ],
       "article_ids": [
-        8
+        6
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/german-afd-can-traditional-parties-anticipate-stop-its-rise-by-mark-leonard-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2602,7 +1746,7 @@
       "importance": 0.318
     },
     {
-      "id": "e60",
+      "id": "e40",
       "category": "politics",
       "tags": [
         "politics"
@@ -2630,7 +1774,7 @@
         "is"
       ],
       "article_ids": [
-        22
+        17
       ],
       "urls": [
         "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/"
@@ -2646,7 +1790,7 @@
       "importance": 0.318
     },
     {
-      "id": "e61",
+      "id": "e41",
       "category": "finance",
       "tags": [
         "finance"
@@ -2674,7 +1818,7 @@
         "is"
       ],
       "article_ids": [
-        5
+        4
       ],
       "urls": [
         "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
@@ -2690,7 +1834,7 @@
       "importance": 0.273
     },
     {
-      "id": "e62",
+      "id": "e42",
       "category": "finance",
       "tags": [
         "finance"
@@ -2718,7 +1862,7 @@
         "circular"
       ],
       "article_ids": [
-        49
+        36
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/why-we-cannot-recycle-our-way-out-of-the-climate-crisis-by-johanna-sydow-and-alejandro-gonzalez-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2734,48 +1878,7 @@
       "importance": 0.273
     },
     {
-      "id": "e63",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 17.45,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "普京要求俄军继续打击乌军工综合体和后勤设施-中新网",
-      "keywords": [
-        "俄军工综合体",
-        "设施",
-        "打击乌",
-        "乌军",
-        "控制",
-        "普京要"
-      ],
-      "article_ids": [
-        53
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-09/10745847.shtml"
-      ],
-      "titles": [
-        "普京要求俄军继续打击乌军工综合体和后勤设施-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e64",
+      "id": "e43",
       "category": "other",
       "tags": [],
       "score": 16.7,
@@ -2801,7 +1904,7 @@
         "cyclonestorms"
       ],
       "article_ids": [
-        19
+        14
       ],
       "urls": [
         "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss"
@@ -2817,88 +1920,7 @@
       "importance": 0.219
     },
     {
-      "id": "e65",
-      "category": "finance",
-      "tags": [
-        "finance",
-        "politics"
-      ],
-      "score": 16.58,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 3
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "《南亚营商环境报告2025/2026》在云南发布-中新网",
-      "keywords": [
-        "南亚营",
-        "报告",
-        "环境报",
-        "营商环",
-        "中国",
-        "云南发"
-      ],
-      "article_ids": [
-        68
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml"
-      ],
-      "titles": [
-        "《南亚营商环境报告2025/2026》在云南发布-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e66",
-      "category": "other",
-      "tags": [],
-      "score": 15.75,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "中新网评：顺丰网点岂能沦为坑老骗局的便利通道-中新网",
-      "keywords": [
-        "网点岂",
-        "快递",
-        "骗局的便",
-        "顺丰网评",
-        "中新网",
-        "代收"
-      ],
-      "article_ids": [
-        54
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-09/10745850.shtml"
-      ],
-      "titles": [
-        "中新网评：顺丰网点岂能沦为坑老骗局的便利通道-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e67",
+      "id": "e44",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -2924,54 +1946,13 @@
         "免疫"
       ],
       "article_ids": [
-        39
+        29
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86125"
       ],
       "titles": [
         "科学家发现炎症的隐蔽关闭开关"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e68",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 13.74,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 2
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "最新报告：全球基础研究前沿热度指数美国居首中国第二-中新网",
-      "keywords": [
-        "研究前",
-        "前沿热度指数美",
-        "科学",
-        "中国居",
-        "报告",
-        "美国"
-      ],
-      "article_ids": [
-        60
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-09/10745827.shtml"
-      ],
-      "titles": [
-        "最新报告：全球基础研究前沿热度指数美国居首中国第二-中新网"
       ],
       "is_followup": false,
       "followup_of": null,
