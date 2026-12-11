@@ -1,168 +1,30 @@
 {
-  "generated_at": "2026-12-11T06:53:30",
+  "generated_at": "2026-12-11T19:52:00",
   "run_date": "2026-12-11",
   "window_hours": 24,
   "content_day": "2026-12-10",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-10 当天：72/80 篇）",
-  "article_total": 72,
-  "event_total": 56,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-10 当天：51/57 篇）",
+  "article_total": 51,
+  "event_total": 42,
   "selected": [
-    "e3",
-    "e5",
-    "e7",
-    "e15",
-    "e22"
+    "e12",
+    "e17",
+    "e18",
+    "e23",
+    "e33"
   ],
-  "followup": "e10",
+  "followup": "e6",
   "warnings": [
     "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
   ],
   "events": [
     {
       "id": "e1",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 33.26,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Should AI fire workers? Why the EU is proposing limits on AI at work",
-      "keywords": [
-        "theu",
-        "ton",
-        "in",
-        "aishouldecisions",
-        "and",
-        "workers"
-      ],
-      "article_ids": [
-        23
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
-      ],
-      "titles": [
-        "Should AI fire workers? Why the EU is proposing limits on AI at work"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "Trump names Michael Waltz as White House press secretary"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e2",
       "category": "politics",
       "tags": [
         "politics",
-        "finance"
-      ],
-      "score": 32.13,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 3,
-      "source_count": 3,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World",
-        "CNBC Top News",
-        "NPR World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal",
-      "keywords": [
-        "the",
-        "and",
-        "ofromoscowar",
-        "ton",
-        "in",
-        "putin"
-      ],
-      "article_ids": [
-        21,
-        25,
-        53
-      ],
-      "urls": [
-        "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-        "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-        "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
-      ],
-      "titles": [
-        "Putin boasts about Russia's position in Ukraine and nuclear arsenal",
-        "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
-        "Putin takes questions on Ukraine war, Kaliningrad and Russia economyZoom In Icon"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.485
-    },
-    {
-      "id": "e3",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 29.81,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "英国暂停向厄立特里亚公民发放访客签证-中新网",
-      "keywords": [
-        "英国暂",
-        "厄立特里亚公民发放访",
-        "签证",
-        "暂停向厄",
-        "访客签",
-        "中新网"
-      ],
-      "article_ids": [
-        15
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-10/10746602.shtml"
-      ],
-      "titles": [
-        "英国暂停向厄立特里亚公民发放访客签证-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e4",
-      "category": "politics",
-      "tags": [
-        "politics"
+        "tech"
       ],
       "score": 28.2,
       "source_tier": "core",
@@ -174,77 +36,81 @@
         "jargon": 0
       },
       "source_names": [
-        "Straits Times"
+        "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "AfD moves to scrap Saxony-Anhalt broadcasting deal",
+      "representative_title": "Chileans turn on far-right president who took power after election landslide",
       "keywords": [
         "the",
-        "tofirst",
-        "afdeal",
-        "andec",
-        "saxony-anhalthat",
-        "broadcastingermany"
+        "tofrom",
+        "and",
+        "in",
+        "kastook",
+        "his"
       ],
       "article_ids": [
-        54
+        3
       ],
       "urls": [
-        "https://www.straitstimes.com/world/europe/germanys-afd-moves-to-end-regional-public-broadcasting-agreement"
+        "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast"
       ],
       "titles": [
-        "AfD moves to scrap Saxony-Anhalt broadcasting deal"
+        "Chileans turn on far-right president who took power after election landslide"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "Houthis threaten Riyadh tower and Aramco HQ"
+        "title": "比特币币值跌至 4.1 万美元左右"
       },
       "importance": 0.318
     },
     {
-      "id": "e5",
-      "category": "tech",
+      "id": "e2",
+      "category": "politics",
       "tags": [
-        "tech"
+        "politics",
+        "finance"
       ],
-      "score": 27.36,
-      "source_tier": "cn",
-      "hard_news": 0.95,
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 4,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "快科技"
+        "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "科普书AI插图翻车！牛顿画像时钟出现15个小时刻度 出版社紧急下架--快科技--科技改变未来",
+      "representative_title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
       "keywords": [
-        "科技",
-        "ai",
-        "科普书籍",
-        "插图片",
-        "出版社",
-        "快科"
+        "the",
+        "tofor",
+        "trade",
+        "indiandealsaid",
+        "withave",
+        "is"
       ],
       "article_ids": [
-        66
+        16
       ],
       "urls": [
-        "https://news.mydrivers.com/1/1172/1172477.htm"
+        "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
       ],
       "titles": [
-        "科普书AI插图翻车！牛顿画像时钟出现15个小时刻度 出版社紧急下架--快科技--科技改变未来"
+        "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Unclaimed money: Why state listings can hide large sums"
+      },
+      "importance": 0.318
     },
     {
-      "id": "e6",
+      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -272,7 +138,7 @@
         "amazon"
       ],
       "article_ids": [
-        58
+        40
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
@@ -288,52 +154,51 @@
       "importance": 0.318
     },
     {
-      "id": "e7",
-      "category": "tech",
+      "id": "e4",
+      "category": "finance",
       "tags": [
-        "tech",
         "finance"
       ],
-      "score": 25.99,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 2,
+      "score": 26.42,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 3,
-        "jargon": 2
+        "opinion": 1,
+        "jargon": 0
       },
       "source_names": [
-        "快科技"
+        "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "小米6后继有人了！米粉认定小米18就是新一代钉子户神机--快科技--科技改变未来",
+      "representative_title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
       "keywords": [
-        "小米粉认",
-        "科技改变",
-        "快科",
-        "qq",
-        "一代钉",
-        "旗舰"
+        "the",
+        "and",
+        "ostrich",
+        "feathersouth",
+        "ofrom",
+        "animal"
       ],
       "article_ids": [
-        37,
-        59
+        20
       ],
       "urls": [
-        "https://news.mydrivers.com/1/1172/1172476.htm",
-        "https://news.mydrivers.com/1/1172/1172479.htm"
+        "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds"
       ],
       "titles": [
-        "小米6后继有人了！米粉认定小米18就是新一代钉子户神机--快科技--科技改变未来",
-        "4999元杀疯了！小米18首销火爆：销量较上代同期增长100%--快科技--科技改变未来"
+        "Top retailers sold real ostrich feathers labelled as fake, investigation finds"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
+      },
+      "importance": 0.273
     },
     {
-      "id": "e8",
+      "id": "e5",
       "category": "politics",
       "tags": [
         "politics",
@@ -362,7 +227,7 @@
         "changistolen"
       ],
       "article_ids": [
-        14
+        9
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss"
@@ -378,49 +243,7 @@
       "importance": 0.318
     },
     {
-      "id": "e9",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 25.92,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "中国商务部：美法案泛化国家安全，滥施“长臂管辖”-中新网",
-      "keywords": [
-        "法案泛化国商务部",
-        "安全",
-        "中国家安",
-        "美法",
-        "滥施",
-        "长臂管辖"
-      ],
-      "article_ids": [
-        56
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-10/10746586.shtml"
-      ],
-      "titles": [
-        "中国商务部：美法案泛化国家安全，滥施“长臂管辖”-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e10",
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech"
@@ -448,8 +271,8 @@
         "ischool"
       ],
       "article_ids": [
-        36,
-        49
+        27,
+        35
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/",
@@ -467,7 +290,7 @@
       "importance": 0.492
     },
     {
-      "id": "e11",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech"
@@ -495,7 +318,7 @@
         "ithatim"
       ],
       "article_ids": [
-        60
+        41
       ],
       "urls": [
         "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
@@ -511,7 +334,7 @@
       "importance": 0.408
     },
     {
-      "id": "e12",
+      "id": "e8",
       "category": "tech",
       "tags": [
         "tech",
@@ -540,7 +363,7 @@
         "by"
       ],
       "article_ids": [
-        30
+        23
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
@@ -556,7 +379,7 @@
       "importance": 0.408
     },
     {
-      "id": "e13",
+      "id": "e9",
       "category": "tech",
       "tags": [
         "tech"
@@ -584,7 +407,7 @@
         "we"
       ],
       "article_ids": [
-        62
+        42
       ],
       "urls": [
         "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
@@ -600,7 +423,7 @@
       "importance": 0.408
     },
     {
-      "id": "e14",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech",
@@ -629,7 +452,7 @@
         "chipsaid"
       ],
       "article_ids": [
-        64
+        44
       ],
       "urls": [
         "https://www.defenseone.com/technology/2026/12/drone-warfare-belies-nvidia-ceos-claims-chinas-military-cant-use-older-chips/417694/"
@@ -645,89 +468,55 @@
       "importance": 0.408
     },
     {
-      "id": "e15",
+      "id": "e11",
       "category": "politics",
       "tags": [
-        "politics"
+        "politics",
+        "finance"
       ],
-      "score": 24.17,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
+      "score": 24.03,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
       "source_count": 1,
       "readability": {
         "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "中新网-国际"
+        "NPR World"
       ],
       "freshness": 0.25,
-      "representative_title": "“圣母妈祖纪念日”法案获巴西圣保罗市议会表决通过-中新网",
+      "representative_title": "Up First briefing: Government funding; U.S. Inflation; Gadi Eisenkot",
       "keywords": [
-        "妈祖文",
-        "圣保罗市议会表",
-        "文化",
-        "巴西圣母妈",
-        "法案获巴",
-        "祖纪念日"
+        "theisenkothat",
+        "tofrom",
+        "government",
+        "inewithe",
+        "and",
+        "israel"
       ],
       "article_ids": [
-        17
+        7,
+        22
       ],
       "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-10/10746536.shtml"
+        "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+        "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
       ],
       "titles": [
-        "“圣母妈祖纪念日”法案获巴西圣保罗市议会表决通过-中新网"
+        "Up First briefing: Government funding; U.S. Inflation; Gadi Eisenkot",
+        "What to know about Israel’s new government"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e16",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 23.94,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Hezbollah vows protests over Lebanese government move"
       },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "《仙剑4重制版》女主柳梦璃Cos美图 紫色薄纱很火辣--快科技--科技改变未来",
-      "keywords": [
-        "仙剑奇侠传四",
-        "科技",
-        "重制版",
-        "紫色薄纱很火辣",
-        "女主柳",
-        "柳梦璃"
-      ],
-      "article_ids": [
-        1
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1172/1172478.htm"
-      ],
-      "titles": [
-        "《仙剑4重制版》女主柳梦璃Cos美图 紫色薄纱很火辣--快科技--科技改变未来"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "importance": 0.402
     },
     {
-      "id": "e17",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech",
@@ -756,7 +545,7 @@
         "一台"
       ],
       "article_ids": [
-        2
+        1
       ],
       "urls": [
         "https://www.ifanr.com/1700155?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -769,7 +558,7 @@
       "importance": 0.0
     },
     {
-      "id": "e18",
+      "id": "e13",
       "category": "politics",
       "tags": [
         "politics"
@@ -797,7 +586,7 @@
         "wareading"
       ],
       "article_ids": [
-        57
+        38
       ],
       "urls": [
         "https://warontherocks.com/the-2026-war-on-the-rocks-holiday-reading-list/"
@@ -813,11 +602,10 @@
       "importance": 0.318
     },
     {
-      "id": "e19",
+      "id": "e14",
       "category": "finance",
       "tags": [
-        "finance",
-        "politics"
+        "finance"
       ],
       "score": 23.24,
       "source_tier": "core",
@@ -832,74 +620,78 @@
         "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
+      "representative_title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
       "keywords": [
-        "and",
         "the",
-        "ofilmstate",
-        "inothan",
-        "are",
-        "australian"
+        "andeal",
+        "tofirms",
+        "in",
+        "trade",
+        "on"
       ],
       "article_ids": [
-        44
+        39
       ],
       "urls": [
-        "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report"
+        "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip"
       ],
       "titles": [
-        "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?"
+        "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+        "title": "比特币币值跌至 4.1 万美元左右"
       },
       "importance": 0.273
     },
     {
-      "id": "e20",
+      "id": "e15",
       "category": "tech",
       "tags": [
-        "tech"
+        "tech",
+        "finance"
       ],
-      "score": 22.8,
-      "source_tier": "cn",
-      "hard_news": 0.95,
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 0,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "IT之家"
+        "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "海内外同芯：曝华为 Pura X Max 阔折叠手机全球版搭载麒麟 9030 Pro 芯片",
+      "representative_title": "Hedge fund returns tumble as AI volatility hits tech tradesStock Chart IconStock Chart Icon",
       "keywords": [
-        "华为",
-        "全球版搭",
-        "pura",
-        "max",
-        "手机全",
-        "阔折叠手"
+        "the",
+        "and",
+        "inovembereturns",
+        "tofunds",
+        "hedge",
+        "fund"
       ],
       "article_ids": [
-        32
+        14
       ],
       "urls": [
-        "https://www.ithome.com/1/040/197.htm"
+        "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html"
       ],
       "titles": [
-        "海内外同芯：曝华为 Pura X Max 阔折叠手机全球版搭载麒麟 9030 Pro 芯片"
+        "Hedge fund returns tumble as AI volatility hits tech tradesStock Chart IconStock Chart Icon"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.408
     },
     {
-      "id": "e21",
+      "id": "e16",
       "category": "tech",
       "tags": [
         "tech"
@@ -927,7 +719,7 @@
         "thathis"
       ],
       "article_ids": [
-        26
+        18
       ],
       "urls": [
         "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
@@ -943,7 +735,7 @@
       "importance": 0.408
     },
     {
-      "id": "e22",
+      "id": "e17",
       "category": "finance",
       "tags": [
         "finance"
@@ -964,14 +756,14 @@
       "representative_title": "Linux 基金会宣布面向太空的发行版 Space Grade Linux",
       "keywords": [
         "linux",
-        "太空的同",
+        "太空的",
         "基金会宣布面",
         "space",
         "grade",
         "面向太"
       ],
       "article_ids": [
-        67
+        46
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86135"
@@ -984,7 +776,7 @@
       "importance": 0.0
     },
     {
-      "id": "e23",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech",
@@ -1013,7 +805,7 @@
         "亲自批准从"
       ],
       "article_ids": [
-        51
+        36
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86134"
@@ -1026,51 +818,7 @@
       "importance": 0.0
     },
     {
-      "id": "e24",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 21.82,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "美国11月CPI环比下降0.1%-中新网",
-      "keywords": [
-        "价格指数据",
-        "美国",
-        "cpi",
-        "上涨",
-        "下降",
-        "环比下"
-      ],
-      "article_ids": [
-        38
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-10/10746604.shtml"
-      ],
-      "titles": [
-        "美国11月CPI环比下降0.1%-中新网"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-05",
-        "title": "联合国粮农组织：11月全球食品价格指数环比下降1.3%-中新网"
-      },
-      "importance": 0.473
-    },
-    {
-      "id": "e25",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech"
@@ -1098,7 +846,7 @@
         "rare"
       ],
       "article_ids": [
-        41
+        31
       ],
       "urls": [
         "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
@@ -1114,7 +862,7 @@
       "importance": 0.408
     },
     {
-      "id": "e26",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech",
@@ -1143,7 +891,7 @@
         "budget"
       ],
       "article_ids": [
-        28
+        21
       ],
       "urls": [
         "https://www.defenseone.com/business/2026/12/political-showdown-brews-over-swelling-trillion-dollar-defense-budget/417696/"
@@ -1159,7 +907,7 @@
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e21",
       "category": "other",
       "tags": [],
       "score": 21.36,
@@ -1185,7 +933,7 @@
         "andeaths"
       ],
       "article_ids": [
-        46
+        33
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html"
@@ -1201,51 +949,7 @@
       "importance": 0.219
     },
     {
-      "id": "e28",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 21.33,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Xenophobic attacks: Nigeria accuses South Africa of extra-judicial killings",
-      "keywords": [
-        "thextra-judicial",
-        "southas",
-        "ofor",
-        "tonigeriattacks",
-        "in",
-        "africand"
-      ],
-      "article_ids": [
-        5
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "Xenophobic attacks: Nigeria accuses South Africa of extra-judicial killings"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e29",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics"
@@ -1273,7 +977,7 @@
         "on"
       ],
       "article_ids": [
-        69
+        48
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
@@ -1289,7 +993,7 @@
       "importance": 0.318
     },
     {
-      "id": "e30",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech",
@@ -1318,7 +1022,7 @@
         "采用"
       ],
       "article_ids": [
-        52
+        37
       ],
       "urls": [
         "https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1331,7 +1035,7 @@
       "importance": 0.0
     },
     {
-      "id": "e31",
+      "id": "e24",
       "category": "tech",
       "tags": [
         "tech"
@@ -1359,7 +1063,7 @@
         "pentagon"
       ],
       "article_ids": [
-        19
+        11
       ],
       "urls": [
         "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/"
@@ -1375,7 +1079,7 @@
       "importance": 0.408
     },
     {
-      "id": "e32",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech"
@@ -1403,7 +1107,7 @@
         "riskshare"
       ],
       "article_ids": [
-        35
+        26
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/jensen-huang-return-anthropic-ipo-laid-bare-ai-financial-risks-by-gabriela-ramos-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1419,7 +1123,7 @@
       "importance": 0.408
     },
     {
-      "id": "e33",
+      "id": "e26",
       "category": "politics",
       "tags": [
         "politics"
@@ -1434,81 +1138,36 @@
         "jargon": 0
       },
       "source_names": [
-        "CNBC Top News"
+        "BBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "Mamdani-backed Amazon delivery bill faces NYC vote next week",
+      "representative_title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
       "keywords": [
-        "the",
-        "tof",
-        "amazoneweek",
-        "andeliveryork",
-        "bill",
-        "onyc"
-      ],
-      "article_ids": [
-        11
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
-      ],
-      "titles": [
-        "Mamdani-backed Amazon delivery bill faces NYC vote next week"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e34",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Turkey reinstates pro-Kurdish mayors after dismissals",
-      "keywords": [
-        "the",
-        "andismissals",
-        "turkey",
-        "mayors",
+        "thend",
+        "ofromilitary",
         "in",
-        "tofromayor"
+        "and",
+        "putin",
+        "ton"
       ],
       "article_ids": [
-        45
+        17
       ],
       "urls": [
-        "https://www.straitstimes.com/world/europe/turkey-reinstates-two-pro-kurdish-mayors-previously-removed-from-office"
+        "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
       ],
       "titles": [
-        "Turkey reinstates pro-Kurdish mayors after dismissals"
+        "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
+        "title": "Trump names Michael Waltz as White House press secretary"
       },
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e27",
       "category": "politics",
       "tags": [
         "politics"
@@ -1523,36 +1182,36 @@
         "jargon": 0
       },
       "source_names": [
-        "Guardian World"
+        "BBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "Gina Rinehart claims victory after eldest children drop claim for mine royalties",
+      "representative_title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
       "keywords": [
         "the",
-        "tofor",
-        "andowns",
-        "hancock",
-        "rinehartheir",
-        "children"
+        "tofbinothat",
+        "us",
+        "patel",
+        "directorussiand",
+        "kashas"
       ],
       "article_ids": [
-        55
+        28
       ],
       "urls": [
-        "https://www.theguardian.com/business/2026/dec/10/gina-rinehart-claims-victory-after-eldest-children-drop-claim-for-mine-royalties"
+        "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
       ],
       "titles": [
-        "Gina Rinehart claims victory after eldest children drop claim for mine royalties"
+        "FBI Director Kash Patel made unannounced Russia visit, US confirms"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "8 more iPhone Duo apps that put its foldable screen to good use"
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
       },
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics"
@@ -1580,7 +1239,7 @@
         "federal"
       ],
       "article_ids": [
-        70
+        49
       ],
       "urls": [
         "https://www.defenseone.com/policy/2026/12/trumps-contracting-reforms-loss-federal-workers/417693/"
@@ -1596,51 +1255,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 19.99,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Employers need to do more about worker financial stress, CFP CEO says",
-      "keywords": [
-        "ofinancial",
-        "to",
-        "themployers",
-        "and",
-        "thathey",
-        "about"
-      ],
-      "article_ids": [
-        4
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/10/financial-planning-employee-benefits.html"
-      ],
-      "titles": [
-        "Employers need to do more about worker financial stress, CFP CEO says"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e38",
+      "id": "e29",
       "category": "tech",
       "tags": [
         "tech"
@@ -1668,7 +1283,7 @@
         "苹果"
       ],
       "article_ids": [
-        40
+        30
       ],
       "urls": [
         "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1681,7 +1296,51 @@
       "importance": 0.0
     },
     {
-      "id": "e39",
+      "id": "e30",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal",
+      "keywords": [
+        "the",
+        "and",
+        "inuclear",
+        "tof",
+        "putin",
+        "ukraine"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+      ],
+      "titles": [
+        "Putin boasts about Russia's position in Ukraine and nuclear arsenal"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "比特币币值跌至 4.1 万美元左右"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics",
@@ -1710,7 +1369,7 @@
         "asecret"
       ],
       "article_ids": [
-        39
+        29
       ],
       "urls": [
         "https://english.elpais.com/culture/2026-12-10/james-bond-on-her-majesty-diors-secret-service.html"
@@ -1726,48 +1385,7 @@
       "importance": 0.318
     },
     {
-      "id": "e40",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 19.12,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 4,
-        "jargon": 2
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "（经济观察）中央经济工作会议12字定调对外开放新格局-中新网",
-      "keywords": [
-        "开放新",
-        "中国际",
-        "经济工作会",
-        "对外开",
-        "发展",
-        "贸易"
-      ],
-      "article_ids": [
-        42
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-10/10746590.shtml"
-      ],
-      "titles": [
-        "（经济观察）中央经济工作会议12字定调对外开放新格局-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e41",
+      "id": "e32",
       "category": "finance",
       "tags": [
         "finance"
@@ -1795,7 +1413,7 @@
         "thatv"
       ],
       "article_ids": [
-        16
+        10
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss"
@@ -1811,184 +1429,7 @@
       "importance": 0.273
     },
     {
-      "id": "e42",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 19.08,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Assassin’s Creed maker Ubisoft soars after Tencent financing pledgeStock Chart Icon",
-      "keywords": [
-        "the",
-        "ubisoftencento",
-        "in",
-        "and",
-        "ofinancing",
-        "assassin"
-      ],
-      "article_ids": [
-        18
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
-      ],
-      "titles": [
-        "Assassin’s Creed maker Ubisoft soars after Tencent financing pledgeStock Chart Icon"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e43",
-      "category": "finance",
-      "tags": [
-        "finance",
-        "politics"
-      ],
-      "score": 19.08,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Trump says Warsh doesn’t want to take on Fed Board on rates",
-      "keywords": [
-        "tonotake",
-        "the",
-        "fedoesn",
-        "trumpresident",
-        "warshe",
-        "boardec"
-      ],
-      "article_ids": [
-        24
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/united-states/trump-says-warsh-doesnt-want-to-take-on-fed-board-on-rates"
-      ],
-      "titles": [
-        "Trump says Warsh doesn’t want to take on Fed Board on rates"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "Trump names Michael Waltz as White House press secretary"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e44",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 19.08,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Canada to create foreign spy service for trade intelligence",
-      "keywords": [
-        "tonew",
-        "the",
-        "andecsis",
-        "intelligence",
-        "canadas",
-        "service"
-      ],
-      "article_ids": [
-        47
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/canada-plans-to-boost-foreign-intelligence-capability-amid-us-strains"
-      ],
-      "titles": [
-        "Canada to create foreign spy service for trade intelligence"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "Machado convoy targeted with stones and bottles"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e45",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 19.08,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "What bitcoin ETFs are signaling about crypto investors' pain toleranceStock Chart IconStock Chart Icon",
-      "keywords": [
-        "thetfs",
-        "and",
-        "tofrom",
-        "bitcoin",
-        "in",
-        "ithat"
-      ],
-      "article_ids": [
-        61
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html"
-      ],
-      "titles": [
-        "What bitcoin ETFs are signaling about crypto investors' pain toleranceStock Chart IconStock Chart Icon"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e46",
+      "id": "e33",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -2014,7 +1455,7 @@
         "发动力"
       ],
       "article_ids": [
-        6
+        4
       ],
       "urls": [
         "https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2027,7 +1468,7 @@
       "importance": 0.0
     },
     {
-      "id": "e47",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics",
@@ -2072,7 +1513,7 @@
       "importance": 0.318
     },
     {
-      "id": "e48",
+      "id": "e35",
       "category": "politics",
       "tags": [
         "politics"
@@ -2100,7 +1541,7 @@
         "lawas"
       ],
       "article_ids": [
-        3
+        2
       ],
       "urls": [
         "https://thediplomat.com/2026/12/chinas-ethnic-unity-law-is-uniting-the-very-groups-it-wants-to-suppress/"
@@ -2116,7 +1557,7 @@
       "importance": 0.318
     },
     {
-      "id": "e49",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics",
@@ -2145,7 +1586,7 @@
         "kaushik"
       ],
       "article_ids": [
-        22
+        15
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/what-game-theory-tells-us-about-trump-self-defeating-policies-by-kaushik-basu-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2158,7 +1599,7 @@
       "importance": 0.0
     },
     {
-      "id": "e50",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics"
@@ -2186,7 +1627,7 @@
         "country"
       ],
       "article_ids": [
-        27
+        19
       ],
       "urls": [
         "https://thediplomat.com/2026/12/the-maldives-environmental-credibility-gap/"
@@ -2202,7 +1643,7 @@
       "importance": 0.318
     },
     {
-      "id": "e51",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics",
@@ -2231,7 +1672,7 @@
         "jobsouth"
       ],
       "article_ids": [
-        48
+        34
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/just-energy-transition-requires-community-led-skills-development-by-baba-gqubule-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2247,7 +1688,7 @@
       "importance": 0.318
     },
     {
-      "id": "e52",
+      "id": "e39",
       "category": "politics",
       "tags": [
         "politics"
@@ -2275,7 +1716,7 @@
         "uniteded"
       ],
       "article_ids": [
-        63
+        43
       ],
       "urls": [
         "https://thediplomat.com/2026/12/hong-kongers-risk-falling-victim-to-the-us-deportation-drive/"
@@ -2291,7 +1732,7 @@
       "importance": 0.318
     },
     {
-      "id": "e53",
+      "id": "e40",
       "category": "finance",
       "tags": [
         "finance"
@@ -2319,7 +1760,7 @@
         "and"
       ],
       "article_ids": [
-        43
+        32
       ],
       "urls": [
         "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya"
@@ -2335,7 +1776,7 @@
       "importance": 0.273
     },
     {
-      "id": "e54",
+      "id": "e41",
       "category": "politics",
       "tags": [
         "politics",
@@ -2364,7 +1805,7 @@
         "所有"
       ],
       "article_ids": [
-        8
+        5
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86136"
@@ -2377,48 +1818,7 @@
       "importance": 0.0
     },
     {
-      "id": "e55",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 17.13,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "欧盟发布“多元化欧盟”一揽子方案 中国商务部：密切关注、持续评估-中新网",
-      "keywords": [
-        "欧盟发",
-        "多元化欧方",
-        "发布",
-        "方案",
-        "中国商务部",
-        "一揽子方"
-      ],
-      "article_ids": [
-        50
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-10/10746587.shtml"
-      ],
-      "titles": [
-        "欧盟发布“多元化欧盟”一揽子方案 中国商务部：密切关注、持续评估-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e56",
+      "id": "e42",
       "category": "other",
       "tags": [],
       "score": 15.75,
@@ -2444,7 +1844,7 @@
         "犬的"
       ],
       "article_ids": [
-        9
+        6
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86137"
