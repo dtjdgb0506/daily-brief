@@ -1,0 +1,1847 @@
+{
+  "generated_at": "2026-12-13T06:53:09",
+  "run_date": "2026-12-13",
+  "window_hours": 24,
+  "content_day": "2026-12-12",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-12 当天：52/70 篇）",
+  "article_total": 52,
+  "event_total": 43,
+  "selected": [
+    "e1",
+    "e2",
+    "e3",
+    "e5",
+    "e6"
+  ],
+  "followup": "e8",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "other",
+      "tags": [],
+      "score": 40.79,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 4,
+      "source_count": 4,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "Guardian World",
+        "NPR World",
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Blast at Serbian explosives factory kills 11, injures over 1,700",
+      "keywords": [
+        "thexplosiveserbian",
+        "ofactory",
+        "in",
+        "and",
+        "athaton",
+        "blastown"
+      ],
+      "article_ids": [
+        10,
+        14,
+        16,
+        50
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+        "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+      ],
+      "titles": [
+        "Video shows moment blast rips through Serbia explosives factory",
+        "Blast at Serbian explosives factory kills 11, injures over 1,700",
+        "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
+        "Huge blast at Serbian explosives factory kills at least 11 people"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 33.11,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe",
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump wants Poland in the G20. Russia is standing in the way.",
+      "keywords": [
+        "the",
+        "in",
+        "toforussia",
+        "polandinner",
+        "trumpresidentwo",
+        "isaid"
+      ],
+      "article_ids": [
+        20,
+        32
+      ],
+      "urls": [
+        "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+        "https://www.straitstimes.com/world/united-states/trump-to-host-xi-for-dinner-at-end-of-g20-summit"
+      ],
+      "titles": [
+        "Trump wants Poland in the G20. Russia is standing in the way.",
+        "Trump to host Xi Jinping at G20 dinner"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 32.13,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 3,
+      "source_count": 3,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "Guardian World",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Catalan separatist leader returns to Spain after nine years in exile",
+      "keywords": [
+        "thexile",
+        "tofor",
+        "in",
+        "and",
+        "puigdemont",
+        "spain"
+      ],
+      "article_ids": [
+        0,
+        3,
+        18
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+        "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+      ],
+      "titles": [
+        "Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile",
+        "Catalan separatist leader returns to Spain after 9 years in exile",
+        "Catalan separatist leader returns to Spain after nine years in exile"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
+      "keywords": [
+        "the",
+        "coalition",
+        "ande",
+        "weveresignstalemate",
+        "ofracturespendingovernment",
+        "budgeto"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Belgian PM De Wever resigns as budget stalemate fractures coalition"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+      "keywords": [
+        "模型的",
+        "gpt-6.3",
+        "astrai",
+        "测试",
+        "openai",
+        "视频"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e6",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russian drone strike kills 27 in Zaporizhzhia",
+      "keywords": [
+        "the",
+        "ton",
+        "androne",
+        "in",
+        "that",
+        "russian"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/like-a-horror-film-ukrainian-teacher-recounts-russian-strike-on-bus-as-toll-hits-27"
+      ],
+      "titles": [
+        "Russian drone strike kills 27 in Zaporizhzhia"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "New Medicaid work rules arrive in 2027: Who's affected, who may be exempt",
+      "keywords": [
+        "the",
+        "tof",
+        "medicaid",
+        "inework",
+        "and",
+        "statesix-month"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html"
+      ],
+      "titles": [
+        "New Medicaid work rules arrive in 2027: Who's affected, who may be exempt"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e8",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 23.95,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 2
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "千万辆出口背后 看动力电池如何把整条产业链带向全球-中新网",
+      "keywords": [
+        "汽车",
+        "全球",
+        "电池",
+        "产业链",
+        "出口",
+        "中国汽"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-12/10747631.shtml"
+      ],
+      "titles": [
+        "千万辆出口背后 看动力电池如何把整条产业链带向全球-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-10",
+        "title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "杨利伟：关键性技术已突破 2030 年前定会看到我国航天员在月球上！ 揭秘一趟登月怎么飞--快科技--科技改变未来",
+      "keywords": [
+        "航天员在",
+        "科技术",
+        "登月",
+        "快科",
+        "着陆器",
+        "飞船"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1172/1172889.htm"
+      ],
+      "titles": [
+        "杨利伟：关键性技术已突破 2030 年前定会看到我国航天员在月球上！ 揭秘一趟登月怎么飞--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Amazon's Fauna is building 'robots for everyone.' It's still early",
+      "keywords": [
+        "tofaunamazon",
+        "the",
+        "and",
+        "ithat",
+        "sprout",
+        "forobot"
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
+      ],
+      "titles": [
+        "Amazon's Fauna is building 'robots for everyone.' It's still early"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Die AfD regiert und die Ära Schwesig beginnt. Mit Rasmus Buchsteiner",
+      "keywords": [
+        "die",
+        "undaschwesig",
+        "derasmustascheit",
+        "afd",
+        "mit",
+        "buchsteineregiert"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.politico.eu/podcast/berlin-playbook-podcast/die-afd-regiert-und-die-ara-schwesig-beginnt-mit-rasmus-buchsteiner/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Die AfD regiert und die Ära Schwesig beginnt. Mit Rasmus Buchsteiner"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Zoox co-founder's newest project is a shape-shifting delivery robot",
+      "keywords": [
+        "the",
+        "toforoobot",
+        "andelivery",
+        "that",
+        "in",
+        "zoox"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+      ],
+      "titles": [
+        "Zoox co-founder's newest project is a shape-shifting delivery robot"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e13",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Belgium government collapses over budget crisis",
+      "keywords": [
+        "the",
+        "in",
+        "tofor",
+        "ande",
+        "budgethat",
+        "government"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat"
+      ],
+      "titles": [
+        "Belgium government collapses over budget crisis"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "keywords": [
+        "the",
+        "ofrom",
+        "thaton",
+        "and",
+        "an",
+        "life"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"
+      ],
+      "titles": [
+        "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "keywords": [
+        "the",
+        "ofor",
+        "and",
+        "ton",
+        "space",
+        "clarke"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
+      ],
+      "titles": [
+        "Astronaut, others' letters to Arthur C. Clarke need your help digitizing"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "国内厂商评估四曲面阔直板：曲屏与阔屏合二为一--快科技--科技改变未来",
+      "keywords": [
+        "手机",
+        "曲面阔",
+        "科技",
+        "四曲屏与",
+        "阔直板",
+        "阔屏合二为一"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1172/1172888.htm"
+      ],
+      "titles": [
+        "国内厂商评估四曲面阔直板：曲屏与阔屏合二为一--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "科学家首次实现自由电子与光子之间的量子纠缠",
+      "keywords": [
+        "电子纠",
+        "量子之",
+        "纠缠",
+        "光子与",
+        "之间的",
+        "的量"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.ithome.com/1/041/052.htm"
+      ],
+      "titles": [
+        "科学家首次实现自由电子与光子之间的量子纠缠"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e18",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "keywords": [
+        "the",
+        "in",
+        "israeli",
+        "tofromother",
+        "andoctors",
+        "gazastrike"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Gaza doctors save baby delivered from mother killed in Israeli air strike"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e19",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+      "keywords": [
+        "the",
+        "and",
+        "of",
+        "ton",
+        "said",
+        "hishooting"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting"
+      ],
+      "titles": [
+        "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e20",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.95,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 5,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "总台记者观察丨日本拟大幅增加防卫费遭舆论批评-中新网",
+      "keywords": [
+        "日本政",
+        "增加防",
+        "防卫费遭舆",
+        "大幅增",
+        "记者观察丨日",
+        "总台记"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-12/10747645.shtml"
+      ],
+      "titles": [
+        "总台记者观察丨日本拟大幅增加防卫费遭舆论批评-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e21",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "科学家揭示灯塔水母返老还童的秘密",
+      "keywords": [
+        "水母返",
+        "灯塔水螅体",
+        "细胞",
+        "返老还童的秘密",
+        "所有",
+        "科学家揭示灯"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86149"
+      ],
+      "titles": [
+        "科学家揭示灯塔水母返老还童的秘密"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e22",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "英国原子能管理局遭遇网络安全事件",
+      "keywords": [
+        "英国原子能管理局遭遇网",
+        "安全事",
+        "事件",
+        "网络安",
+        "汽车",
+        "机构"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15440832.html"
+      ],
+      "titles": [
+        "英国原子能管理局遭遇网络安全事件"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Will the UN enter the new year without a secretary-general?",
+      "keywords": [
+        "thenter",
+        "of",
+        "tonewithouthey",
+        "and",
+        "thathere",
+        "will"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
+      ],
+      "titles": [
+        "Will the UN enter the new year without a secretary-general?"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Clashes between ICE agents and the police forces who refuse to be part of Trump’s deportation machine",
+      "keywords": [
+        "the",
+        "tofrom",
+        "andeportationo",
+        "in",
+        "thathey",
+        "ice"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://english.elpais.com/usa/2026-12-12/clashes-between-ice-agents-and-the-police-forces-who-refuse-to-be-part-of-trumps-deportation-machine.html"
+      ],
+      "titles": [
+        "Clashes between ICE agents and the police forces who refuse to be part of Trump’s deportation machine"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e25",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 19.27,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "For sale: Custom space program, ready to launch",
+      "keywords": [
+        "the",
+        "ofor",
+        "ton",
+        "and",
+        "in",
+        "space"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
+      ],
+      "titles": [
+        "For sale: Custom space program, ready to launch"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e26",
+      "category": "other",
+      "tags": [],
+      "score": 19.25,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Arctic Gets a Failing Report Card for 2026",
+      "keywords": [
+        "the",
+        "in",
+        "oforeporthan",
+        "and",
+        "arctic",
+        "ice"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/"
+      ],
+      "titles": [
+        "The Arctic Gets a Failing Report Card for 2026"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e27",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 19.08,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Buffett's death may leave Berkshire more vulnerable to activists: WSJZoom In IconZoom In IconZoom In Icon",
+      "keywords": [
+        "tof",
+        "the",
+        "inot",
+        "buffetthisaid",
+        "andeathis",
+        "berkshire"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html"
+      ],
+      "titles": [
+        "Buffett's death may leave Berkshire more vulnerable to activists: WSJZoom In IconZoom In IconZoom In Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-11",
+        "title": "Game Theory for a Better World by Kaushik Basu"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e28",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 18.94,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "于东来鼓励创业小伙：别把钱看太重--快科技--科技改变未来",
+      "keywords": [
+        "东来鼓励创",
+        "胖东",
+        "于东",
+        "科技改",
+        "快科",
+        "qq"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1172/1172887.htm"
+      ],
+      "titles": [
+        "于东来鼓励创业小伙：别把钱看太重--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "other",
+      "tags": [],
+      "score": 18.31,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "第17期中德高级军官安全政策研讨班在德国举行-中新网",
+      "keywords": [
+        "安全政",
+        "政策研",
+        "研讨班在德国举行",
+        "期中德高级军官安",
+        "中新网",
+        "中国"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-12/10747568.shtml"
+      ],
+      "titles": [
+        "第17期中德高级军官安全政策研讨班在德国举行-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e30",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Can Australia Deliver on Its Regional Leadership Ambitions?",
+      "keywords": [
+        "the",
+        "in",
+        "ofor",
+        "ton",
+        "andefense",
+        "with"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/can-australia-deliver-on-its-regional-leadership-ambitions/"
+      ],
+      "titles": [
+        "Can Australia Deliver on Its Regional Leadership Ambitions?"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e31",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The New US Congress Will Continue the Washington Consensus on China",
+      "keywords": [
+        "the",
+        "and",
+        "inewill",
+        "ofor",
+        "chinastates",
+        "u.s."
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/the-new-us-congress-will-continue-the-washington-consensus-on-china/"
+      ],
+      "titles": [
+        "The New US Congress Will Continue the Washington Consensus on China"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e32",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russia Can’t Escape China – But in the Arctic, Beijing May Need Moscow",
+      "keywords": [
+        "the",
+        "of",
+        "and",
+        "insrussian",
+        "chinarctican",
+        "ton"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/russia-cant-escape-china-but-in-the-arctic-beijing-may-need-moscow/"
+      ],
+      "titles": [
+        "Russia Can’t Escape China – But in the Arctic, Beijing May Need Moscow"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e33",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Atlantic Council"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu",
+      "keywords": [
+        "theisenkotransitions",
+        "charainterest",
+        "for",
+        "national",
+        "gadisrael",
+        "manetanyahu"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu/"
+      ],
+      "titles": [
+        "Charai for The National Interest: Gadi Eisenkot: The Man Who Defied Benjamin Netanyahu"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "India-ASEAN Axis Critical to Break China’s Minerals Monopoly",
+      "keywords": [
+        "the",
+        "tofrom",
+        "and",
+        "in",
+        "critical",
+        "mineralsupply"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/india-asean-axis-critical-to-break-chinas-minerals-monopoly/"
+      ],
+      "titles": [
+        "India-ASEAN Axis Critical to Break China’s Minerals Monopoly"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e35",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 18.17,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "keywords": [
+        "thearthshothathese",
+        "ofor",
+        "ton",
+        "her",
+        "shelectric",
+        "andriverso"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws"
+      ],
+      "titles": [
+        "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e36",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 18.17,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+      "keywords": [
+        "the",
+        "andeath",
+        "in",
+        "lake",
+        "thaton",
+        "valley"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
+      ],
+      "titles": [
+        "Death Valley gleams as an ancient lake reappears after record rainfall"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e37",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "入世25年，读懂开放的价值-中新网",
+      "keywords": [
+        "中国",
+        "开放的",
+        "规则",
+        "入世贸组织",
+        "读懂开",
+        "的价值"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-12/10747644.shtml"
+      ],
+      "titles": [
+        "入世25年，读懂开放的价值-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e38",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元",
+      "keywords": [
+        "controller",
+        "flex",
+        "手柄发",
+        "拉伸手",
+        "ayaneo",
+        "摇杆"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.ithome.com/1/041/051.htm"
+      ],
+      "titles": [
+        "AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e39",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤-中新网",
+      "keywords": [
+        "爆炸事故已致",
+        "塞尔维亚爆",
+        "人死亡",
+        "人受伤",
+        "外媒",
+        "中新网"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml"
+      ],
+      "titles": [
+        "外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e40",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 16.35,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "面积、单产、总产再次“三增”！一图解读大国粮仓成绩单-中新网",
+      "keywords": [
+        "面积",
+        "国粮仓成绩单",
+        "总产再次",
+        "三增",
+        "解读大国",
+        "单产量"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-12/10747641.shtml"
+      ],
+      "titles": [
+        "面积、单产、总产再次“三增”！一图解读大国粮仓成绩单-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e41",
+      "category": "other",
+      "tags": [],
+      "score": 15.75,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中东部低温雨雪冰冻正式登场，皖豫鄂湘黔启动四级应急响应",
+      "keywords": [
+        "雨雪冰",
+        "应急响",
+        "冰冻",
+        "东部分",
+        "低温雨",
+        "响应"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15440851.html"
+      ],
+      "titles": [
+        "中东部低温雨雪冰冻正式登场，皖豫鄂湘黔启动四级应急响应"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e42",
+      "category": "other",
+      "tags": [],
+      "score": 14.32,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "这颗星球，总有一些生命让人念念不忘",
+      "keywords": [
+        "生命让人念念不忘",
+        "些生物",
+        "这颗星球",
+        "总有一些",
+        "骁龙",
+        "一次探索"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "这颗星球，总有一些生命让人念念不忘"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e43",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 12.71,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 4,
+        "jargon": 4
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中央经济工作会议两次提到\"六张网\"，释放了哪些信号？-中新网",
+      "keywords": [
+        "六张网",
+        "政策",
+        "中央经",
+        "会议",
+        "投资金",
+        "信号"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-12/10747640.shtml"
+      ],
+      "titles": [
+        "中央经济工作会议两次提到\"六张网\"，释放了哪些信号？-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
