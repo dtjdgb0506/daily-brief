@@ -1,21 +1,23 @@
 {
-  "generated_at": "2026-12-12T06:53:16",
+  "generated_at": "2026-12-12T20:02:53",
   "run_date": "2026-12-12",
   "window_hours": 24,
   "content_day": "2026-12-11",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-11 当天：69/79 篇）",
-  "article_total": 69,
-  "event_total": 58,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-11 当天：50/64 篇）",
+  "article_total": 50,
+  "event_total": 42,
   "selected": [
-    "e7",
+    "e12",
     "e17",
     "e21",
-    "e22",
-    "e27"
+    "e29",
+    "e31"
   ],
   "followup": "e1",
-  "warnings": [],
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
   "events": [
     {
       "id": "e1",
@@ -42,15 +44,15 @@
       "keywords": [
         "the",
         "and",
-        "invidiaistock",
         "tofor",
+        "invidiaitstock",
         "huang",
         "onpr"
       ],
       "article_ids": [
-        13,
-        18,
-        22
+        9,
+        12,
+        15
       ],
       "urls": [
         "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
@@ -71,54 +73,6 @@
     },
     {
       "id": "e2",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 33.11,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World",
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Russia hits Ukraine buses as Kyiv car bomb kills 4",
-      "keywords": [
-        "the",
-        "of",
-        "in",
-        "and",
-        "ukraine",
-        "on"
-      ],
-      "article_ids": [
-        14,
-        52
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine",
-        "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
-      ],
-      "titles": [
-        "Russia hits Ukraine buses as Kyiv car bomb kills 4",
-        "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.402
-    },
-    {
-      "id": "e3",
       "category": "tech",
       "tags": [
         "tech",
@@ -147,7 +101,7 @@
         "is"
       ],
       "article_ids": [
-        61
+        43
       ],
       "urls": [
         "https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/"
@@ -163,7 +117,7 @@
       "importance": 0.408
     },
     {
-      "id": "e4",
+      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -191,7 +145,7 @@
         "israelin"
       ],
       "article_ids": [
-        53
+        38
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/in-home-ransacked-by-israeli-settlers-a-palestinian-hopes-eisenkot-will-be-as-good-as-his-word"
@@ -207,185 +161,95 @@
       "importance": 0.318
     },
     {
-      "id": "e5",
+      "id": "e4",
       "category": "politics",
       "tags": [
         "politics"
       ],
-      "score": 27.19,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World",
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "keywords": [
-        "the",
-        "inuclearesolutionotime",
-        "ofor",
-        "ton",
-        "and",
-        "iran"
-      ],
-      "article_ids": [
-        56,
-        66
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-        "https://www.straitstimes.com/world/middle-east/head-of-nuclear-watchdog-calls-war-with-iran-a-waste-of-time1"
-      ],
-      "titles": [
-        "U.S. House advances resolution to halt Iran war as government shutdown looms",
-        "Grossi calls Iran war a waste of time"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
-      },
-      "importance": 0.402
-    },
-    {
-      "id": "e6",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 26.6,
+      "score": 25.98,
       "source_tier": "core",
       "hard_news": 0.95,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 0,
+        "opinion": 2,
         "jargon": 0
       },
       "source_names": [
-        "El Pais EN"
+        "Straits Times"
       ],
       "freshness": 0.25,
-      "representative_title": "The real story behind the new Netflix mini-series on JonBenét Ramsey, the six-year-old beauty queen murdered in 1996",
+      "representative_title": "Russia hits Ukraine buses as Kyiv car bomb kills 4",
       "keywords": [
         "the",
-        "inetflix",
-        "ofor",
-        "and",
-        "on",
-        "this"
+        "of",
+        "in",
+        "ukraine",
+        "andec",
+        "asaid"
       ],
       "article_ids": [
-        5
+        10
       ],
       "urls": [
-        "https://english.elpais.com/society/2026-12-11/the-real-story-behind-the-new-netflix-mini-series-on-jonbenet-ramsey-the-six-year-old-beauty-queen-murdered-in-1996.html"
+        "https://www.straitstimes.com/world/europe/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine"
       ],
       "titles": [
-        "The real story behind the new Netflix mini-series on JonBenét Ramsey, the six-year-old beauty queen murdered in 1996"
+        "Russia hits Ukraine buses as Kyiv car bomb kills 4"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
         "title": "比特币币值跌至 4.1 万美元左右"
       },
-      "importance": 0.408
+      "importance": 0.318
     },
     {
-      "id": "e7",
-      "category": "tech",
+      "id": "e5",
+      "category": "politics",
       "tags": [
-        "tech"
+        "politics"
       ],
-      "score": 26.6,
+      "score": 25.98,
       "source_tier": "core",
       "hard_news": 0.95,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 0,
+        "opinion": 2,
         "jargon": 0
       },
       "source_names": [
-        "Politico Europe"
+        "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "2027 : ce que le recours aux médias traditionnels dit des candidats",
+      "representative_title": "Private credit faces a $107 billion refinancing test in 2027",
       "keywords": [
-        "detraditionnelse",
-        "lest",
-        "des",
-        "laux",
-        "les",
-        "pour"
-      ],
-      "article_ids": [
-        54
-      ],
-      "urls": [
-        "https://www.politico.eu/article/2027-ce-que-le-recours-aux-medias-traditionnels-dit-des-candidats/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "2027 : ce que le recours aux médias traditionnels dit des candidats"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e8",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 26.42,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "EU countries close in on deal to dodge Brexit EV tariffs",
-      "keywords": [
-        "theu.k.",
-        "tofrom",
+        "the",
         "in",
-        "on",
-        "thatariffs",
-        "wouldeal"
+        "oforefinancing",
+        "torates",
+        "credithat",
+        "andebt"
       ],
       "article_ids": [
-        59
+        26
       ],
       "urls": [
-        "https://www.politico.eu/article/eu-countries-close-in-on-deal-to-dodge-brexit-ev-tariffs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
       ],
       "titles": [
-        "EU countries close in on deal to dodge Brexit EV tariffs"
+        "Private credit faces a $107 billion refinancing test in 2027"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
+        "title": "比特币币值跌至 4.1 万美元左右"
       },
-      "importance": 0.273
+      "importance": 0.318
     },
     {
-      "id": "e9",
+      "id": "e6",
       "category": "politics",
       "tags": [
         "politics",
@@ -415,8 +279,8 @@
         "he"
       ],
       "article_ids": [
-        9,
-        32
+        6,
+        23
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/israels-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-power",
@@ -434,7 +298,7 @@
       "importance": 0.402
     },
     {
-      "id": "e10",
+      "id": "e7",
       "category": "politics",
       "tags": [
         "politics"
@@ -462,7 +326,7 @@
         "hemproducts"
       ],
       "article_ids": [
-        23
+        16
       ],
       "urls": [
         "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/"
@@ -478,7 +342,7 @@
       "importance": 0.318
     },
     {
-      "id": "e11",
+      "id": "e8",
       "category": "tech",
       "tags": [
         "tech"
@@ -522,51 +386,7 @@
       "importance": 0.408
     },
     {
-      "id": "e12",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 25.17,
-      "source_tier": "analysis",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "The Diplomat"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Why Was Bougainville’s Bid for Independence Rejected by the PNG Parliament?",
-      "keywords": [
-        "the",
-        "ofor",
-        "and",
-        "bougainville",
-        "to",
-        "inewasignificanthis"
-      ],
-      "article_ids": [
-        36
-      ],
-      "urls": [
-        "https://thediplomat.com/2026/12/why-was-bougainvilles-bid-for-independence-rejected-by-the-png-parliament/"
-      ],
-      "titles": [
-        "Why Was Bougainville’s Bid for Independence Rejected by the PNG Parliament?"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e13",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics",
@@ -595,7 +415,7 @@
         "firepower"
       ],
       "article_ids": [
-        50
+        37
       ],
       "urls": [
         "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/"
@@ -611,51 +431,7 @@
       "importance": 0.318
     },
     {
-      "id": "e14",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 25.17,
-      "source_tier": "analysis",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "The Diplomat"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Taiwan’s Women Are Winning Elections as Equals",
-      "keywords": [
-        "thelectionseats",
-        "women",
-        "in",
-        "tofor",
-        "and",
-        "taiwan"
-      ],
-      "article_ids": [
-        58
-      ],
-      "urls": [
-        "https://thediplomat.com/2026/12/taiwans-women-are-winning-elections-as-equals/"
-      ],
-      "titles": [
-        "Taiwan’s Women Are Winning Elections as Equals"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e15",
+      "id": "e10",
       "category": "finance",
       "tags": [
         "finance"
@@ -683,7 +459,7 @@
         "police"
       ],
       "article_ids": [
-        38
+        28
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
@@ -699,7 +475,7 @@
       "importance": 0.273
     },
     {
-      "id": "e16",
+      "id": "e11",
       "category": "politics",
       "tags": [
         "politics"
@@ -727,8 +503,8 @@
         "thathis"
       ],
       "article_ids": [
-        19,
-        60
+        13,
+        42
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
@@ -746,7 +522,7 @@
       "importance": 0.402
     },
     {
-      "id": "e17",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech"
@@ -774,7 +550,7 @@
         "nasa"
       ],
       "article_ids": [
-        27
+        19
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86146"
@@ -787,51 +563,7 @@
       "importance": 0.0
     },
     {
-      "id": "e18",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 23.62,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "El Pais EN"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Michoacán and Mexico’s 20-year war",
-      "keywords": [
-        "the",
-        "ofor",
-        "and",
-        "in",
-        "is",
-        "ton"
-      ],
-      "article_ids": [
-        51
-      ],
-      "urls": [
-        "https://english.elpais.com/international/2026-12-11/michoacan-and-mexicos-20-year-war.html"
-      ],
-      "titles": [
-        "Michoacán and Mexico’s 20-year war"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e19",
+      "id": "e13",
       "category": "politics",
       "tags": [
         "politics"
@@ -859,7 +591,7 @@
         "that"
       ],
       "article_ids": [
-        25
+        17
       ],
       "urls": [
         "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
@@ -875,7 +607,7 @@
       "importance": 0.318
     },
     {
-      "id": "e20",
+      "id": "e14",
       "category": "politics",
       "tags": [
         "politics"
@@ -903,7 +635,7 @@
         "launch"
       ],
       "article_ids": [
-        40
+        30
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/"
@@ -919,89 +651,7 @@
       "importance": 0.318
     },
     {
-      "id": "e21",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 23.28,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "日本拟大幅增加未来5年防卫预算-中新网",
-      "keywords": [
-        "日本拟大",
-        "防卫预",
-        "预算",
-        "增加未",
-        "大幅增",
-        "年防"
-      ],
-      "article_ids": [
-        4
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-11/10747266.shtml"
-      ],
-      "titles": [
-        "日本拟大幅增加未来5年防卫预算-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e22",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 23.02,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "泰国总理阿努廷赢得国会不信任动议投票-中新网",
-      "keywords": [
-        "国会不",
-        "信任动议投",
-        "阿努廷赢",
-        "不信",
-        "泰国总理阿",
-        "投票"
-      ],
-      "article_ids": [
-        15
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-11/10747253.shtml"
-      ],
-      "titles": [
-        "泰国总理阿努廷赢得国会不信任动议投票-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e23",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech",
@@ -1030,7 +680,7 @@
         "we"
       ],
       "article_ids": [
-        26
+        18
       ],
       "urls": [
         "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
@@ -1046,96 +696,7 @@
       "importance": 0.408
     },
     {
-      "id": "e24",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "US lawmakers push back against proposed EU tech tax",
-      "keywords": [
-        "theus",
-        "ton",
-        "tax",
-        "andigitaletter",
-        "tech",
-        "ofrom"
-      ],
-      "article_ids": [
-        30
-      ],
-      "urls": [
-        "https://www.politico.eu/article/us-lawmakers-push-back-against-proposed-eu-tech-tax/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "US lawmakers push back against proposed EU tech tax"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "Moscow will ‘never’ accept Ukrainian NATO membership, says Russia’s Lavrov"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e25",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-      "keywords": [
-        "the",
-        "and",
-        "ofor",
-        "ton",
-        "in",
-        "mclean"
-      ],
-      "article_ids": [
-        41
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e26",
+      "id": "e16",
       "category": "tech",
       "tags": [
         "tech"
@@ -1163,7 +724,7 @@
         "thathey"
       ],
       "article_ids": [
-        57
+        40
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html"
@@ -1179,7 +740,7 @@
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -1207,7 +768,7 @@
         "的车的家"
       ],
       "article_ids": [
-        64
+        46
       ],
       "urls": [
         "https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1220,7 +781,7 @@
       "importance": 0.0
     },
     {
-      "id": "e28",
+      "id": "e18",
       "category": "politics",
       "tags": [
         "politics"
@@ -1248,8 +809,8 @@
         "isaudiran"
       ],
       "article_ids": [
-        46,
-        55
+        35,
+        39
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/11/saudi-arabia-iran-doha-forum-shock-therapy-detente-rapprochement-houthis/",
@@ -1267,92 +828,7 @@
       "importance": 0.402
     },
     {
-      "id": "e29",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 21.84,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "El Pais EN"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Justin Timberlake starts telling his side of the story: From why he split with Britney Spears to his take on the Janet J",
-      "keywords": [
-        "the",
-        "ofrom",
-        "and",
-        "hispears",
-        "ton",
-        "he"
-      ],
-      "article_ids": [
-        21
-      ],
-      "urls": [
-        "https://english.elpais.com/people/2026-12-11/justin-timberlake-starts-telling-his-side-of-the-story-from-why-he-split-with-britney-spears-to-his-take-on-the-janet-jackson-super-bowl-scandal.html"
-      ],
-      "titles": [
-        "Justin Timberlake starts telling his side of the story: From why he split with Britney Spears to his take on the Janet J"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "比特币币值跌至 4.1 万美元左右"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e30",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 21.82,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "2027年手机跌破10亿部 廉价手机正在被行业抛弃--快科技--科技改变未来",
-      "keywords": [
-        "手机型",
-        "科技",
-        "亿部",
-        "廉价机",
-        "正在",
-        "行业"
-      ],
-      "article_ids": [
-        7
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1172/1172774.htm"
-      ],
-      "titles": [
-        "2027年手机跌破10亿部 廉价手机正在被行业抛弃--快科技--科技改变未来"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e31",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech"
@@ -1380,7 +856,7 @@
         "thatool"
       ],
       "article_ids": [
-        10
+        7
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
@@ -1396,7 +872,7 @@
       "importance": 0.408
     },
     {
-      "id": "e32",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -1424,7 +900,7 @@
         "whatsapp"
       ],
       "article_ids": [
-        28
+        20
       ],
       "urls": [
         "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
@@ -1440,51 +916,7 @@
       "importance": 0.408
     },
     {
-      "id": "e33",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 21.62,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 2,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 1
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "跨境支付通（内地-澳门）将上线 首批22家机构参与-中新网",
-      "keywords": [
-        "澳门",
-        "跨境支持",
-        "支付通",
-        "内地与",
-        "银行",
-        "中国"
-      ],
-      "article_ids": [
-        11,
-        34
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-11/10747263.shtml",
-        "https://www.chinanews.com.cn/cj/2026/12-11/10747269.shtml"
-      ],
-      "titles": [
-        "跨境支付通（内地-澳门）将上线 首批22家机构参与-中新网",
-        "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e34",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech"
@@ -1512,7 +944,7 @@
         "数字"
       ],
       "article_ids": [
-        67
+        49
       ],
       "urls": [
         "https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1525,7 +957,7 @@
       "importance": 0.0
     },
     {
-      "id": "e35",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics"
@@ -1553,7 +985,7 @@
         "cashas"
       ],
       "article_ids": [
-        6
+        4
       ],
       "urls": [
         "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
@@ -1569,7 +1001,51 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Grossi calls Iran war a waste of time",
+      "keywords": [
+        "the",
+        "inuclear",
+        "of",
+        "ton",
+        "iran",
+        "grossis"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/head-of-nuclear-watchdog-calls-war-with-iran-a-waste-of-time1"
+      ],
+      "titles": [
+        "Grossi calls Iran war a waste of time"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
       "category": "finance",
       "tags": [
         "finance",
@@ -1598,7 +1074,7 @@
         "in"
       ],
       "article_ids": [
-        45
+        34
       ],
       "urls": [
         "https://www.project-syndicate.org/onpoint/ps-commentators-best-reads-2026-by-ps-editors-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1614,7 +1090,7 @@
       "importance": 0.273
     },
     {
-      "id": "e37",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech"
@@ -1658,7 +1134,7 @@
       "importance": 0.408
     },
     {
-      "id": "e38",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1686,7 +1162,7 @@
         "inovember"
       ],
       "article_ids": [
-        62
+        44
       ],
       "urls": [
         "https://www.atlanticcouncil.org/dispatches/ai-safety-must-start-with-getting-safe-adoption-fundamentals-right/"
@@ -1702,7 +1178,7 @@
       "importance": 0.408
     },
     {
-      "id": "e39",
+      "id": "e27",
       "category": "politics",
       "tags": [
         "politics"
@@ -1730,7 +1206,7 @@
         "indonesiauthoritiesaid"
       ],
       "article_ids": [
-        42
+        31
       ],
       "urls": [
         "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot"
@@ -1746,48 +1222,51 @@
       "importance": 0.318
     },
     {
-      "id": "e40",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics"
       ],
-      "score": 20.25,
-      "source_tier": "cn",
-      "hard_news": 0.95,
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 0,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "中新网-国际"
+        "BBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "日本浦河近海地区发生5.0级地震-中新网",
+      "representative_title": "Ousted and in opposition, Benjamin Netanyahu is already plotting his comeback",
       "keywords": [
-        "地震",
-        "日本浦河近海地区发生",
-        "级地",
-        "中新网",
-        "本气象厅",
-        "万纪玮"
+        "theisenkot",
+        "and",
+        "ofor",
+        "his",
+        "inetanyahu",
+        "ton"
       ],
       "article_ids": [
-        24
+        41
       ],
       "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-11/10747233.shtml"
+        "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss"
       ],
       "titles": [
-        "日本浦河近海地区发生5.0级地震-中新网"
+        "Ousted and in opposition, Benjamin Netanyahu is already plotting his comeback"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostafe about two dozen still hostage : N"
+      },
+      "importance": 0.318
     },
     {
-      "id": "e41",
+      "id": "e29",
       "category": "other",
       "tags": [],
       "score": 20.05,
@@ -1813,7 +1292,7 @@
         "年极有可能是"
       ],
       "article_ids": [
-        16
+        11
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86145"
@@ -1826,46 +1305,7 @@
       "importance": 0.0
     },
     {
-      "id": "e42",
-      "category": "other",
-      "tags": [],
-      "score": 20.05,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "泰国多地PM2.5浓度超标 未来一周污染或加重-中新网",
-      "keywords": [
-        "泰国多地区",
-        "浓度超标",
-        "污染或加重",
-        "pm2.5",
-        "卫生部",
-        "未来一周污"
-      ],
-      "article_ids": [
-        33
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-11/10747257.shtml"
-      ],
-      "titles": [
-        "泰国多地PM2.5浓度超标 未来一周污染或加重-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e43",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics",
@@ -1888,13 +1328,13 @@
       "keywords": [
         "the",
         "ofor",
-        "andepartmentargeted",
-        "thatone",
-        "cyber",
-        "hackersoftware"
+        "andepartment",
+        "tone",
+        "that",
+        "cyber"
       ],
       "article_ids": [
-        63
+        45
       ],
       "urls": [
         "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/"
@@ -1905,56 +1345,53 @@
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-06",
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+        "title": "OpenAI's annualized revenue reportedly hovers at $50B"
       },
       "importance": 0.318
     },
     {
-      "id": "e44",
+      "id": "e31",
       "category": "finance",
       "tags": [
         "finance"
       ],
-      "score": 19.99,
-      "source_tier": "core",
-      "hard_news": 0.78,
+      "score": 19.92,
+      "source_tier": "cn",
+      "hard_news": 0.95,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 2,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "CNBC World"
+        "中新网-财经"
       ],
       "freshness": 0.25,
-      "representative_title": "Indian investors pull out from domestic market as foreign capital return",
+      "representative_title": "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账-中新网",
       "keywords": [
-        "inovember",
-        "thequity",
-        "andomesticapitalast",
-        "investors",
-        "toforeign",
-        "billion"
+        "跨境支持双",
+        "澳门金管",
+        "转账",
+        "内地与澳",
+        "支付通",
+        "双向即时跨"
       ],
       "article_ids": [
-        49
+        24
       ],
       "urls": [
-        "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html"
+        "https://www.chinanews.com.cn/cj/2026/12-11/10747269.shtml"
       ],
       "titles": [
-        "Indian investors pull out from domestic market as foreign capital return"
+        "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账-中新网"
       ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-06",
-        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole"
-      },
-      "importance": 0.273
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
     },
     {
-      "id": "e45",
+      "id": "e32",
       "category": "tech",
       "tags": [
         "tech"
@@ -1982,7 +1419,7 @@
         "amodei"
       ],
       "article_ids": [
-        65
+        47
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86148"
@@ -1995,7 +1432,7 @@
       "importance": 0.0
     },
     {
-      "id": "e46",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -2023,7 +1460,7 @@
         "book"
       ],
       "article_ids": [
-        20
+        14
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon"
@@ -2039,7 +1476,7 @@
       "importance": 0.318
     },
     {
-      "id": "e47",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics"
@@ -2067,7 +1504,7 @@
         "spyware"
       ],
       "article_ids": [
-        29
+        21
       ],
       "urls": [
         "https://www.politico.eu/article/intellexa-founder-greece-government-bought-used-illegal-spyware/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -2083,7 +1520,7 @@
       "importance": 0.318
     },
     {
-      "id": "e48",
+      "id": "e35",
       "category": "politics",
       "tags": [
         "politics"
@@ -2111,7 +1548,7 @@
         "systems"
       ],
       "article_ids": [
-        43
+        32
       ],
       "urls": [
         "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
@@ -2127,7 +1564,7 @@
       "importance": 0.318
     },
     {
-      "id": "e49",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics",
@@ -2172,48 +1609,52 @@
       "importance": 0.318
     },
     {
-      "id": "e50",
+      "id": "e37",
       "category": "finance",
       "tags": [
-        "finance"
+        "finance",
+        "tech"
       ],
-      "score": 18.97,
-      "source_tier": "cn",
-      "hard_news": 0.95,
+      "score": 19.08,
+      "source_tier": "core",
+      "hard_news": 0.78,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 0,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "IT之家"
+        "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐",
+      "representative_title": "Why retailers are turning to more last-mile delivery companies",
       "keywords": [
-        "迈阿密",
-        "驾驶出租车登陆迈",
-        "cybercab",
-        "特斯拉",
-        "无人驾",
-        "之家"
+        "the",
+        "tofor",
+        "andelivery",
+        "thathey",
+        "ineed",
+        "more"
       ],
       "article_ids": [
-        48
+        36
       ],
       "urls": [
-        "https://www.ithome.com/1/040/779.htm"
+        "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html"
       ],
       "titles": [
-        "特斯拉 Cybercab 无人驾驶出租车登陆迈阿密，5 美元即可乘坐"
+        "Why retailers are turning to more last-mile delivery companies"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-06",
+        "title": "8 more iPhone Duo apps that put its foldable screen to good use"
+      },
+      "importance": 0.273
     },
     {
-      "id": "e51",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics"
@@ -2241,7 +1682,7 @@
         "he"
       ],
       "article_ids": [
-        35
+        25
       ],
       "urls": [
         "https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/"
@@ -2257,7 +1698,7 @@
       "importance": 0.318
     },
     {
-      "id": "e52",
+      "id": "e39",
       "category": "politics",
       "tags": [
         "politics",
@@ -2302,7 +1743,7 @@
       "importance": 0.318
     },
     {
-      "id": "e53",
+      "id": "e40",
       "category": "politics",
       "tags": [
         "politics"
@@ -2330,7 +1771,7 @@
         "meanshare"
       ],
       "article_ids": [
-        39
+        29
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/bjp-expansion-of-lok-sabha-will-undermine-india-democracy-by-shashi-tharoor-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2346,7 +1787,7 @@
       "importance": 0.318
     },
     {
-      "id": "e54",
+      "id": "e41",
       "category": "other",
       "tags": [],
       "score": 17.54,
@@ -2372,7 +1813,7 @@
         "and"
       ],
       "article_ids": [
-        8
+        5
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
@@ -2388,48 +1829,7 @@
       "importance": 0.219
     },
     {
-      "id": "e55",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 17.45,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "中国驻乌克兰大使馆发布关于战时状态下领事服务工作安排的通知",
-      "keywords": [
-        "中国驻",
-        "领事服",
-        "乌克兰",
-        "我馆",
-        "申请人",
-        "电子邮"
-      ],
-      "article_ids": [
-        17
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15439567.html"
-      ],
-      "titles": [
-        "中国驻乌克兰大使馆发布关于战时状态下领事服务工作安排的通知"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e56",
+      "id": "e42",
       "category": "other",
       "tags": [],
       "score": 15.75,
@@ -2455,7 +1855,7 @@
         "举报"
       ],
       "article_ids": [
-        37
+        27
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86147"
@@ -2469,87 +1869,6 @@
         "title": "Wireshark 5.0 发布"
       },
       "importance": 0.219
-    },
-    {
-      "id": "e57",
-      "category": "other",
-      "tags": [],
-      "score": 15.75,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "国际汽联主席：期待与中国在汽车可持续发展方面展开合作-中新网",
-      "keywords": [
-        "中国际汽联主席",
-        "方面",
-        "非常",
-        "汽车",
-        "fia",
-        "f1"
-      ],
-      "article_ids": [
-        68
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-11/10747267.shtml"
-      ],
-      "titles": [
-        "国际汽联主席：期待与中国在汽车可持续发展方面展开合作-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e58",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 13.37,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 4
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "国家发改委部署明年重点任务 要求激活民间投资-中新网",
-      "keywords": [
-        "重点任务",
-        "投资",
-        "改革",
-        "推进",
-        "激活民间投",
-        "会议"
-      ],
-      "article_ids": [
-        47
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-11/10747268.shtml"
-      ],
-      "titles": [
-        "国家发改委部署明年重点任务 要求激活民间投资-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
     }
   ]
 }
