@@ -1,38 +1,37 @@
 {
-  "generated_at": "2026-12-13T06:53:09",
+  "generated_at": "2026-12-13T17:52:16",
   "run_date": "2026-12-13",
   "window_hours": 24,
   "content_day": "2026-12-12",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-12 当天：52/70 篇）",
-  "article_total": 52,
-  "event_total": 43,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-12 当天：42/58 篇）",
+  "article_total": 42,
+  "event_total": 35,
   "selected": [
     "e1",
     "e2",
-    "e3",
+    "e4",
     "e5",
     "e6"
   ],
-  "followup": "e8",
+  "followup": "e10",
   "warnings": [],
   "events": [
     {
       "id": "e1",
       "category": "other",
       "tags": [],
-      "score": 40.79,
+      "score": 33.7,
       "source_tier": "core",
       "hard_news": 0.95,
-      "article_count": 4,
-      "source_count": 4,
+      "article_count": 3,
+      "source_count": 3,
       "readability": {
         "opinion": 1,
         "jargon": 0
       },
       "source_names": [
         "BBC World",
-        "Guardian World",
         "NPR World",
         "Politico Europe"
       ],
@@ -43,26 +42,23 @@
         "ofactory",
         "in",
         "and",
-        "athaton",
-        "blastown"
+        "athato",
+        "serbian"
       ],
       "article_ids": [
-        10,
-        14,
-        16,
-        50
+        9,
+        13,
+        15
       ],
       "urls": [
         "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
         "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-        "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-        "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+        "https://www.politico.eu/article/explosion-factory-serbia-prva-iskra/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
       ],
       "titles": [
         "Video shows moment blast rips through Serbia explosives factory",
         "Blast at Serbian explosives factory kills 11, injures over 1,700",
-        "At least 1,600 injured, 11 killed by blast at Serbian explosives factory",
-        "Huge blast at Serbian explosives factory kills at least 11 people"
+        "At least 1,600 injured, 11 killed by blast at Serbian explosives factory"
       ],
       "is_followup": false,
       "followup_of": null,
@@ -98,8 +94,8 @@
         "isaid"
       ],
       "article_ids": [
-        20,
-        32
+        17,
+        29
       ],
       "urls": [
         "https://www.politico.eu/article/trump-wants-poland-in-the-g20-russia-is-standing-in-the-way/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -115,55 +111,6 @@
     },
     {
       "id": "e3",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 32.13,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 3,
-      "source_count": 3,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World",
-        "Guardian World",
-        "NPR World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Catalan separatist leader returns to Spain after nine years in exile",
-      "keywords": [
-        "thexile",
-        "tofor",
-        "in",
-        "and",
-        "puigdemont",
-        "spain"
-      ],
-      "article_ids": [
-        0,
-        3,
-        18
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-        "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-        "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
-      ],
-      "titles": [
-        "Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile",
-        "Catalan separatist leader returns to Spain after 9 years in exile",
-        "Catalan separatist leader returns to Spain after nine years in exile"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e4",
       "category": "politics",
       "tags": [
         "politics",
@@ -192,7 +139,7 @@
         "budgeto"
       ],
       "article_ids": [
-        42
+        36
       ],
       "urls": [
         "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -208,7 +155,93 @@
       "importance": 0.318
     },
     {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.98,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+      "keywords": [
+        "in",
+        "theisenkot",
+        "anday",
+        "gazastrike",
+        "israelisrael",
+        "on"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+      ],
+      "titles": [
+        "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
       "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.95,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile",
+      "keywords": [
+        "thexile",
+        "tofor",
+        "in",
+        "and",
+        "puigdemont",
+        "spain"
+      ],
+      "article_ids": [
+        0,
+        2
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+      ],
+      "titles": [
+        "Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile",
+        "Catalan separatist leader returns to Spain after 9 years in exile"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech",
@@ -237,7 +270,7 @@
         "视频"
       ],
       "article_ids": [
-        26
+        25
       ],
       "urls": [
         "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -250,7 +283,7 @@
       "importance": 0.0
     },
     {
-      "id": "e6",
+      "id": "e7",
       "category": "politics",
       "tags": [
         "politics"
@@ -278,7 +311,7 @@
         "russian"
       ],
       "article_ids": [
-        8
+        7
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/like-a-horror-film-ukrainian-teacher-recounts-russian-strike-on-bus-as-toll-hits-27"
@@ -291,7 +324,7 @@
       "importance": 0.0
     },
     {
-      "id": "e7",
+      "id": "e8",
       "category": "politics",
       "tags": [
         "politics"
@@ -319,7 +352,7 @@
         "statesix-month"
       ],
       "article_ids": [
-        24
+        23
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html"
@@ -333,51 +366,6 @@
         "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
       },
       "importance": 0.318
-    },
-    {
-      "id": "e8",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 23.95,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 2
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "千万辆出口背后 看动力电池如何把整条产业链带向全球-中新网",
-      "keywords": [
-        "汽车",
-        "全球",
-        "电池",
-        "产业链",
-        "出口",
-        "中国汽"
-      ],
-      "article_ids": [
-        17
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-12/10747631.shtml"
-      ],
-      "titles": [
-        "千万辆出口背后 看动力电池如何把整条产业链带向全球-中新网"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-10",
-        "title": "极氪交付破 100 万辆！均价近 37 万，中国汽车开始做更贵的生意"
-      },
-      "importance": 0.408
     },
     {
       "id": "e9",
@@ -408,7 +396,7 @@
         "飞船"
       ],
       "article_ids": [
-        31
+        28
       ],
       "urls": [
         "https://news.mydrivers.com/1/1172/1172889.htm"
@@ -422,6 +410,51 @@
     },
     {
       "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Matt Damon, Sienna Miller and other celebrities who bring their children to the red carpet",
+      "keywords": [
+        "the",
+        "andaughteredamonot",
+        "her",
+        "ofromiller",
+        "in",
+        "withas"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://english.elpais.com/people/2026-12-12/matt-damon-sienna-miller-and-other-celebrities-who-bring-their-children-to-the-red-carpet.html"
+      ],
+      "titles": [
+        "Matt Damon, Sienna Miller and other celebrities who bring their children to the red carpet"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e11",
       "category": "tech",
       "tags": [
         "tech"
@@ -449,7 +482,7 @@
         "forobot"
       ],
       "article_ids": [
-        51
+        41
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
@@ -465,7 +498,7 @@
       "importance": 0.408
     },
     {
-      "id": "e11",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech"
@@ -493,7 +526,7 @@
         "buchsteineregiert"
       ],
       "article_ids": [
-        11
+        10
       ],
       "urls": [
         "https://www.politico.eu/podcast/berlin-playbook-podcast/die-afd-regiert-und-die-ara-schwesig-beginnt-mit-rasmus-buchsteiner/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -506,7 +539,7 @@
       "importance": 0.0
     },
     {
-      "id": "e12",
+      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -534,7 +567,7 @@
         "zoox"
       ],
       "article_ids": [
-        38
+        33
       ],
       "urls": [
         "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
@@ -547,7 +580,7 @@
       "importance": 0.0
     },
     {
-      "id": "e13",
+      "id": "e14",
       "category": "politics",
       "tags": [
         "politics"
@@ -575,7 +608,7 @@
         "government"
       ],
       "article_ids": [
-        22
+        21
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/belgian-government-collapses-premier-de-wever-quits-amid-budget-spat"
@@ -588,7 +621,7 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech"
@@ -616,7 +649,7 @@
         "life"
       ],
       "article_ids": [
-        21
+        20
       ],
       "urls": [
         "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"
@@ -632,7 +665,7 @@
       "importance": 0.408
     },
     {
-      "id": "e15",
+      "id": "e16",
       "category": "tech",
       "tags": [
         "tech"
@@ -660,7 +693,7 @@
         "clarke"
       ],
       "article_ids": [
-        36
+        32
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/"
@@ -676,7 +709,7 @@
       "importance": 0.408
     },
     {
-      "id": "e16",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -704,54 +737,13 @@
         "阔屏合二为一"
       ],
       "article_ids": [
-        15
+        14
       ],
       "urls": [
         "https://news.mydrivers.com/1/1172/1172888.htm"
       ],
       "titles": [
         "国内厂商评估四曲面阔直板：曲屏与阔屏合二为一--快科技--科技改变未来"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e17",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.59,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "科学家首次实现自由电子与光子之间的量子纠缠",
-      "keywords": [
-        "电子纠",
-        "量子之",
-        "纠缠",
-        "光子与",
-        "之间的",
-        "的量"
-      ],
-      "article_ids": [
-        19
-      ],
-      "urls": [
-        "https://www.ithome.com/1/041/052.htm"
-      ],
-      "titles": [
-        "科学家首次实现自由电子与光子之间的量子纠缠"
       ],
       "is_followup": false,
       "followup_of": null,
@@ -782,8 +774,8 @@
         "in",
         "israeli",
         "tofromother",
-        "andoctors",
-        "gazastrike"
+        "andoctorstrike",
+        "gazas"
       ],
       "article_ids": [
         1
@@ -803,7 +795,7 @@
       "category": "politics",
       "tags": [
         "politics",
-        "finance"
+        "tech"
       ],
       "score": 20.36,
       "source_tier": "core",
@@ -818,30 +810,27 @@
         "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+      "representative_title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
       "keywords": [
-        "the",
+        "theisenkothat",
+        "toforelief",
+        "inoccupation",
         "and",
-        "of",
-        "ton",
-        "said",
-        "hishooting"
+        "israel",
+        "has"
       ],
       "article_ids": [
-        37
+        16
       ],
       "urls": [
-        "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting"
+        "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight"
       ],
       "titles": [
-        "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards"
+        "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight"
       ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-08",
-        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
-      },
-      "importance": 0.318
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
     },
     {
       "id": "e20",
@@ -872,7 +861,7 @@
         "总台记"
       ],
       "article_ids": [
-        33
+        30
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-12/10747645.shtml"
@@ -886,89 +875,6 @@
     },
     {
       "id": "e21",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 19.66,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Solidot"
-      ],
-      "freshness": 0.25,
-      "representative_title": "科学家揭示灯塔水母返老还童的秘密",
-      "keywords": [
-        "水母返",
-        "灯塔水螅体",
-        "细胞",
-        "返老还童的秘密",
-        "所有",
-        "科学家揭示灯"
-      ],
-      "article_ids": [
-        5
-      ],
-      "urls": [
-        "https://www.solidot.org/story?sid=86149"
-      ],
-      "titles": [
-        "科学家揭示灯塔水母返老还童的秘密"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e22",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 19.66,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "英国原子能管理局遭遇网络安全事件",
-      "keywords": [
-        "英国原子能管理局遭遇网",
-        "安全事",
-        "事件",
-        "网络安",
-        "汽车",
-        "机构"
-      ],
-      "article_ids": [
-        28
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15440832.html"
-      ],
-      "titles": [
-        "英国原子能管理局遭遇网络安全事件"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e23",
       "category": "politics",
       "tags": [
         "politics"
@@ -996,7 +902,7 @@
         "will"
       ],
       "article_ids": [
-        35
+        31
       ],
       "urls": [
         "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
@@ -1009,48 +915,7 @@
       "importance": 0.0
     },
     {
-      "id": "e24",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "El Pais EN"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Clashes between ICE agents and the police forces who refuse to be part of Trump’s deportation machine",
-      "keywords": [
-        "the",
-        "tofrom",
-        "andeportationo",
-        "in",
-        "thathey",
-        "ice"
-      ],
-      "article_ids": [
-        48
-      ],
-      "urls": [
-        "https://english.elpais.com/usa/2026-12-12/clashes-between-ice-agents-and-the-police-forces-who-refuse-to-be-part-of-trumps-deportation-machine.html"
-      ],
-      "titles": [
-        "Clashes between ICE agents and the police forces who refuse to be part of Trump’s deportation machine"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e25",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics",
@@ -1079,7 +944,7 @@
         "space"
       ],
       "article_ids": [
-        9
+        8
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/"
@@ -1095,7 +960,7 @@
       "importance": 0.318
     },
     {
-      "id": "e26",
+      "id": "e23",
       "category": "other",
       "tags": [],
       "score": 19.25,
@@ -1121,7 +986,7 @@
         "ice"
       ],
       "article_ids": [
-        30
+        27
       ],
       "urls": [
         "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/"
@@ -1137,7 +1002,7 @@
       "importance": 0.219
     },
     {
-      "id": "e27",
+      "id": "e24",
       "category": "finance",
       "tags": [
         "finance",
@@ -1166,7 +1031,7 @@
         "berkshire"
       ],
       "article_ids": [
-        4
+        3
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html"
@@ -1182,7 +1047,7 @@
       "importance": 0.273
     },
     {
-      "id": "e28",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech",
@@ -1211,7 +1076,7 @@
         "qq"
       ],
       "article_ids": [
-        12
+        11
       ],
       "urls": [
         "https://news.mydrivers.com/1/1172/1172887.htm"
@@ -1224,7 +1089,7 @@
       "importance": 0.0
     },
     {
-      "id": "e29",
+      "id": "e26",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -1250,7 +1115,7 @@
         "中国"
       ],
       "article_ids": [
-        13
+        12
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-12/10747568.shtml"
@@ -1263,7 +1128,7 @@
       "importance": 0.0
     },
     {
-      "id": "e30",
+      "id": "e27",
       "category": "politics",
       "tags": [
         "politics"
@@ -1291,7 +1156,7 @@
         "with"
       ],
       "article_ids": [
-        29
+        26
       ],
       "urls": [
         "https://thediplomat.com/2026/12/can-australia-deliver-on-its-regional-leadership-ambitions/"
@@ -1304,7 +1169,7 @@
       "importance": 0.0
     },
     {
-      "id": "e31",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics"
@@ -1332,7 +1197,7 @@
         "u.s."
       ],
       "article_ids": [
-        40
+        35
       ],
       "urls": [
         "https://thediplomat.com/2026/12/the-new-us-congress-will-continue-the-washington-consensus-on-china/"
@@ -1348,7 +1213,7 @@
       "importance": 0.318
     },
     {
-      "id": "e32",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -1376,7 +1241,7 @@
         "ton"
       ],
       "article_ids": [
-        43
+        37
       ],
       "urls": [
         "https://thediplomat.com/2026/12/russia-cant-escape-china-but-in-the-arctic-beijing-may-need-moscow/"
@@ -1392,7 +1257,7 @@
       "importance": 0.318
     },
     {
-      "id": "e33",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -1420,7 +1285,7 @@
         "manetanyahu"
       ],
       "article_ids": [
-        45
+        39
       ],
       "urls": [
         "https://www.atlanticcouncil.org/insight-impact/in-the-news/charai-for-the-national-interest-gadi-eisenkot-the-man-who-defied-benjamin-netanyahu/"
@@ -1436,7 +1301,7 @@
       "importance": 0.318
     },
     {
-      "id": "e34",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics"
@@ -1464,7 +1329,7 @@
         "mineralsupply"
       ],
       "article_ids": [
-        46
+        40
       ],
       "urls": [
         "https://thediplomat.com/2026/12/india-asean-axis-critical-to-break-chinas-minerals-monopoly/"
@@ -1480,7 +1345,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e32",
       "category": "finance",
       "tags": [
         "finance"
@@ -1508,7 +1373,7 @@
         "andriverso"
       ],
       "article_ids": [
-        25
+        24
       ],
       "urls": [
         "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws"
@@ -1524,128 +1389,7 @@
       "importance": 0.273
     },
     {
-      "id": "e36",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 18.17,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Death Valley gleams as an ancient lake reappears after record rainfall",
-      "keywords": [
-        "the",
-        "andeath",
-        "in",
-        "lake",
-        "thaton",
-        "valley"
-      ],
-      "article_ids": [
-        27
-      ],
-      "urls": [
-        "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
-      ],
-      "titles": [
-        "Death Valley gleams as an ancient lake reappears after record rainfall"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e37",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 17.45,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 1
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "入世25年，读懂开放的价值-中新网",
-      "keywords": [
-        "中国",
-        "开放的",
-        "规则",
-        "入世贸组织",
-        "读懂开",
-        "的价值"
-      ],
-      "article_ids": [
-        47
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-12/10747644.shtml"
-      ],
-      "titles": [
-        "入世25年，读懂开放的价值-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e38",
-      "category": "other",
-      "tags": [],
-      "score": 17.44,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元",
-      "keywords": [
-        "controller",
-        "flex",
-        "手柄发",
-        "拉伸手",
-        "ayaneo",
-        "摇杆"
-      ],
-      "article_ids": [
-        2
-      ],
-      "urls": [
-        "https://www.ithome.com/1/041/051.htm"
-      ],
-      "titles": [
-        "AYANEO Controller FLEX 拉伸手柄发布：TMR 摇杆 + 霍尔扳机、双磁悬浮马达，首发 399 元"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e39",
+      "id": "e33",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1671,7 +1415,7 @@
         "中新网"
       ],
       "article_ids": [
-        39
+        34
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml"
@@ -1684,12 +1428,10 @@
       "importance": 0.0
     },
     {
-      "id": "e40",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 16.35,
+      "id": "e34",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
       "source_tier": "cn",
       "hard_news": 0.78,
       "article_count": 1,
@@ -1699,72 +1441,33 @@
         "jargon": 0
       },
       "source_names": [
-        "中新网-财经"
+        "Solidot"
       ],
       "freshness": 0.25,
-      "representative_title": "面积、单产、总产再次“三增”！一图解读大国粮仓成绩单-中新网",
+      "representative_title": "科学家揭示灯塔水母返老还童的秘密",
       "keywords": [
-        "面积",
-        "国粮仓成绩单",
-        "总产再次",
-        "三增",
-        "解读大国",
-        "单产量"
+        "水母返",
+        "灯塔水螅体",
+        "细胞",
+        "返老还童的秘密",
+        "所有",
+        "科学家揭示灯"
       ],
       "article_ids": [
-        49
+        4
       ],
       "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-12/10747641.shtml"
+        "https://www.solidot.org/story?sid=86149"
       ],
       "titles": [
-        "面积、单产、总产再次“三增”！一图解读大国粮仓成绩单-中新网"
+        "科学家揭示灯塔水母返老还童的秘密"
       ],
       "is_followup": false,
       "followup_of": null,
       "importance": 0.0
     },
     {
-      "id": "e41",
-      "category": "other",
-      "tags": [],
-      "score": 15.75,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "中东部低温雨雪冰冻正式登场，皖豫鄂湘黔启动四级应急响应",
-      "keywords": [
-        "雨雪冰",
-        "应急响",
-        "冰冻",
-        "东部分",
-        "低温雨",
-        "响应"
-      ],
-      "article_ids": [
-        41
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15440851.html"
-      ],
-      "titles": [
-        "中东部低温雨雪冰冻正式登场，皖豫鄂湘黔启动四级应急响应"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e42",
+      "id": "e35",
       "category": "other",
       "tags": [],
       "score": 14.32,
@@ -1790,54 +1493,13 @@
         "一次探索"
       ],
       "article_ids": [
-        23
+        22
       ],
       "urls": [
         "https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign"
       ],
       "titles": [
         "这颗星球，总有一些生命让人念念不忘"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e43",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 12.71,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 4,
-        "jargon": 4
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "中央经济工作会议两次提到\"六张网\"，释放了哪些信号？-中新网",
-      "keywords": [
-        "六张网",
-        "政策",
-        "中央经",
-        "会议",
-        "投资金",
-        "信号"
-      ],
-      "article_ids": [
-        34
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-12/10747640.shtml"
-      ],
-      "titles": [
-        "中央经济工作会议两次提到\"六张网\"，释放了哪些信号？-中新网"
       ],
       "is_followup": false,
       "followup_of": null,
