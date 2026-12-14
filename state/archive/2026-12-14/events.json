@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-14T06:52:51",
+  "generated_at": "2026-12-14T18:18:50",
   "run_date": "2026-12-14",
   "window_hours": 24,
   "content_day": "2026-12-13",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-13 当天：51/55 篇）",
-  "article_total": 51,
-  "event_total": 48,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-13 当天：30/38 篇）",
+  "article_total": 30,
+  "event_total": 28,
   "selected": [
     "e1",
     "e4",
-    "e5",
-    "e13",
-    "e14"
+    "e6",
+    "e9",
+    "e11"
   ],
-  "followup": "e3",
+  "followup": "e2",
   "warnings": [],
   "events": [
     {
@@ -40,13 +40,13 @@
       "keywords": [
         "openai",
         "猜想证",
-        "证明",
         "黎曼猜",
+        "证明",
         "扩展黎",
         "发布扩"
       ],
       "article_ids": [
-        33
+        21
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86154"
@@ -60,176 +60,6 @@
     },
     {
       "id": "e2",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 28.2,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon",
-      "keywords": [
-        "thelection",
-        "tofrench",
-        "lenchon",
-        "with",
-        "in",
-        "deal"
-      ],
-      "article_ids": [
-        1
-      ],
-      "urls": [
-        "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Can Australia Deliver on Its Regional Leadership Ambitions?"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e3",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 27.93,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
-      "keywords": [
-        "thenvironmental",
-        "toforeview",
-        "inot",
-        "andatacentersignificant",
-        "that",
-        "spacenvironment"
-      ],
-      "article_ids": [
-        28
-      ],
-      "urls": [
-        "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say"
-      ],
-      "titles": [
-        "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-08",
-        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e4",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 27.09,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "微软把用户吓一跳！Windows 11更新完：CPU频率怎么都上不去--快科技--科技改变未来",
-      "keywords": [
-        "频率怎",
-        "科技",
-        "cpu",
-        "理器",
-        "更新",
-        "windows"
-      ],
-      "article_ids": [
-        21
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1173/1173007.htm"
-      ],
-      "titles": [
-        "微软把用户吓一跳！Windows 11更新完：CPU频率怎么都上不去--快科技--科技改变未来"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e5",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 26.85,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "keywords": [
-        "to",
-        "deported",
-        "african",
-        "cuban",
-        "uso-called",
-        "migranthe"
-      ],
-      "article_ids": [
-        31
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "'My world fell apart' - Cuban migrant deported by US to Central African Republic"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e6",
       "category": "tech",
       "tags": [
         "tech"
@@ -257,7 +87,7 @@
         "price"
       ],
       "article_ids": [
-        19
+        12
       ],
       "urls": [
         "https://english.elpais.com/economy-and-business/2026-12-13/from-potato-chips-to-toilet-paper-10-products-that-have-shrunk-due-to-shrinkflation.html"
@@ -273,185 +103,7 @@
       "importance": 0.408
     },
     {
-      "id": "e7",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 26.42,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "keywords": [
-        "the",
-        "and",
-        "inew",
-        "of",
-        "canadagreementariffsaid",
-        "indialso"
-      ],
-      "article_ids": [
-        2
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "Canada and India will cut or eliminate most bilateral tariffs, Carney says"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e8",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 25.08,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "自营也踩坑！网购几千块的三星4TB旗舰SSD：兴冲冲拆开包装 发现硬盘不翼而飞--快科技--科技改变未来",
-      "keywords": [
-        "科技",
-        "硬盘",
-        "快科",
-        "ssd",
-        "tb",
-        "包装"
-      ],
-      "article_ids": [
-        4
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1173/1173008.htm"
-      ],
-      "titles": [
-        "自营也踩坑！网购几千块的三星4TB旗舰SSD：兴冲冲拆开包装 发现硬盘不翼而飞--快科技--科技改变未来"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "杨利伟：关键性技术已突破 2030 年前定会看到我国航天员在月球上！ 揭秘一趟登月怎么飞--快科技--科技改变未来"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e9",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 25.08,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "30多年前的电脑复活了！全新开源神器上线：从386到奔腾全能模拟--快科技--科技改变未来",
-      "keywords": [
-        "模拟器",
-        "科技",
-        "游戏",
-        "快科",
-        "支持",
-        "dos"
-      ],
-      "article_ids": [
-        13
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1173/1173006.htm"
-      ],
-      "titles": [
-        "30多年前的电脑复活了！全新开源神器上线：从386到奔腾全能模拟--快科技--科技改变未来"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "杨利伟：关键性技术已突破 2030 年前定会看到我国航天员在月球上！ 揭秘一趟登月怎么飞--快科技--科技改变未来"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e10",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 25.08,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "走向落幕！国民神车宝来曾经售价够买两居室：如今6.98万也难卖--快科技--科技改变未来",
-      "keywords": [
-        "宝来曾",
-        "科技",
-        "快科",
-        "大众",
-        "qq",
-        "曾经售价够"
-      ],
-      "article_ids": [
-        35
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1173/1173009.htm"
-      ],
-      "titles": [
-        "走向落幕！国民神车宝来曾经售价够买两居室：如今6.98万也难卖--快科技--科技改变未来"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "于东来鼓励创业小伙：别把钱看太重--快科技--科技改变未来"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e11",
+      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -479,7 +131,7 @@
         "her"
       ],
       "article_ids": [
-        16
+        10
       ],
       "urls": [
         "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116"
@@ -495,51 +147,7 @@
       "importance": 0.318
     },
     {
-      "id": "e12",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 24.8,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "El Pais EN"
-      ],
-      "freshness": 0.25,
-      "representative_title": "A 20-year-war on drugs continues to see Mexico bleed",
-      "keywords": [
-        "the",
-        "of",
-        "tonew",
-        "in",
-        "that",
-        "calder"
-      ],
-      "article_ids": [
-        43
-      ],
-      "urls": [
-        "https://english.elpais.com/international/2026-12-13/a-20-year-war-on-drugs-continues-to-see-mexico-bleed.html"
-      ],
-      "titles": [
-        "A 20-year-war on drugs continues to see Mexico bleed"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e13",
+      "id": "e4",
       "category": "politics",
       "tags": [
         "politics"
@@ -567,7 +175,7 @@
         "美媒"
       ],
       "article_ids": [
-        20
+        13
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-13/10747988.shtml"
@@ -580,139 +188,13 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
-      "category": "tech",
+      "id": "e5",
+      "category": "politics",
       "tags": [
-        "tech"
+        "politics"
       ],
-      "score": 23.94,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品",
-      "keywords": [
-        "iphone",
-        "pro",
-        "苹果",
-        "预计",
-        "推出",
-        "macbook"
-      ],
-      "article_ids": [
-        34
-      ],
-      "urls": [
-        "https://www.ithome.com/1/041/260.htm"
-      ],
-      "titles": [
-        "史上最大规模阵容：古尔曼曝光苹果 iPhone 20 周年新品"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e15",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 23.24,
+      "score": 23.62,
       "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Hedge funds and the rapid repricing of risk in the 2026 stock marketStock Chart Icon",
-      "keywords": [
-        "the",
-        "ofundstock",
-        "ton",
-        "andifferent",
-        "in",
-        "hedge"
-      ],
-      "article_ids": [
-        40
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html"
-      ],
-      "titles": [
-        "Hedge funds and the rapid repricing of risk in the 2026 stock marketStock Chart Icon"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Russian drone strike kills 27 in Zaporizhzhia"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e16",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 23.07,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 1
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "古尔曼：苹果将在 iOS 28 系统重塑 iPhone 多任务体验",
-      "keywords": [
-        "多任务体验",
-        "古尔曼",
-        "苹果将",
-        "iphone",
-        "系统重塑",
-        "ios"
-      ],
-      "article_ids": [
-        25
-      ],
-      "urls": [
-        "https://www.ithome.com/1/041/261.htm"
-      ],
-      "titles": [
-        "古尔曼：苹果将在 iOS 28 系统重塑 iPhone 多任务体验"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e17",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.8,
-      "source_tier": "cn",
       "hard_news": 0.95,
       "article_count": 1,
       "source_count": 1,
@@ -721,79 +203,36 @@
         "jargon": 0
       },
       "source_names": [
-        "IT之家"
+        "El Pais EN"
       ],
       "freshness": 0.25,
-      "representative_title": "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视",
+      "representative_title": "Drones and guided bombs: Life in the last 10% of the Donbas still held by Ukraine",
       "keywords": [
-        "苹果计划",
-        "重新设计",
-        "apple",
-        "watch",
-        "古尔曼",
-        "产品线"
-      ],
-      "article_ids": [
-        18
-      ],
-      "urls": [
-        "https://www.ithome.com/1/041/259.htm"
-      ],
-      "titles": [
-        "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e18",
-      "category": "other",
-      "tags": [],
-      "score": 22.35,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World",
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "keywords": [
-        "ofactory",
-        "thexplosives",
-        "ton",
+        "the",
+        "oforussia",
         "in",
-        "blastoll",
-        "serbiasitexplosion"
+        "andonbastill",
+        "by",
+        "thaton"
       ],
       "article_ids": [
-        6,
-        30
+        5
       ],
       "urls": [
-        "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-        "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+        "https://english.elpais.com/international/2026-12-13/drones-and-guided-bombs-life-in-the-last-10-of-the-donbas-still-held-by-ukraine.html"
       ],
       "titles": [
-        "Smoke rises from site of Serbia blast as cause remains unclear",
-        "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened"
+        "Drones and guided bombs: Life in the last 10% of the Donbas still held by Ukraine"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-13",
         "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
       },
-      "importance": 0.303
+      "importance": 0.318
     },
     {
-      "id": "e19",
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech"
@@ -821,7 +260,7 @@
         "黎曼猜"
       ],
       "article_ids": [
-        48
+        29
       ],
       "urls": [
         "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -834,7 +273,7 @@
       "importance": 0.0
     },
     {
-      "id": "e20",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech"
@@ -862,7 +301,7 @@
         "and"
       ],
       "article_ids": [
-        39
+        23
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
@@ -878,48 +317,7 @@
       "importance": 0.408
     },
     {
-      "id": "e21",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 21.57,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "汽车出口、海上风电持续领跑 一组数据看经济蓬勃新动能-中新网",
-      "keywords": [
-        "数据看经",
-        "汽车出口",
-        "海上风电持续领跑",
-        "一组数",
-        "经济蓬",
-        "蓬勃新动能"
-      ],
-      "article_ids": [
-        8
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-13/10747984.shtml"
-      ],
-      "titles": [
-        "汽车出口、海上风电持续领跑 一组数据看经济蓬勃新动能-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e22",
+      "id": "e8",
       "category": "politics",
       "tags": [
         "politics"
@@ -963,7 +361,7 @@
       "importance": 0.318
     },
     {
-      "id": "e23",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics"
@@ -991,7 +389,7 @@
         "attack"
       ],
       "article_ids": [
-        29
+        20
       ],
       "urls": [
         "https://www.straitstimes.com/world/armed-men-fired-on-nigerian-opposition-leader-atikus-convoy-campaign-says"
@@ -1004,92 +402,7 @@
       "importance": 0.0
     },
     {
-      "id": "e24",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 21.33,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Le Pen pushes for further delay to EU budget talks",
-      "keywords": [
-        "theu",
-        "tonext",
-        "budgetalksummit",
-        "inegotiate",
-        "lelected",
-        "pen"
-      ],
-      "article_ids": [
-        32
-      ],
-      "urls": [
-        "https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Le Pen pushes for further delay to EU budget talks"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Belgium government collapses over budget crisis"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e25",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 20.83,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 1
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "新增“有效”，明年财政政策取向释放新信号-中新网",
-      "keywords": [
-        "财政策取",
-        "政政",
-        "有效",
-        "取向释",
-        "积极",
-        "新增"
-      ],
-      "article_ids": [
-        49
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-13/10747986.shtml"
-      ],
-      "titles": [
-        "新增“有效”，明年财政政策取向释放新信号-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e26",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech",
@@ -1118,7 +431,7 @@
         "like"
       ],
       "article_ids": [
-        14
+        9
       ],
       "urls": [
         "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
@@ -1134,7 +447,7 @@
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e11",
       "category": "tech",
       "tags": [
         "tech"
@@ -1162,7 +475,7 @@
         "德州拟"
       ],
       "article_ids": [
-        10
+        7
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86153"
@@ -1175,7 +488,7 @@
       "importance": 0.0
     },
     {
-      "id": "e28",
+      "id": "e12",
       "category": "politics",
       "tags": [
         "politics"
@@ -1203,7 +516,7 @@
         "and"
       ],
       "article_ids": [
-        3
+        1
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
@@ -1219,7 +532,7 @@
       "importance": 0.318
     },
     {
-      "id": "e29",
+      "id": "e13",
       "category": "politics",
       "tags": [
         "politics"
@@ -1247,7 +560,7 @@
         "protest"
       ],
       "article_ids": [
-        5
+        2
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
@@ -1263,7 +576,7 @@
       "importance": 0.318
     },
     {
-      "id": "e30",
+      "id": "e14",
       "category": "politics",
       "tags": [
         "politics",
@@ -1279,36 +592,36 @@
         "jargon": 0
       },
       "source_names": [
-        "Al Jazeera"
+        "CNBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+      "representative_title": "Auto industry slump gives booming defense sector a hiring boost",
       "keywords": [
-        "thexports",
-        "tofor",
-        "inot",
-        "iran",
-        "oil",
-        "and"
+        "the",
+        "toforussia",
+        "defense",
+        "and",
+        "industry",
+        "are"
       ],
       "article_ids": [
         11
       ],
       "urls": [
-        "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss"
+        "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html"
       ],
       "titles": [
-        "Iran’s authorities defiant as US eyes squeezed Chinese oil exports"
+        "Auto industry slump gives booming defense sector a hiring boost"
       ],
       "is_followup": true,
       "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
+        "date": "2026-12-08",
+        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
       },
       "importance": 0.318
     },
     {
-      "id": "e31",
+      "id": "e15",
       "category": "politics",
       "tags": [
         "politics"
@@ -1336,7 +649,7 @@
         "inquiry"
       ],
       "article_ids": [
-        22
+        14
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids"
@@ -1352,7 +665,7 @@
       "importance": 0.318
     },
     {
-      "id": "e32",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics"
@@ -1380,7 +693,7 @@
         "islamic"
       ],
       "article_ids": [
-        24
+        17
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/syrian-security-force-member-killed-in-operation-against-islamic-state-in-aleppo"
@@ -1396,52 +709,7 @@
       "importance": 0.318
     },
     {
-      "id": "e33",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "tech"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Commission must be ‘put back in its place,’ says France’s Lisnard",
-      "keywords": [
-        "theu",
-        "in",
-        "and",
-        "lisnard",
-        "tofrance",
-        "hasays"
-      ],
-      "article_ids": [
-        38
-      ],
-      "urls": [
-        "https://www.politico.eu/article/european-commission-david-lisnard-france-president-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Commission must be ‘put back in its place,’ says France’s Lisnard"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-08",
-        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e34",
+      "id": "e17",
       "category": "politics",
       "tags": [
         "politics"
@@ -1469,7 +737,7 @@
         "minister"
       ],
       "article_ids": [
-        42
+        26
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/new-israel-foreign-minister-reaches-out-to-world-vows-to-address-palestinian-suffering"
@@ -1485,7 +753,49 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e18",
+      "category": "other",
+      "tags": [],
+      "score": 20.34,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Why Indian Ocean search for Malaysia Airlines flight MH370 matters",
+      "keywords": [
+        "the",
+        "ofor",
+        "tocean",
+        "and",
+        "in",
+        "wasearchas"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Why Indian Ocean search for Malaysia Airlines flight MH370 matters"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e19",
       "category": "politics",
       "tags": [
         "politics"
@@ -1513,7 +823,7 @@
         "thathey"
       ],
       "article_ids": [
-        45
+        27
       ],
       "urls": [
         "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/"
@@ -1529,7 +839,7 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics"
@@ -1557,7 +867,7 @@
         "inun"
       ],
       "article_ids": [
-        23
+        15
       ],
       "urls": [
         "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing"
@@ -1573,7 +883,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics"
@@ -1601,7 +911,7 @@
         "he"
       ],
       "article_ids": [
-        27
+        19
       ],
       "urls": [
         "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive"
@@ -1617,141 +927,7 @@
       "importance": 0.318
     },
     {
-      "id": "e38",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "El Pais EN"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Learning to walk and to fall: Venezuela earthquake amputees get back on their feet",
-      "keywords": [
-        "thearthquake",
-        "tofor",
-        "and",
-        "in",
-        "he",
-        "on"
-      ],
-      "article_ids": [
-        36
-      ],
-      "urls": [
-        "https://english.elpais.com/international/2026-12-13/learning-to-walk-and-to-fall-venezuela-earthquake-amputees-get-back-on-their-feet.html"
-      ],
-      "titles": [
-        "Learning to walk and to fall: Venezuela earthquake amputees get back on their feet"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-08",
-        "title": "America’s AI Advantage Relies on Hard Power, Not Better Tech by Daniel Gros"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e39",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "tech"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "keywords": [
-        "thelections",
-        "in",
-        "ofollowing",
-        "seats",
-        "lastwon",
-        "house"
-      ],
-      "article_ids": [
-        44
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "Republicans win last two House seats of midterms following Louisiana runoffs"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Can Australia Deliver on Its Regional Leadership Ambitions?"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e40",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "tech"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann",
-      "keywords": [
-        "dieineumann",
-        "derisiko",
-        "undasecurity",
-        "mit",
-        "macht",
-        "peterixa"
-      ],
-      "article_ids": [
-        47
-      ],
-      "urls": [
-        "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-afd-an-der-macht-ein-risiko-fur-deutschlands-sicherheit-mit-peter-neumann/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Die AfD regiert und die Ära Schwesig beginnt. Mit Rasmus Buchsteiner"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e41",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics"
@@ -1779,7 +955,7 @@
         "不反省历"
       ],
       "article_ids": [
-        37
+        22
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-13/10748010.shtml"
@@ -1792,7 +968,7 @@
       "importance": 0.0
     },
     {
-      "id": "e42",
+      "id": "e23",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -1818,7 +994,7 @@
         "中新网"
       ],
       "article_ids": [
-        7
+        4
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-13/10748024.shtml"
@@ -1834,7 +1010,7 @@
       "importance": 0.219
     },
     {
-      "id": "e43",
+      "id": "e24",
       "category": "finance",
       "tags": [
         "finance"
@@ -1862,7 +1038,7 @@
         "can"
       ],
       "article_ids": [
-        26
+        18
       ],
       "urls": [
         "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/"
@@ -1878,13 +1054,11 @@
       "importance": 0.273
     },
     {
-      "id": "e44",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 17.45,
-      "source_tier": "cn",
+      "id": "e25",
+      "category": "other",
+      "tags": [],
+      "score": 17.54,
+      "source_tier": "core",
       "hard_news": 0.78,
       "article_count": 1,
       "source_count": 1,
@@ -1893,115 +1067,78 @@
         "jargon": 0
       },
       "source_names": [
-        "界面新闻"
+        "BBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "媒体组织呼吁以色列允许记者进入加沙",
+      "representative_title": "Smoke rises from site of Serbia blast as cause remains unclear",
       "keywords": [
-        "以色列允",
-        "记者进",
-        "加沙地带",
-        "媒体组织呼",
-        "进入加",
-        "允许记"
+        "ofrom",
+        "site",
+        "serbiasmoke",
+        "blasthe",
+        "cause",
+        "riseserbian"
       ],
       "article_ids": [
-        15
+        3
       ],
       "urls": [
-        "https://www.jiemian.com/article/15441759.html"
+        "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
       ],
       "titles": [
-        "媒体组织呼吁以色列允许记者进入加沙"
+        "Smoke rises from site of Serbia blast as cause remains unclear"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e45",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 15.72,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 2
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
       },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "聚才强“链”产研协同 浙江金华促机器人产业加速跑-中新网",
-      "keywords": [
-        "机器人产研",
-        "金华开",
-        "产业链",
-        "浙江金",
-        "开发区",
-        "创新"
-      ],
-      "article_ids": [
-        17
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-13/10747974.shtml"
-      ],
-      "titles": [
-        "聚才强“链”产研协同 浙江金华促机器人产业加速跑-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "importance": 0.219
     },
     {
-      "id": "e46",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 15.58,
-      "source_tier": "cn",
+      "id": "e26",
+      "category": "other",
+      "tags": [],
+      "score": 17.54,
+      "source_tier": "core",
       "hard_news": 0.78,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 0,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "中新网-财经"
+        "BBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "专家解读中央经济工作会议，这些提法值得关注-中新网",
+      "representative_title": "Serbia explosion: volunteers hand out mattresses and food",
       "keywords": [
-        "会议",
-        "专家解读中新网",
-        "中央经济工作会",
-        "提法值得关注",
-        "这些提",
-        "徐世傲"
+        "andisplaced",
+        "thexplosion",
+        "mattresseserbiat",
+        "food",
+        "volunteerserbian",
+        "in"
       ],
       "article_ids": [
-        50
+        16
       ],
       "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-13/10748001.shtml"
+        "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
       ],
       "titles": [
-        "专家解读中央经济工作会议，这些提法值得关注-中新网"
+        "Serbia explosion: volunteers hand out mattresses and food"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
+      },
+      "importance": 0.219
     },
     {
-      "id": "e47",
+      "id": "e27",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -2027,7 +1164,7 @@
         "两次喷"
       ],
       "article_ids": [
-        9
+        6
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-13/10747937.shtml"
@@ -2040,7 +1177,7 @@
       "importance": 0.0
     },
     {
-      "id": "e48",
+      "id": "e28",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -2066,7 +1203,7 @@
         "时间"
       ],
       "article_ids": [
-        12
+        8
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86152"
