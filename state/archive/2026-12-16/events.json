@@ -1,26 +1,75 @@
 {
-  "generated_at": "2026-12-16T06:53:08",
+  "generated_at": "2026-12-16T18:01:56",
   "run_date": "2026-12-16",
   "window_hours": 24,
   "content_day": "2026-12-15",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-15 当天：73/85 篇）",
-  "article_total": 73,
-  "event_total": 64,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-15 当天：49/60 篇）",
+  "article_total": 49,
+  "event_total": 43,
   "selected": [
-    "e7",
-    "e13",
+    "e4",
+    "e9",
+    "e16",
     "e26",
-    "e27",
-    "e28"
+    "e27"
   ],
-  "followup": "e21",
+  "followup": "e14",
   "warnings": [
     "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
   ],
   "events": [
     {
       "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 35.93,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News",
+        "Foreign Policy"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump touts $500 billion India trade deal as 'one of the biggest ever'",
+      "keywords": [
+        "the",
+        "andeal",
+        "tofor",
+        "inot",
+        "trump",
+        "u.s."
+      ],
+      "article_ids": [
+        12,
+        32
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+        "https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/"
+      ],
+      "titles": [
+        "Trump touts $500 billion India trade deal as 'one of the biggest ever'",
+        "Trump Wants a Stronger Government in Baghdad to Counter IranSearch IconShare iconCopy Link iconEmail iconFacebook iconBl"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Trump wants Poland in the G20. Russia is standing in the way."
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e2",
       "category": "politics",
       "tags": [
         "politics"
@@ -49,8 +98,8 @@
         "trapped"
       ],
       "article_ids": [
-        18,
-        61
+        13,
+        39
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
@@ -68,7 +117,7 @@
       "importance": 0.402
     },
     {
-      "id": "e2",
+      "id": "e3",
       "category": "tech",
       "tags": [
         "tech",
@@ -98,8 +147,8 @@
         "chipservers"
       ],
       "article_ids": [
-        23,
-        32
+        18,
+        23
       ],
       "urls": [
         "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
@@ -117,187 +166,7 @@
       "importance": 0.492
     },
     {
-      "id": "e3",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 31.61,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World",
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Merz trashes Putin’s G20 appearance as ‘a complete failure’",
-      "keywords": [
-        "the",
-        "tofrom",
-        "putin",
-        "in",
-        "and",
-        "athatrump"
-      ],
-      "article_ids": [
-        24,
-        43
-      ],
-      "urls": [
-        "https://www.politico.eu/article/germany-friedrich-merz-on-vladimir-putin-g20-appearance-failure/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-        "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
-      ],
-      "titles": [
-        "Merz trashes Putin’s G20 appearance as ‘a complete failure’",
-        "Russia-Ukraine war: Western leaders confront Putin at G20 summit"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.402
-    },
-    {
       "id": "e4",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 28.93,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Pfizer issues 2027 earnings guidance",
-      "keywords": [
-        "thexpirationsales",
-        "toforevenue",
-        "in",
-        "and",
-        "pfizer",
-        "billion"
-      ],
-      "article_ids": [
-        12
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
-      ],
-      "titles": [
-        "Pfizer issues 2027 earnings guidance"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e5",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 28.2,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Kallas welcomes shift from Israel’s ‘extremist policies’ but denounces West Bank violence",
-      "keywords": [
-        "thextremist",
-        "tonewith",
-        "kallasaidenounces",
-        "and",
-        "in",
-        "israel"
-      ],
-      "article_ids": [
-        19
-      ],
-      "urls": [
-        "https://www.politico.eu/article/kaja-kallas-welcomes-israel-shift-denounces-west-bank-violence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Kallas welcomes shift from Israel’s ‘extremist policies’ but denounces West Bank violence"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e6",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 27.93,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-      "keywords": [
-        "thessential",
-        "and",
-        "ofor",
-        "in",
-        "aboutheyear",
-        "with"
-      ],
-      "article_ids": [
-        66
-      ],
-      "urls": [
-        "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic"
-      ],
-      "titles": [
-        "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e7",
       "category": "politics",
       "tags": [
         "politics",
@@ -326,7 +195,7 @@
         "峰会"
       ],
       "article_ids": [
-        40
+        27
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-15/10749383.shtml"
@@ -339,96 +208,7 @@
       "importance": 0.0
     },
     {
-      "id": "e8",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 27.36,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 4,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "时隔35年 《终结者2》之后重新续写！卡梅隆被曝想补完三部曲--快科技--科技改变未来",
-      "keywords": [
-        "终结者",
-        "卡梅隆",
-        "科技",
-        "快科",
-        "故事",
-        "之后"
-      ],
-      "article_ids": [
-        28
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1173/1173616.htm"
-      ],
-      "titles": [
-        "时隔35年 《终结者2》之后重新续写！卡梅隆被曝想补完三部曲--快科技--科技改变未来"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "杨利伟：关键性技术已突破 2030 年前定会看到我国航天员在月球上！ 揭秘一趟登月怎么飞--快科技--科技改变未来"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e9",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 27.09,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "OpenAI：2027 年将成为智能体企业元年",
-      "keywords": [
-        "智能体企",
-        "企业元年",
-        "openai",
-        "成为智",
-        "年将成",
-        "ai"
-      ],
-      "article_ids": [
-        16
-      ],
-      "urls": [
-        "https://www.ithome.com/1/042/501.htm"
-      ],
-      "titles": [
-        "OpenAI：2027 年将成为智能体企业元年"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e10",
+      "id": "e5",
       "category": "tech",
       "tags": [
         "tech"
@@ -456,7 +236,7 @@
         "istartup"
       ],
       "article_ids": [
-        72
+        48
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
@@ -472,7 +252,7 @@
       "importance": 0.408
     },
     {
-      "id": "e11",
+      "id": "e6",
       "category": "finance",
       "tags": [
         "finance"
@@ -487,7 +267,7 @@
         "jargon": 0
       },
       "source_names": [
-        "CNBC World"
+        "CNBC Top News"
       ],
       "freshness": 0.25,
       "representative_title": "Reserve Bank of Australia sells nearly half its goldStock Chart IconStock Chart Icon",
@@ -500,7 +280,7 @@
         "its"
       ],
       "article_ids": [
-        44
+        28
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html"
@@ -516,92 +296,7 @@
       "importance": 0.273
     },
     {
-      "id": "e12",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 25.98,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Trump says Turkey will get F-35 warplanes quickly",
-      "keywords": [
-        "the",
-        "tof-35said",
-        "turkey",
-        "f-35",
-        "andec",
-        "thatrumpresident"
-      ],
-      "article_ids": [
-        11
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/trump-tells-erdogan-f-35s-are-set-to-go-to-turkey"
-      ],
-      "titles": [
-        "Trump says Turkey will get F-35 warplanes quickly"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e13",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 25.86,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
-      "keywords": [
-        "ai",
-        "全球",
-        "普及",
-        "工作",
-        "职业",
-        "国家"
-      ],
-      "article_ids": [
-        27
-      ],
-      "urls": [
-        "https://www.ithome.com/1/042/513.htm"
-      ],
-      "titles": [
-        "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e14",
+      "id": "e7",
       "category": "politics",
       "tags": [
         "politics"
@@ -629,7 +324,7 @@
         "andpp"
       ],
       "article_ids": [
-        3
+        2
       ],
       "urls": [
         "https://thediplomat.com/2026/12/the-kmts-next-test-the-legislative-by-elections/"
@@ -645,7 +340,7 @@
       "importance": 0.318
     },
     {
-      "id": "e15",
+      "id": "e8",
       "category": "tech",
       "tags": [
         "tech"
@@ -667,13 +362,13 @@
       "keywords": [
         "the",
         "and",
-        "tofor",
-        "freebuffree",
+        "freebuffor",
+        "tofree",
         "aitheir",
         "asarahas"
       ],
       "article_ids": [
-        71
+        47
       ],
       "urls": [
         "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
@@ -684,12 +379,97 @@
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
+        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
       },
       "importance": 0.408
     },
     {
-      "id": "e16",
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "28.98 万元起！问界 M7 又更新了，而且是大更新",
+      "keywords": [
+        "m7",
+        "问界",
+        "座椅",
+        "升级",
+        "更新",
+        "设计"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.ifanr.com/1701851?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "28.98 万元起！问界 M7 又更新了，而且是大更新"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e10",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "G20 tests a U.S.-China relationship that may deteriorate further",
+      "keywords": [
+        "the",
+        "and",
+        "invidiasia",
+        "toforelationshipresidentrade",
+        "on",
+        "g20"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html"
+      ],
+      "titles": [
+        "G20 tests a U.S.-China relationship that may deteriorate further"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e11",
       "category": "politics",
       "tags": [
         "politics"
@@ -717,7 +497,7 @@
         "ofor"
       ],
       "article_ids": [
-        21
+        16
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
@@ -733,51 +513,7 @@
       "importance": 0.318
     },
     {
-      "id": "e17",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 24.8,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "NPR World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Putin tells the G20 that Russia is open to peace with Ukraine",
-      "keywords": [
-        "the",
-        "tofrom",
-        "putinothis",
-        "thatrumpeace",
-        "in",
-        "is"
-      ],
-      "article_ids": [
-        29
-      ],
-      "urls": [
-        "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-      ],
-      "titles": [
-        "Putin tells the G20 that Russia is open to peace with Ukraine"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e18",
+      "id": "e12",
       "category": "politics",
       "tags": [
         "politics"
@@ -805,7 +541,7 @@
         "is"
       ],
       "article_ids": [
-        30
+        21
       ],
       "urls": [
         "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai"
@@ -821,7 +557,7 @@
       "importance": 0.318
     },
     {
-      "id": "e19",
+      "id": "e13",
       "category": "politics",
       "tags": [
         "politics"
@@ -836,26 +572,26 @@
         "jargon": 0
       },
       "source_names": [
-        "BBC World"
+        "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "Venezuelan President Delcy Rodríguez pardons more than 1,000 people detained over political protests",
+      "representative_title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
       "keywords": [
         "the",
-        "ofor",
         "in",
-        "political",
-        "and",
-        "on"
+        "venezueland",
+        "forodr",
+        "of",
+        "political"
       ],
       "article_ids": [
-        65
+        46
       ],
       "urls": [
-        "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+        "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
       ],
       "titles": [
-        "Venezuelan President Delcy Rodríguez pardons more than 1,000 people detained over political protests"
+        "Venezuela announces presidential pardon for more than 1,000 political prisoners"
       ],
       "is_followup": true,
       "followup_of": {
@@ -865,51 +601,7 @@
       "importance": 0.318
     },
     {
-      "id": "e20",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 24.17,
-      "source_tier": "cn",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "习近平出席二十国集团领导人第二十一次峰会第二阶段会议",
-      "keywords": [
-        "二十国集团领导人第",
-        "第二阶段会议",
-        "汽车",
-        "习近平出",
-        "出席二",
-        "十一次峰会第"
-      ],
-      "article_ids": [
-        55
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15451306.html"
-      ],
-      "titles": [
-        "习近平出席二十国集团领导人第二十一次峰会第二阶段会议"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-15",
-        "title": "习近平同二十国集团领导人集体合影"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e21",
+      "id": "e14",
       "category": "tech",
       "tags": [
         "tech"
@@ -937,7 +629,7 @@
         "视频"
       ],
       "article_ids": [
-        67
+        43
       ],
       "urls": [
         "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -953,7 +645,7 @@
       "importance": 0.608
     },
     {
-      "id": "e22",
+      "id": "e15",
       "category": "finance",
       "tags": [
         "finance"
@@ -981,7 +673,7 @@
         "ofood"
       ],
       "article_ids": [
-        20
+        14
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
@@ -997,182 +689,7 @@
       "importance": 0.273
     },
     {
-      "id": "e23",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 23.24,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause",
-      "keywords": [
-        "the",
-        "inovember",
-        "tofrom",
-        "on",
-        "canadandown",
-        "inflation"
-      ],
-      "article_ids": [
-        48
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html"
-      ],
-      "titles": [
-        "Canada inflation cools to 2.4%, boosting odds of a rate hike pause"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e24",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "SCMP"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Trump says AI guard rails may be ‘most important’ topic at Xi dinner",
-      "keywords": [
-        "trumpresident",
-        "be",
-        "atopicould",
-        "aimportanton",
-        "guardinner",
-        "mosthe"
-      ],
-      "article_ids": [
-        13
-      ],
-      "urls": [
-        "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit"
-      ],
-      "titles": [
-        "Trump says AI guard rails may be ‘most important’ topic at Xi dinner"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e25",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Serbian factory held explosives above permitted limit",
-      "keywords": [
-        "thexplosiveserbianot",
-        "andec",
-        "ofactory",
-        "ton",
-        "in",
-        "plantonnesaidefence"
-      ],
-      "article_ids": [
-        70
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/serbian-factory-held-explosives-above-permitted-limit-before-deadly-blast"
-      ],
-      "titles": [
-        "Serbian factory held explosives above permitted limit"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e26",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 22.76,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 5,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
-      "keywords": [
-        "价格将在",
-        "年的",
-        "dram",
-        "通用",
-        "内存价",
-        "年转跌"
-      ],
-      "article_ids": [
-        2
-      ],
-      "urls": [
-        "https://www.ithome.com/1/042/512.htm"
-      ],
-      "titles": [
-        "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e27",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics"
@@ -1200,7 +717,7 @@
         "泰铢"
       ],
       "article_ids": [
-        63
+        41
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml"
@@ -1213,48 +730,7 @@
       "importance": 0.0
     },
     {
-      "id": "e28",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.02,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 1
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "HAIC2026在京举行 展示光合AI计算全栈解决方案-中新网",
-      "keywords": [
-        "计算力",
-        "ai",
-        "光合",
-        "产业",
-        "展示光",
-        "全栈解决方"
-      ],
-      "article_ids": [
-        33
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-15/10749376.shtml"
-      ],
-      "titles": [
-        "HAIC2026在京举行 展示光合AI计算全栈解决方案-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e29",
+      "id": "e17",
       "category": "finance",
       "tags": [
         "finance"
@@ -1275,14 +751,14 @@
       "representative_title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
       "keywords": [
         "the",
-        "tofor",
-        "amazonowill",
         "andelivery",
-        "in",
-        "citiesaraholiday"
+        "amazonowillike",
+        "ofor",
+        "tor",
+        "in"
       ],
       "article_ids": [
-        8
+        6
       ],
       "urls": [
         "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
@@ -1293,57 +769,12 @@
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
+        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
       },
       "importance": 0.273
     },
     {
-      "id": "e30",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 21.53,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "快科技"
-      ],
-      "freshness": 0.25,
-      "representative_title": "贾跃亭再谈放弃造车：大门关上了 但我们打开了大窗--快科技--科技改变未来",
-      "keywords": [
-        "贾跃亭",
-        "科技",
-        "机器人",
-        "造车",
-        "快科",
-        "放弃造"
-      ],
-      "article_ids": [
-        35
-      ],
-      "urls": [
-        "https://news.mydrivers.com/1/1173/1173617.htm"
-      ],
-      "titles": [
-        "贾跃亭再谈放弃造车：大门关上了 但我们打开了大窗--快科技--科技改变未来"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-15",
-        "title": "安徽又攒了个局 这次不造车 只算账--快科技--科技改变未来"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e31",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -1371,7 +802,7 @@
         "this"
       ],
       "article_ids": [
-        9
+        7
       ],
       "urls": [
         "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/"
@@ -1387,7 +818,7 @@
       "importance": 0.408
     },
     {
-      "id": "e32",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech"
@@ -1415,7 +846,7 @@
         "openai"
       ],
       "article_ids": [
-        7
+        5
       ],
       "urls": [
         "https://www.ifanr.com/1701296?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1431,48 +862,7 @@
       "importance": 0.408
     },
     {
-      "id": "e33",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.59,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速-中新网",
-      "keywords": [
-        "数据出海",
-        "航天数",
-        "海南自贸",
-        "企业务",
-        "文昌航",
-        "做成一单"
-      ],
-      "article_ids": [
-        42
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-15/10749381.shtml"
-      ],
-      "titles": [
-        "从“做成一单”到“做成一条通道” 海南文昌航天数据出海提速-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e34",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -1500,7 +890,7 @@
         "fuxian"
       ],
       "article_ids": [
-        59
+        36
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/ai-likely-to-accelerate-fertility-decline-by-yi-fuxian-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1516,7 +906,7 @@
       "importance": 0.408
     },
     {
-      "id": "e35",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics"
@@ -1544,7 +934,7 @@
         "investigation"
       ],
       "article_ids": [
-        15
+        10
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss"
@@ -1560,7 +950,7 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics"
@@ -1575,36 +965,36 @@
         "jargon": 0
       },
       "source_names": [
-        "Guardian World"
+        "BBC World"
       ],
       "freshness": 0.25,
-      "representative_title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
+      "representative_title": "Israel and EU's top diplomats promise to repair strained relations",
       "keywords": [
-        "tofor",
-        "the",
-        "in",
-        "hiskinner",
-        "andaughter",
-        "father"
+        "theu",
+        "tof",
+        "andiplomats",
+        "israel",
+        "inewestopromise",
+        "relationstrained"
       ],
       "article_ids": [
-        45
+        17
       ],
       "urls": [
-        "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers"
+        "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
       ],
       "titles": [
-        "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix"
+        "Israel and EU's top diplomats promise to repair strained relations"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
+        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
       },
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e23",
       "category": "politics",
       "tags": [
         "politics"
@@ -1632,7 +1022,7 @@
         "newith"
       ],
       "article_ids": [
-        46
+        29
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss"
@@ -1648,7 +1038,7 @@
       "importance": 0.318
     },
     {
-      "id": "e38",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics"
@@ -1676,7 +1066,7 @@
         "and"
       ],
       "article_ids": [
-        54
+        34
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss"
@@ -1692,51 +1082,7 @@
       "importance": 0.318
     },
     {
-      "id": "e39",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Ginette Kolinka tribute row over National Rally attendance",
-      "keywords": [
-        "the",
-        "tofamily",
-        "kolinkand",
-        "tribute",
-        "nationale",
-        "herepresentativeshe"
-      ],
-      "article_ids": [
-        58
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/french-far-right-party-representatives-to-attend-tribute-to-holocaust-survivor-despite-family-pleas"
-      ],
-      "titles": [
-        "Ginette Kolinka tribute row over National Rally attendance"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Will the UN enter the new year without a secretary-general?"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e40",
+      "id": "e25",
       "category": "politics",
       "tags": [
         "politics"
@@ -1757,14 +1103,14 @@
       "representative_title": "MetLife confirms data breach after November cyberattack",
       "keywords": [
         "the",
-        "tofor",
         "metlife",
         "andatafter",
+        "tofor",
         "cyberattack",
         "inovember"
       ],
       "article_ids": [
-        68
+        44
       ],
       "urls": [
         "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
@@ -1780,7 +1126,7 @@
       "importance": 0.318
     },
     {
-      "id": "e41",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1808,7 +1154,7 @@
         "山东研"
       ],
       "article_ids": [
-        25
+        19
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86173"
@@ -1821,51 +1167,7 @@
       "importance": 0.0
     },
     {
-      "id": "e42",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 19.66,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "爱范儿"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Apple Watch，苹果第一个被抵制的 AI 硬件",
-      "keywords": [
-        "siri",
-        "apple",
-        "苹果",
-        "watch",
-        "ai",
-        "回顾"
-      ],
-      "article_ids": [
-        47
-      ],
-      "urls": [
-        "https://www.ifanr.com/1701566?utm_source=rss&utm_medium=rss&utm_campaign"
-      ],
-      "titles": [
-        "Apple Watch，苹果第一个被抵制的 AI 硬件"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-11",
-        "title": "前 iOS 灵魂设计师，正在为 AI 重新发明手机"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e43",
+      "id": "e27",
       "category": "tech",
       "tags": [
         "tech"
@@ -1893,7 +1195,7 @@
         "解决背"
       ],
       "article_ids": [
-        50
+        31
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86171"
@@ -1906,52 +1208,7 @@
       "importance": 0.0
     },
     {
-      "id": "e44",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "tech"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "EU unveils recycling rules for critical raw materials",
-      "keywords": [
-        "theunveils",
-        "tofrom",
-        "and",
-        "materials",
-        "recycling",
-        "wasteuropean"
-      ],
-      "article_ids": [
-        5
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/eu-unveils-rules-to-boost-recycling-of-strategic-materials"
-      ],
-      "titles": [
-        "EU unveils recycling rules for critical raw materials"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e45",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics"
@@ -1979,7 +1236,7 @@
         "is"
       ],
       "article_ids": [
-        10
+        8
       ],
       "urls": [
         "https://english.elpais.com/culture/2026-12-15/eva-armisen-the-spanish-artist-who-paints-in-barcelona-is-adored-in-south-korea-and-exhibits-regularly-in-la.html"
@@ -1995,52 +1252,7 @@
       "importance": 0.318
     },
     {
-      "id": "e46",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Fellowship of the Right: Meloni and Le Pen’s parties plan Tolkien event in Brussels",
-      "keywords": [
-        "theventolkien",
-        "ofrom",
-        "and",
-        "in",
-        "toneuropean",
-        "melonis"
-      ],
-      "article_ids": [
-        36
-      ],
-      "urls": [
-        "https://www.politico.eu/article/lord-of-the-rings-right-wing-meloni-le-pen-tolkien-event/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "Fellowship of the Right: Meloni and Le Pen’s parties plan Tolkien event in Brussels"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e47",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -2068,7 +1280,7 @@
         "from"
       ],
       "article_ids": [
-        38
+        25
       ],
       "urls": [
         "https://english.elpais.com/usa/2026-12-15/less-funding-more-storms-trumps-fema-cuts-leave-disaster-victims-without-vital-support.html"
@@ -2084,7 +1296,7 @@
       "importance": 0.318
     },
     {
-      "id": "e48",
+      "id": "e30",
       "category": "other",
       "tags": [],
       "score": 19.25,
@@ -2126,7 +1338,7 @@
       "importance": 0.219
     },
     {
-      "id": "e49",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics",
@@ -2155,7 +1367,7 @@
         "southe"
       ],
       "article_ids": [
-        31
+        22
       ],
       "urls": [
         "https://thediplomat.com/2026/12/south-korea-wants-to-be-a-global-soft-power-politics-is-now-threatening-those-plans/"
@@ -2171,7 +1383,7 @@
       "importance": 0.318
     },
     {
-      "id": "e50",
+      "id": "e32",
       "category": "tech",
       "tags": [
         "tech"
@@ -2212,7 +1424,7 @@
       "importance": 0.0
     },
     {
-      "id": "e51",
+      "id": "e33",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -2238,7 +1450,7 @@
         "中新网"
       ],
       "article_ids": [
-        53
+        33
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-15/10749378.shtml"
@@ -2251,7 +1463,7 @@
       "importance": 0.0
     },
     {
-      "id": "e52",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics"
@@ -2279,7 +1491,7 @@
         "russian"
       ],
       "article_ids": [
-        4
+        3
       ],
       "urls": [
         "https://www.atlanticcouncil.org/blogs/ukrainealert/western-leaders-must-overcome-their-fear-of-russian-defeat-in-ukraine/"
@@ -2295,7 +1507,7 @@
       "importance": 0.318
     },
     {
-      "id": "e53",
+      "id": "e35",
       "category": "politics",
       "tags": [
         "politics"
@@ -2323,7 +1535,7 @@
         "u.s."
       ],
       "article_ids": [
-        6
+        4
       ],
       "urls": [
         "https://thediplomat.com/2026/12/in-a-taiwan-war-would-china-strike-first-in-space/"
@@ -2339,7 +1551,7 @@
       "importance": 0.318
     },
     {
-      "id": "e54",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics"
@@ -2367,7 +1579,7 @@
         "win"
       ],
       "article_ids": [
-        39
+        26
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/david-lisnard-french-presidency-by-zaki-laidi-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2380,51 +1592,7 @@
       "importance": 0.0
     },
     {
-      "id": "e55",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 18.18,
-      "source_tier": "analysis",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Foreign Policy"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Trump Wants a Stronger Government in Baghdad to Counter IranSearch IconShare iconCopy Link iconEmail iconFacebook iconBl",
-      "keywords": [
-        "the",
-        "tofor",
-        "inothat",
-        "and",
-        "trump",
-        "is"
-      ],
-      "article_ids": [
-        52
-      ],
-      "urls": [
-        "https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/"
-      ],
-      "titles": [
-        "Trump Wants a Stronger Government in Baghdad to Counter IranSearch IconShare iconCopy Link iconEmail iconFacebook iconBl"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e56",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics",
@@ -2453,7 +1621,7 @@
         "in"
       ],
       "article_ids": [
-        64
+        42
       ],
       "urls": [
         "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/"
@@ -2469,7 +1637,7 @@
       "importance": 0.318
     },
     {
-      "id": "e57",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics"
@@ -2497,7 +1665,7 @@
         "incag"
       ],
       "article_ids": [
-        69
+        45
       ],
       "urls": [
         "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago/"
@@ -2513,7 +1681,7 @@
       "importance": 0.318
     },
     {
-      "id": "e58",
+      "id": "e39",
       "category": "finance",
       "tags": [
         "finance"
@@ -2541,7 +1709,7 @@
         "launchowhich"
       ],
       "article_ids": [
-        60
+        37
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/"
@@ -2557,49 +1725,7 @@
       "importance": 0.273
     },
     {
-      "id": "e59",
-      "category": "other",
-      "tags": [],
-      "score": 16.7,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Politico Europe"
-      ],
-      "freshness": 0.25,
-      "representative_title": "EU-Parlament stimmt für bedingte Lockerung des Verbrenner-Verbots",
-      "keywords": [
-        "dieu-parlament",
-        "undastimmt",
-        "der",
-        "den",
-        "des",
-        "in"
-      ],
-      "article_ids": [
-        51
-      ],
-      "urls": [
-        "https://www.politico.eu/article/eu-parlament-stimmt-fuer-bedingte-lockerung-des-verbrenner-verbots/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-      ],
-      "titles": [
-        "EU-Parlament stimmt für bedingte Lockerung des Verbrenner-Verbots"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile"
-      },
-      "importance": 0.219
-    },
-    {
-      "id": "e60",
+      "id": "e40",
       "category": "politics",
       "tags": [
         "politics"
@@ -2627,7 +1753,7 @@
         "部署"
       ],
       "article_ids": [
-        37
+        24
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml"
@@ -2643,7 +1769,7 @@
       "importance": 0.318
     },
     {
-      "id": "e61",
+      "id": "e41",
       "category": "other",
       "tags": [],
       "score": 16.6,
@@ -2669,7 +1795,7 @@
         "trailer"
       ],
       "article_ids": [
-        26
+        20
       ],
       "urls": [
         "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/"
@@ -2685,7 +1811,7 @@
       "importance": 0.219
     },
     {
-      "id": "e62",
+      "id": "e42",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -2711,7 +1837,7 @@
         "有助于改善心"
       ],
       "article_ids": [
-        49
+        30
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86172"
@@ -2724,7 +1850,7 @@
       "importance": 0.0
     },
     {
-      "id": "e63",
+      "id": "e43",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -2750,52 +1876,13 @@
         "举报"
       ],
       "article_ids": [
-        56
+        35
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86174"
       ],
       "titles": [
         "甲骨文可能终止了 VirtualBox 项目开发"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e64",
-      "category": "other",
-      "tags": [],
-      "score": 13.23,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 2
-      },
-      "source_names": [
-        "中新网-财经"
-      ],
-      "freshness": 0.25,
-      "representative_title": "北京怀柔将打造“智慧科学城” 提升创新生态水平-中新网",
-      "keywords": [
-        "科学城",
-        "怀柔科",
-        "北京怀",
-        "创新生",
-        "智慧",
-        "科研"
-      ],
-      "article_ids": [
-        57
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/cj/2026/12-15/10749352.shtml"
-      ],
-      "titles": [
-        "北京怀柔将打造“智慧科学城” 提升创新生态水平-中新网"
       ],
       "is_followup": false,
       "followup_of": null,
