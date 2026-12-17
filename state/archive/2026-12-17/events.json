@@ -1,24 +1,82 @@
 {
-  "generated_at": "2026-12-17T06:53:23",
+  "generated_at": "2026-12-17T10:54:55",
   "run_date": "2026-12-17",
   "window_hours": 24,
   "content_day": "2026-12-16",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-16 当天：78/90 篇）",
-  "article_total": 78,
-  "event_total": 68,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-16 当天：66/79 篇）",
+  "article_total": 66,
+  "event_total": 57,
   "selected": [
+    "e4",
     "e5",
-    "e10",
-    "e22",
-    "e31",
-    "e48"
+    "e24",
+    "e33",
+    "e47"
   ],
-  "followup": "e24",
-  "warnings": [],
+  "followup": "e19",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
   "events": [
     {
       "id": "e1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 67.09,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 4,
+      "source_count": 3,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica",
+        "CNBC World",
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not",
+      "keywords": [
+        "the",
+        "tofor",
+        "inot",
+        "and",
+        "trumpresident",
+        "that"
+      ],
+      "article_ids": [
+        4,
+        20,
+        26,
+        40
+      ],
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+        "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+        "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+        "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+      ],
+      "titles": [
+        "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not",
+        "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
+        "Trump says he discussed allegations against Nvidia's Huang with Xi"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
+      },
+      "importance": 0.575
+    },
+    {
+      "id": "e2",
       "category": "politics",
       "tags": [
         "politics"
@@ -49,8 +107,8 @@
       ],
       "article_ids": [
         7,
-        30,
-        75
+        27,
+        64
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
@@ -70,111 +128,7 @@
       "importance": 0.485
     },
     {
-      "id": "e2",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "tech"
-      ],
-      "score": 38.11,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 4,
-      "source_count": 3,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Ars Technica",
-        "CNBC World",
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "keywords": [
-        "tofor",
-        "the",
-        "inot",
-        "and",
-        "trumpresident",
-        "that"
-      ],
-      "article_ids": [
-        4,
-        24,
-        29,
-        68
-      ],
-      "urls": [
-        "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-        "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-        "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-        "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
-      ],
-      "titles": [
-        "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-        "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not",
-        "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-        "Trump tells Xi U.S. is willing to export more chips to China: Xinhua"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.485
-    },
-    {
       "id": "e3",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 35.93,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera",
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-      "keywords": [
-        "the",
-        "in",
-        "un",
-        "israelisrael",
-        "tofacility",
-        "and"
-      ],
-      "article_ids": [
-        58,
-        65
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-        "https://www.straitstimes.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-at-a-un-facility-in-syria-israeli-media-reports"
-      ],
-      "titles": [
-        "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-        "Israel shell hits UN facility in Syria, kills peacekeepers"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.402
-    },
-    {
-      "id": "e4",
       "category": "tech",
       "tags": [
         "tech"
@@ -202,7 +156,7 @@
         "ofor"
       ],
       "article_ids": [
-        52
+        48
       ],
       "urls": [
         "https://english.elpais.com/usa/2026-12-16/activists-at-anthropic-headquarters-seeking-to-rein-in-ai-the-house-is-on-fire-we-have-to-warn-people.html"
@@ -218,7 +172,7 @@
       "importance": 0.408
     },
     {
-      "id": "e5",
+      "id": "e4",
       "category": "tech",
       "tags": [
         "tech",
@@ -247,7 +201,7 @@
         "亿元"
       ],
       "article_ids": [
-        62
+        55
       ],
       "urls": [
         "https://www.ithome.com/1/043/180.htm"
@@ -260,185 +214,7 @@
       "importance": 0.0
     },
     {
-      "id": "e6",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 33.26,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Norwegian salmon ban call over farmed fish welfare",
-      "keywords": [
-        "theuropean",
-        "salmonorwegian",
-        "fish",
-        "ofor",
-        "ton",
-        "and"
-      ],
-      "article_ids": [
-        33
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban"
-      ],
-      "titles": [
-        "Norwegian salmon ban call over farmed fish welfare"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Can Australia Deliver on Its Regional Leadership Ambitions?"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e7",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 31.75,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-      "keywords": [
-        "thelevated",
-        "oforesidents",
-        "inswas",
-        "testsaid",
-        "to",
-        "blood"
-      ],
-      "article_ids": [
-        70
-      ],
-      "urls": [
-        "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation"
-      ],
-      "titles": [
-        "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e8",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 28.2,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Zelensky on maternity shelter visit and ceasefire hopes",
-      "keywords": [
-        "the",
-        "andec",
-        "inew",
-        "tofrom",
-        "zelensky",
-        "said"
-      ],
-      "article_ids": [
-        15
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/europe/ukraines-zelenskiy-says-maternity-shelter-visit-showed-light-in-this-darkness"
-      ],
-      "titles": [
-        "Zelensky on maternity shelter visit and ceasefire hopes"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e9",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 27.93,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-      "keywords": [
-        "the",
-        "oforise",
-        "and",
-        "in",
-        "to",
-        "prices"
-      ],
-      "article_ids": [
-        49
-      ],
-      "urls": [
-        "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia"
-      ],
-      "titles": [
-        "Cost of giving: games and console prices rise by 20% in past year, ABS finds"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e10",
+      "id": "e5",
       "category": "tech",
       "tags": [
         "tech"
@@ -467,7 +243,7 @@
       ],
       "article_ids": [
         6,
-        39
+        35
       ],
       "urls": [
         "https://www.ithome.com/1/043/181.htm",
@@ -482,7 +258,7 @@
       "importance": 0.0
     },
     {
-      "id": "e11",
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech"
@@ -510,7 +286,7 @@
         "teensettlement"
       ],
       "article_ids": [
-        21
+        17
       ],
       "urls": [
         "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
@@ -526,7 +302,7 @@
       "importance": 0.408
     },
     {
-      "id": "e12",
+      "id": "e7",
       "category": "politics",
       "tags": [
         "politics"
@@ -554,7 +330,7 @@
         "withave"
       ],
       "article_ids": [
-        40
+        36
       ],
       "urls": [
         "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/"
@@ -570,7 +346,7 @@
       "importance": 0.318
     },
     {
-      "id": "e13",
+      "id": "e8",
       "category": "finance",
       "tags": [
         "finance"
@@ -598,7 +374,7 @@
         "us"
       ],
       "article_ids": [
-        38
+        34
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss"
@@ -614,7 +390,7 @@
       "importance": 0.273
     },
     {
-      "id": "e14",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics"
@@ -642,7 +418,7 @@
         "is"
       ],
       "article_ids": [
-        22
+        18
       ],
       "urls": [
         "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
@@ -658,7 +434,7 @@
       "importance": 0.318
     },
     {
-      "id": "e15",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech"
@@ -686,8 +462,8 @@
         "thatraffic"
       ],
       "article_ids": [
-        50,
-        61
+        45,
+        54
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
@@ -705,7 +481,7 @@
       "importance": 0.492
     },
     {
-      "id": "e16",
+      "id": "e11",
       "category": "tech",
       "tags": [
         "tech"
@@ -733,7 +509,7 @@
         "for"
       ],
       "article_ids": [
-        57
+        51
       ],
       "urls": [
         "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/"
@@ -749,7 +525,7 @@
       "importance": 0.408
     },
     {
-      "id": "e17",
+      "id": "e12",
       "category": "politics",
       "tags": [
         "politics"
@@ -777,7 +553,7 @@
         "climate"
       ],
       "article_ids": [
-        16
+        13
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
@@ -793,7 +569,7 @@
       "importance": 0.318
     },
     {
-      "id": "e18",
+      "id": "e13",
       "category": "politics",
       "tags": [
         "politics"
@@ -821,7 +597,7 @@
         "masthatwo"
       ],
       "article_ids": [
-        59
+        52
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss"
@@ -837,7 +613,7 @@
       "importance": 0.318
     },
     {
-      "id": "e19",
+      "id": "e14",
       "category": "tech",
       "tags": [
         "tech"
@@ -865,7 +641,7 @@
         "invidiadmitted"
       ],
       "article_ids": [
-        72
+        61
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
@@ -881,7 +657,7 @@
       "importance": 0.408
     },
     {
-      "id": "e20",
+      "id": "e15",
       "category": "politics",
       "tags": [
         "politics"
@@ -909,7 +685,7 @@
         "in"
       ],
       "article_ids": [
-        28
+        25
       ],
       "urls": [
         "https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/"
@@ -925,11 +701,10 @@
       "importance": 0.318
     },
     {
-      "id": "e21",
+      "id": "e16",
       "category": "tech",
       "tags": [
-        "tech",
-        "politics"
+        "tech"
       ],
       "score": 24.02,
       "source_tier": "core",
@@ -941,77 +716,80 @@
         "jargon": 0
       },
       "source_names": [
-        "Politico Europe"
+        "Guardian World"
       ],
       "freshness": 0.25,
-      "representative_title": "EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns",
+      "representative_title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
       "keywords": [
-        "theunit",
-        "cyber",
-        "thatover",
-        "in",
-        "institutionslammed",
-        "aissued"
+        "themissions",
+        "tofor",
+        "inew",
+        "datacenters",
+        "andatacenter",
+        "power"
       ],
       "article_ids": [
-        71
+        46
       ],
       "urls": [
-        "https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+        "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany"
       ],
       "titles": [
-        "EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns"
+        "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-13",
-        "title": "Belgium government collapses over budget crisis"
+        "title": "Trump wants Poland in the G20. Russia is standing in the way."
       },
       "importance": 0.408
     },
     {
-      "id": "e22",
-      "category": "politics",
+      "id": "e17",
+      "category": "tech",
       "tags": [
-        "politics"
+        "tech"
       ],
-      "score": 23.62,
-      "source_tier": "core",
+      "score": 23.94,
+      "source_tier": "cn",
       "hard_news": 0.95,
       "article_count": 1,
       "source_count": 1,
       "readability": {
-        "opinion": 0,
+        "opinion": 1,
         "jargon": 0
       },
       "source_names": [
-        "Al Jazeera"
+        "快科技"
       ],
       "freshness": 0.25,
-      "representative_title": "Beyond politics: Viral moments from this year’s G20 summit",
+      "representative_title": "余承东一出场 新M7的华为身份就不用掖着了--快科技--科技改变未来",
       "keywords": [
-        "viraleaders",
-        "momentsummit",
-        "thisummitg20",
-        "year",
-        "beyondec",
-        "politicsummitshort"
+        "m7",
+        "问界新",
+        "余承东",
+        "激光雷达",
+        "升级",
+        "提升"
       ],
       "article_ids": [
-        27
+        24
       ],
       "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss"
+        "https://news.mydrivers.com/1/1173/1173955.htm"
       ],
       "titles": [
-        "Beyond politics: Viral moments from this year’s G20 summit"
+        "余承东一出场 新M7的华为身份就不用掖着了--快科技--科技改变未来"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "28.98 万元起！问界 M7 又更新了，而且是大更新"
+      },
+      "importance": 0.408
     },
     {
-      "id": "e23",
+      "id": "e18",
       "category": "finance",
       "tags": [
         "finance"
@@ -1039,7 +817,7 @@
         "byear"
       ],
       "article_ids": [
-        54
+        49
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
@@ -1055,7 +833,7 @@
       "importance": 0.273
     },
     {
-      "id": "e24",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech"
@@ -1083,7 +861,7 @@
         "seedance"
       ],
       "article_ids": [
-        32
+        29
       ],
       "urls": [
         "https://www.ifanr.com/1701883?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1099,51 +877,7 @@
       "importance": 0.608
     },
     {
-      "id": "e25",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "US states seek moratorium on AI development without safeguards",
-      "keywords": [
-        "tofor",
-        "the",
-        "ain",
-        "andevelopmenthat",
-        "statesafeguardsafety",
-        "we"
-      ],
-      "article_ids": [
-        12
-      ],
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"
-      ],
-      "titles": [
-        "US states seek moratorium on AI development without safeguards"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e26",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -1171,7 +905,7 @@
         "快科"
       ],
       "article_ids": [
-        20
+        16
       ],
       "urls": [
         "https://news.mydrivers.com/1/1173/1173957.htm"
@@ -1187,7 +921,7 @@
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech"
@@ -1215,7 +949,7 @@
         "airbnbut"
       ],
       "article_ids": [
-        64
+        57
       ],
       "urls": [
         "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
@@ -1231,7 +965,7 @@
       "importance": 0.408
     },
     {
-      "id": "e28",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics"
@@ -1275,52 +1009,7 @@
       "importance": 0.518
     },
     {
-      "id": "e29",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 21.84,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-      "keywords": [
-        "and",
-        "toforegulatory",
-        "the",
-        "in",
-        "ai",
-        "on"
-      ],
-      "article_ids": [
-        53
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html"
-      ],
-      "titles": [
-        "AI oversight bill proposes an FDA-like regulatory agency for industry"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e30",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech",
@@ -1349,7 +1038,7 @@
         "are"
       ],
       "article_ids": [
-        67
+        59
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash"
@@ -1365,7 +1054,7 @@
       "importance": 0.408
     },
     {
-      "id": "e31",
+      "id": "e24",
       "category": "finance",
       "tags": [
         "finance"
@@ -1393,7 +1082,7 @@
         "高达"
       ],
       "article_ids": [
-        51
+        47
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86185"
@@ -1406,7 +1095,7 @@
       "importance": 0.0
     },
     {
-      "id": "e32",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech"
@@ -1450,7 +1139,7 @@
       "importance": 0.408
     },
     {
-      "id": "e33",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech",
@@ -1479,7 +1168,7 @@
         "ispacecraft"
       ],
       "article_ids": [
-        56
+        50
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
@@ -1495,7 +1184,7 @@
       "importance": 0.408
     },
     {
-      "id": "e34",
+      "id": "e27",
       "category": "tech",
       "tags": [
         "tech"
@@ -1523,7 +1212,7 @@
         "apocalypse"
       ],
       "article_ids": [
-        19
+        15
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/how-to-keep-humanity-safe-from-ai-by-peter-singer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1539,7 +1228,51 @@
       "importance": 0.408
     },
     {
-      "id": "e35",
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
+      "keywords": [
+        "the",
+        "ofrom",
+        "to",
+        "in",
+        "saso",
+        "were"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far"
+      ],
+      "titles": [
+        "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e29",
       "category": "finance",
       "tags": [
         "finance"
@@ -1562,7 +1295,7 @@
         "the",
         "ramp",
         "tofinancing",
-        "andoubles",
+        "andoublesays",
         "inearly",
         "ais"
       ],
@@ -1583,7 +1316,7 @@
       "importance": 0.273
     },
     {
-      "id": "e36",
+      "id": "e30",
       "category": "tech",
       "tags": [
         "tech"
@@ -1611,7 +1344,7 @@
         "one"
       ],
       "article_ids": [
-        25
+        21
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
@@ -1627,7 +1360,7 @@
       "importance": 0.408
     },
     {
-      "id": "e37",
+      "id": "e31",
       "category": "tech",
       "tags": [
         "tech",
@@ -1656,7 +1389,7 @@
         "an"
       ],
       "article_ids": [
-        36
+        32
       ],
       "urls": [
         "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/"
@@ -1672,51 +1405,7 @@
       "importance": 0.408
     },
     {
-      "id": "e38",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.67,
-      "source_tier": "tech",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "TechCrunch"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Orange Collective has a new playbook for AI-native venture capital",
-      "keywords": [
-        "the",
-        "andatai-native",
-        "oforesearch",
-        "is",
-        "torange",
-        "onewith"
-      ],
-      "article_ids": [
-        55
-      ],
-      "urls": [
-        "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/"
-      ],
-      "titles": [
-        "Orange Collective has a new playbook for AI-native venture capital"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-11",
-        "title": "Game Theory for a Better World by Kaushik Basu"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e39",
+      "id": "e32",
       "category": "tech",
       "tags": [
         "tech"
@@ -1744,7 +1433,7 @@
         "by"
       ],
       "article_ids": [
-        69
+        60
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
@@ -1760,7 +1449,7 @@
       "importance": 0.408
     },
     {
-      "id": "e40",
+      "id": "e33",
       "category": "tech",
       "tags": [
         "tech"
@@ -1783,12 +1472,12 @@
         "载人航天项",
         "项目",
         "成员国同意启",
-        "启动自己的载",
-        "欧盟成",
-        "所有"
+        "启动自",
+        "自己的载",
+        "欧盟成"
       ],
       "article_ids": [
-        37
+        33
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86187"
@@ -1796,15 +1485,12 @@
       "titles": [
         "欧盟成员国同意启动自己的载人航天项目"
       ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-11",
-        "title": "BepiColombo 项目的两个探测器成功分离"
-      },
-      "importance": 0.408
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
     },
     {
-      "id": "e41",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics"
@@ -1848,52 +1534,7 @@
       "importance": 0.318
     },
     {
-      "id": "e42",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "American Airlines raises AAdvantage frequent flyer status requirements",
-      "keywords": [
-        "tofromilesilverbird",
-        "the",
-        "airlinestatus",
-        "american",
-        "loyaltyear",
-        "aadvantage"
-      ],
-      "article_ids": [
-        11
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html"
-      ],
-      "titles": [
-        "American Airlines raises AAdvantage frequent flyer status requirements"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e43",
+      "id": "e35",
       "category": "politics",
       "tags": [
         "politics"
@@ -1921,7 +1562,7 @@
         "belgiumissile"
       ],
       "article_ids": [
-        14
+        11
       ],
       "urls": [
         "https://www.politico.eu/article/belgium-canada-join-multinational-missile-shield-project/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1937,51 +1578,7 @@
       "importance": 0.318
     },
     {
-      "id": "e44",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Straits Times"
-      ],
-      "freshness": 0.25,
-      "representative_title": "UN Security Council polls for new UN chief",
-      "keywords": [
-        "the",
-        "tofrom",
-        "unewe",
-        "in",
-        "for",
-        "that"
-      ],
-      "article_ids": [
-        17
-      ],
-      "urls": [
-        "https://www.straitstimes.com/world/un-security-council-meets-in-last-ditch-effort-to-break-deadlock-over-un-chief"
-      ],
-      "titles": [
-        "UN Security Council polls for new UN chief"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e45",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics"
@@ -2009,7 +1606,7 @@
         "social"
       ],
       "article_ids": [
-        23
+        19
       ],
       "urls": [
         "https://www.politico.eu/article/how-david-lisnard-used-social-media-to-barge-into-the-french-presidential-race/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -2025,7 +1622,7 @@
       "importance": 0.318
     },
     {
-      "id": "e46",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics"
@@ -2053,7 +1650,7 @@
         "hern"
       ],
       "article_ids": [
-        73
+        62
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
@@ -2069,7 +1666,7 @@
       "importance": 0.318
     },
     {
-      "id": "e47",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics",
@@ -2098,7 +1695,7 @@
         "in"
       ],
       "article_ids": [
-        41
+        37
       ],
       "urls": [
         "https://warontherocks.com/how-sudans-conflict-explains-the-world/"
@@ -2114,7 +1711,51 @@
       "importance": 0.318
     },
     {
-      "id": "e48",
+      "id": "e39",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.81,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 1
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "DeepSeek模型上新 能力加强还要用国产卡做RSI--快科技--科技改变未来",
+      "keywords": [
+        "模型",
+        "deepseek",
+        "官方",
+        "能力",
+        "工具",
+        "版本"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1173/1173956.htm"
+      ],
+      "titles": [
+        "DeepSeek模型上新 能力加强还要用国产卡做RSI--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "DeepSeek首次明牌！新一代模型昇腾与英伟达联合训练--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e40",
       "category": "tech",
       "tags": [
         "tech"
@@ -2155,7 +1796,7 @@
       "importance": 0.0
     },
     {
-      "id": "e49",
+      "id": "e41",
       "category": "tech",
       "tags": [
         "tech"
@@ -2183,7 +1824,7 @@
         "火箭"
       ],
       "article_ids": [
-        26
+        23
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86184"
@@ -2196,7 +1837,7 @@
       "importance": 0.0
     },
     {
-      "id": "e50",
+      "id": "e42",
       "category": "tech",
       "tags": [
         "tech"
@@ -2224,7 +1865,7 @@
         "举报"
       ],
       "article_ids": [
-        31
+        28
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86186"
@@ -2240,7 +1881,7 @@
       "importance": 0.408
     },
     {
-      "id": "e51",
+      "id": "e43",
       "category": "politics",
       "tags": [
         "politics",
@@ -2285,7 +1926,7 @@
       "importance": 0.318
     },
     {
-      "id": "e52",
+      "id": "e44",
       "category": "politics",
       "tags": [
         "politics"
@@ -2313,7 +1954,7 @@
         "village"
       ],
       "article_ids": [
-        34
+        30
       ],
       "urls": [
         "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses"
@@ -2329,48 +1970,7 @@
       "importance": 0.318
     },
     {
-      "id": "e53",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Gaza families struggle to survive winter as rain floods displacement tents",
-      "keywords": [
-        "to",
-        "gazastruggling",
-        "familiestruggle",
-        "winterain",
-        "survive",
-        "floods"
-      ],
-      "article_ids": [
-        47
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss"
-      ],
-      "titles": [
-        "Gaza families struggle to survive winter as rain floods displacement tents"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e54",
+      "id": "e45",
       "category": "politics",
       "tags": [
         "politics",
@@ -2399,7 +1999,7 @@
         "thathirty"
       ],
       "article_ids": [
-        35
+        31
       ],
       "urls": [
         "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/"
@@ -2415,7 +2015,7 @@
       "importance": 0.318
     },
     {
-      "id": "e55",
+      "id": "e46",
       "category": "politics",
       "tags": [
         "politics"
@@ -2443,7 +2043,7 @@
         "that"
       ],
       "article_ids": [
-        77
+        65
       ],
       "urls": [
         "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/"
@@ -2459,7 +2059,7 @@
       "importance": 0.318
     },
     {
-      "id": "e56",
+      "id": "e47",
       "category": "politics",
       "tags": [
         "politics"
@@ -2500,7 +2100,7 @@
       "importance": 0.0
     },
     {
-      "id": "e57",
+      "id": "e48",
       "category": "politics",
       "tags": [
         "politics"
@@ -2528,7 +2128,7 @@
         "in"
       ],
       "article_ids": [
-        43
+        39
       ],
       "urls": [
         "https://thediplomat.com/2026/12/china-and-the-geopolitics-of-undersea-war/"
@@ -2544,7 +2144,7 @@
       "importance": 0.318
     },
     {
-      "id": "e58",
+      "id": "e49",
       "category": "politics",
       "tags": [
         "politics",
@@ -2573,7 +2173,7 @@
         "and"
       ],
       "article_ids": [
-        48
+        44
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/16/france-lisnard-election-president-le-pen-far-right/"
@@ -2589,7 +2189,7 @@
       "importance": 0.318
     },
     {
-      "id": "e59",
+      "id": "e50",
       "category": "politics",
       "tags": [
         "politics"
@@ -2617,7 +2217,7 @@
         "cannotatyana"
       ],
       "article_ids": [
-        60
+        53
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/russian-victory-in-ukraine-would-harm-global-south-by-tatyana-deryugina-et-al-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2633,7 +2233,7 @@
       "importance": 0.318
     },
     {
-      "id": "e60",
+      "id": "e51",
       "category": "finance",
       "tags": [
         "finance",
@@ -2662,7 +2262,7 @@
         "by"
       ],
       "article_ids": [
-        66
+        58
       ],
       "urls": [
         "https://thediplomat.com/2026/12/how-geopolitics-spurred-air-indias-rerouting-strategy/"
@@ -2678,7 +2278,7 @@
       "importance": 0.273
     },
     {
-      "id": "e61",
+      "id": "e52",
       "category": "finance",
       "tags": [
         "finance",
@@ -2707,7 +2307,7 @@
         "in"
       ],
       "article_ids": [
-        44
+        41
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/eu-should-expand-clean-trade-investment-partnership-beyond-south-africa-by-pierre-leturcq-and-mahendra-shunmoogam-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2723,7 +2323,7 @@
       "importance": 0.273
     },
     {
-      "id": "e62",
+      "id": "e53",
       "category": "politics",
       "tags": [
         "politics"
@@ -2751,7 +2351,7 @@
         "舆论操弄"
       ],
       "article_ids": [
-        18
+        14
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-16/10750025.shtml"
@@ -2764,49 +2364,7 @@
       "importance": 0.0
     },
     {
-      "id": "e63",
-      "category": "finance",
-      "tags": [
-        "finance",
-        "tech"
-      ],
-      "score": 15.76,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 1
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
-      "keywords": [
-        "习近平主席特",
-        "谌贻琴",
-        "泰国务委员谌",
-        "诗丽吉王太后葬礼",
-        "特使",
-        "出席泰"
-      ],
-      "article_ids": [
-        76
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15455894.html"
-      ],
-      "titles": [
-        "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e64",
+      "id": "e54",
       "category": "other",
       "tags": [],
       "score": 14.49,
@@ -2832,7 +2390,7 @@
         "对接"
       ],
       "article_ids": [
-        74
+        63
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-16/10750047.shtml"
@@ -2845,7 +2403,7 @@
       "importance": 0.0
     },
     {
-      "id": "e65",
+      "id": "e55",
       "category": "finance",
       "tags": [
         "finance"
@@ -2873,7 +2431,7 @@
         "解读中新网"
       ],
       "article_ids": [
-        42
+        38
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml"
@@ -2886,7 +2444,7 @@
       "importance": 0.0
     },
     {
-      "id": "e66",
+      "id": "e56",
       "category": "finance",
       "tags": [
         "finance"
@@ -2914,7 +2472,7 @@
         "中央定调明年"
       ],
       "article_ids": [
-        45
+        42
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-16/10750051.shtml"
@@ -2927,7 +2485,7 @@
       "importance": 0.0
     },
     {
-      "id": "e67",
+      "id": "e57",
       "category": "finance",
       "tags": [
         "finance"
@@ -2955,55 +2513,13 @@
         "看中国"
       ],
       "article_ids": [
-        46
+        43
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-16/10750049.shtml"
       ],
       "titles": [
         "“十五五”开局之年，看中国经济向新向优向好答卷-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e68",
-      "category": "finance",
-      "tags": [
-        "finance",
-        "tech"
-      ],
-      "score": 9.81,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 6
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "交通运输部：要全面提升智能综合立体交通自主创新能力，培育发展交通运输领域新质生产力",
-      "keywords": [
-        "交通运",
-        "运输",
-        "提升智能综",
-        "会议强调",
-        "综合立体交",
-        "工作"
-      ],
-      "article_ids": [
-        13
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15455887.html"
-      ],
-      "titles": [
-        "交通运输部：要全面提升智能综合立体交通自主创新能力，培育发展交通运输领域新质生产力"
       ],
       "is_followup": false,
       "followup_of": null,
