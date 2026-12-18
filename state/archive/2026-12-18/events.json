@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T06:53:20",
+  "generated_at": "2026-12-18T09:51:18",
   "run_date": "2026-12-18",
   "window_hours": 24,
   "content_day": "2026-12-17",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-17 当天：79/88 篇）",
-  "article_total": 79,
-  "event_total": 67,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-17 当天：76/84 篇）",
+  "article_total": 76,
+  "event_total": 64,
   "selected": [
-    "e8",
-    "e29",
-    "e40",
-    "e47",
-    "e53"
+    "e7",
+    "e27",
+    "e42",
+    "e43",
+    "e49"
   ],
-  "followup": "e1",
+  "followup": "e14",
   "warnings": [
     "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
   ],
@@ -25,47 +25,47 @@
       "tags": [
         "politics"
       ],
-      "score": 38.02,
-      "source_tier": "cn",
-      "hard_news": 1.08,
+      "score": 33.11,
+      "source_tier": "core",
+      "hard_news": 0.95,
       "article_count": 2,
       "source_count": 2,
       "readability": {
-        "opinion": 4,
+        "opinion": 2,
         "jargon": 0
       },
       "source_names": [
-        "中新网-国际",
-        "界面新闻"
+        "CNBC World",
+        "Wired"
       ],
       "freshness": 0.25,
-      "representative_title": "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决-中新网",
+      "representative_title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
       "keywords": [
-        "法案",
-        "爱泼斯坦案",
-        "特朗普",
-        "否决",
-        "美国会",
-        "文件"
+        "theuropean",
+        "tofor",
+        "andesign",
+        "tiktok",
+        "in",
+        "saidigital"
       ],
       "article_ids": [
-        38,
-        65
+        10,
+        26
       ],
       "urls": [
-        "https://www.chinanews.com.cn/gj/2026/12-17/10750670.shtml",
-        "https://www.jiemian.com/article/15460316.html"
+        "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+        "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html"
       ],
       "titles": [
-        "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决-中新网",
-        "“法案违宪”！特朗普阻止更多爱泼斯坦案档案公开"
+        "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+        "TikTok fined $2 billion by EU over ‘harmful’ addictive app design"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-13",
         "title": "Trump wants Poland in the G20. Russia is standing in the way."
       },
-      "importance": 0.602
+      "importance": 0.402
     },
     {
       "id": "e2",
@@ -97,8 +97,8 @@
         "her"
       ],
       "article_ids": [
-        16,
-        17
+        17,
+        18
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
@@ -117,54 +117,6 @@
     },
     {
       "id": "e3",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 31.34,
-      "source_tier": "tech",
-      "hard_news": 0.95,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "TechCrunch",
-        "Wired"
-      ],
-      "freshness": 0.25,
-      "representative_title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-      "keywords": [
-        "theu",
-        "tofor",
-        "andesign",
-        "tiktok",
-        "itsaid",
-        "in"
-      ],
-      "article_ids": [
-        9,
-        33
-      ],
-      "urls": [
-        "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-        "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/"
-      ],
-      "titles": [
-        "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-        "TikTok fined $2B by EU over harmful impact of its 'addictive design'"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.402
-    },
-    {
-      "id": "e4",
       "category": "tech",
       "tags": [
         "tech",
@@ -193,7 +145,7 @@
         "thatuesday"
       ],
       "article_ids": [
-        34
+        33
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/"
@@ -209,7 +161,7 @@
       "importance": 0.408
     },
     {
-      "id": "e5",
+      "id": "e4",
       "category": "politics",
       "tags": [
         "politics",
@@ -238,7 +190,7 @@
         "washipping"
       ],
       "article_ids": [
-        76
+        73
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
@@ -254,7 +206,7 @@
       "importance": 0.318
     },
     {
-      "id": "e6",
+      "id": "e5",
       "category": "tech",
       "tags": [
         "tech",
@@ -283,7 +235,7 @@
         "by"
       ],
       "article_ids": [
-        51
+        50
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/eib-can-catalyze-europe-economic-transformation-by-giulio-boccaletti-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -299,7 +251,7 @@
       "importance": 0.408
     },
     {
-      "id": "e7",
+      "id": "e6",
       "category": "politics",
       "tags": [
         "politics"
@@ -327,7 +279,7 @@
         "is"
       ],
       "article_ids": [
-        63
+        62
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
@@ -343,7 +295,7 @@
       "importance": 0.318
     },
     {
-      "id": "e8",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech",
@@ -385,7 +337,7 @@
       "importance": 0.0
     },
     {
-      "id": "e9",
+      "id": "e8",
       "category": "finance",
       "tags": [
         "finance"
@@ -429,6 +381,50 @@
       "importance": 0.273
     },
     {
+      "id": "e9",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 27.68,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "From the U.S. to the EU: India's trade deals to supercharge exports",
+      "keywords": [
+        "thexports",
+        "tofromodits",
+        "andeals",
+        "indiat",
+        "tradeu",
+        "with"
+      ],
+      "article_ids": [
+        58
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+      ],
+      "titles": [
+        "From the U.S. to the EU: India's trade deals to supercharge exports"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Can Australia Deliver on Its Regional Leadership Ambitions?"
+      },
+      "importance": 0.273
+    },
+    {
       "id": "e10",
       "category": "politics",
       "tags": [
@@ -453,8 +449,8 @@
         "asanctions",
         "ukraineu",
         "zelenskyy",
-        "and",
-        "tof"
+        "tof",
+        "with"
       ],
       "article_ids": [
         47
@@ -501,7 +497,7 @@
         "in"
       ],
       "article_ids": [
-        39
+        38
       ],
       "urls": [
         "https://english.elpais.com/science-tech/2026-12-17/why-we-want-to-create-30-day-old-human-embryos-in-the-laboratory.html"
@@ -545,7 +541,7 @@
         "zu"
       ],
       "article_ids": [
-        54
+        52
       ],
       "urls": [
         "https://www.politico.eu/article/eu-verhaengt-rekordbussgeld-von-19-milliarden-euro-gegen-tiktok/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -590,7 +586,7 @@
         "simonueva"
       ],
       "article_ids": [
-        59
+        57
       ],
       "urls": [
         "https://english.elpais.com/culture/2026-12-17/taryn-simon-an-fbi-agent-42-stories-and-a-family-memory.html"
@@ -607,6 +603,50 @@
     },
     {
       "id": "e14",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.1,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决-中新网",
+      "keywords": [
+        "法案",
+        "特朗普否",
+        "否决涉爱",
+        "美国会",
+        "爱泼斯坦案",
+        "文件"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-17/10750670.shtml"
+      ],
+      "titles": [
+        "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Trump wants Poland in the G20. Russia is standing in the way."
+      },
+      "importance": 0.518
+    },
+    {
+      "id": "e15",
       "category": "politics",
       "tags": [
         "politics",
@@ -637,7 +677,7 @@
       ],
       "article_ids": [
         6,
-        14
+        15
       ],
       "urls": [
         "https://english.elpais.com/spain/2026-12-17/police-descend-on-spanish-far-right-party-voxs-headquarters-in-eu-fraud-probe.html",
@@ -655,7 +695,7 @@
       "importance": 0.402
     },
     {
-      "id": "e15",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics"
@@ -683,7 +723,7 @@
         "坚持"
       ],
       "article_ids": [
-        71
+        69
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-17/10750711.shtml"
@@ -697,50 +737,6 @@
         "title": "日本推进修订“安保三文件” 多方反对松动“无核三原则”-中新网"
       },
       "importance": 0.518
-    },
-    {
-      "id": "e16",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 25.17,
-      "source_tier": "tech",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "TechCrunch"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Crux raises $100M Series C to help finance energy for the AI buildout",
-      "keywords": [
-        "thenergy",
-        "and",
-        "toforaiseseries",
-        "inew",
-        "crux",
-        "athat"
-      ],
-      "article_ids": [
-        73
-      ],
-      "urls": [
-        "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
-      ],
-      "titles": [
-        "Crux raises $100M Series C to help finance energy for the AI buildout"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Blast at Serbian explosives factory kills 11, injures over 1,700"
-      },
-      "importance": 0.408
     },
     {
       "id": "e17",
@@ -771,7 +767,7 @@
         "官方"
       ],
       "article_ids": [
-        68
+        66
       ],
       "urls": [
         "https://news.mydrivers.com/1/1174/1174241.htm"
@@ -816,7 +812,7 @@
         "in"
       ],
       "article_ids": [
-        10
+        11
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html"
@@ -904,7 +900,7 @@
         "russianst"
       ],
       "article_ids": [
-        37
+        36
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/switzerland-indicts-two-russians-over-cyberattacks-on-companies"
@@ -948,7 +944,7 @@
         "huang"
       ],
       "article_ids": [
-        35
+        34
       ],
       "urls": [
         "https://www.straitstimes.com/world/united-states/lutnick-says-alice-huang-chinese-businesswoman-in-nvidia-scandal-will-soon-be-indicted"
@@ -993,7 +989,7 @@
         "andatat"
       ],
       "article_ids": [
-        50
+        49
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html"
@@ -1038,7 +1034,7 @@
         "快科"
       ],
       "article_ids": [
-        75
+        72
       ],
       "urls": [
         "https://news.mydrivers.com/1/1174/1174240.htm"
@@ -1055,51 +1051,6 @@
     },
     {
       "id": "e24",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 23.62,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "NPR World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
-      "keywords": [
-        "the",
-        "tof",
-        "and",
-        "u.s.",
-        "thathisaid",
-        "cubabout"
-      ],
-      "article_ids": [
-        18
-      ],
-      "urls": [
-        "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners"
-      ],
-      "titles": [
-        "Amid U.S. pressure, Cuba agrees to release over 700 prisoners"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e25",
       "category": "politics",
       "tags": [
         "politics"
@@ -1127,7 +1078,7 @@
         "government"
       ],
       "article_ids": [
-        70
+        68
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
@@ -1143,7 +1094,7 @@
       "importance": 0.318
     },
     {
-      "id": "e26",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech",
@@ -1188,7 +1139,7 @@
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1216,7 +1167,7 @@
         "about"
       ],
       "article_ids": [
-        12
+        13
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html"
@@ -1232,51 +1183,7 @@
       "importance": 0.408
     },
     {
-      "id": "e28",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "JPMorgan wealth management advisors get small army of AI agents",
-      "keywords": [
-        "tofor",
-        "the",
-        "and",
-        "advisors",
-        "agents",
-        "jpmorgan"
-      ],
-      "article_ids": [
-        48
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
-      ],
-      "titles": [
-        "JPMorgan wealth management advisors get small army of AI agents"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e29",
+      "id": "e27",
       "category": "tech",
       "tags": [
         "tech"
@@ -1317,7 +1224,7 @@
       "importance": 0.0
     },
     {
-      "id": "e30",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics",
@@ -1362,7 +1269,7 @@
       "importance": 0.318
     },
     {
-      "id": "e31",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -1390,7 +1297,7 @@
         "thatheir"
       ],
       "article_ids": [
-        45
+        44
       ],
       "urls": [
         "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/"
@@ -1406,7 +1313,7 @@
       "importance": 0.318
     },
     {
-      "id": "e32",
+      "id": "e30",
       "category": "tech",
       "tags": [
         "tech"
@@ -1434,7 +1341,7 @@
         "mexicon"
       ],
       "article_ids": [
-        42
+        41
       ],
       "urls": [
         "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez"
@@ -1450,51 +1357,7 @@
       "importance": 0.408
     },
     {
-      "id": "e33",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 21.7,
-      "source_tier": "tech",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "TechCrunch"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Frontier labs aren't opening up AI chatbots for user safety testing",
-      "keywords": [
-        "tofor",
-        "and",
-        "thevaluatorsafety",
-        "ainot",
-        "access",
-        "are"
-      ],
-      "article_ids": [
-        25
-      ],
-      "urls": [
-        "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
-      ],
-      "titles": [
-        "Frontier labs aren't opening up AI chatbots for user safety testing"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e34",
+      "id": "e31",
       "category": "tech",
       "tags": [
         "tech"
@@ -1522,7 +1385,7 @@
         "it"
       ],
       "article_ids": [
-        26
+        25
       ],
       "urls": [
         "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/"
@@ -1538,7 +1401,7 @@
       "importance": 0.408
     },
     {
-      "id": "e35",
+      "id": "e32",
       "category": "tech",
       "tags": [
         "tech"
@@ -1566,7 +1429,7 @@
         "munitionsystem"
       ],
       "article_ids": [
-        52
+        51
       ],
       "urls": [
         "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/"
@@ -1582,7 +1445,7 @@
       "importance": 0.408
     },
     {
-      "id": "e36",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1610,8 +1473,8 @@
         "that"
       ],
       "article_ids": [
-        69,
-        74
+        67,
+        71
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/17/ukraine-war-russia-society-resilience-economy-recruitment/",
@@ -1629,7 +1492,7 @@
       "importance": 0.402
     },
     {
-      "id": "e37",
+      "id": "e34",
       "category": "tech",
       "tags": [
         "tech"
@@ -1673,7 +1536,7 @@
       "importance": 0.408
     },
     {
-      "id": "e38",
+      "id": "e35",
       "category": "tech",
       "tags": [
         "tech"
@@ -1701,7 +1564,7 @@
         "modelsource"
       ],
       "article_ids": [
-        44
+        43
       ],
       "urls": [
         "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
@@ -1717,7 +1580,7 @@
       "importance": 0.408
     },
     {
-      "id": "e39",
+      "id": "e36",
       "category": "tech",
       "tags": [
         "tech",
@@ -1746,7 +1609,7 @@
         "with"
       ],
       "article_ids": [
-        64
+        63
       ],
       "urls": [
         "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
@@ -1762,48 +1625,7 @@
       "importance": 0.408
     },
     {
-      "id": "e40",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 20.59,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Solidot"
-      ],
-      "freshness": 0.25,
-      "representative_title": "几乎没多少人吃了足够的水果",
-      "keywords": [
-        "水果摄",
-        "摄入量",
-        "多少人吃了足够的水",
-        "健康",
-        "所有",
-        "几乎没多"
-      ],
-      "article_ids": [
-        19
-      ],
-      "urls": [
-        "https://www.solidot.org/story?sid=86196"
-      ],
-      "titles": [
-        "几乎没多少人吃了足够的水果"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e41",
+      "id": "e37",
       "category": "tech",
       "tags": [
         "tech"
@@ -1847,7 +1669,7 @@
       "importance": 0.408
     },
     {
-      "id": "e42",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics",
@@ -1892,7 +1714,7 @@
       "importance": 0.318
     },
     {
-      "id": "e43",
+      "id": "e39",
       "category": "politics",
       "tags": [
         "politics"
@@ -1920,7 +1742,7 @@
         "france"
       ],
       "article_ids": [
-        46
+        45
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/au-revoir-france-born-pandas-head-to-china"
@@ -1936,7 +1758,7 @@
       "importance": 0.318
     },
     {
-      "id": "e44",
+      "id": "e40",
       "category": "politics",
       "tags": [
         "politics",
@@ -1965,7 +1787,7 @@
         "intown"
       ],
       "article_ids": [
-        49
+        48
       ],
       "urls": [
         "https://www.politico.eu/article/european-space-agency-esa-orbit-rockets/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1981,51 +1803,7 @@
       "importance": 0.318
     },
     {
-      "id": "e45",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNBC Top News"
-      ],
-      "freshness": 0.25,
-      "representative_title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
-      "keywords": [
-        "the",
-        "tofor",
-        "accountspacex",
-        "sharesaid",
-        "trump",
-        "musk"
-      ],
-      "article_ids": [
-        53
-      ],
-      "urls": [
-        "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html"
-      ],
-      "titles": [
-        "SpaceX shares could reach Trump Accounts Tuesday, Musk says"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Trump wants Poland in the G20. Russia is standing in the way."
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e46",
+      "id": "e41",
       "category": "other",
       "tags": [],
       "score": 20.34,
@@ -2051,7 +1829,7 @@
         "une"
       ],
       "article_ids": [
-        60
+        59
       ],
       "urls": [
         "https://www.politico.eu/article/bruxelles-inflige-a-tiktok-une-amende-record-de-19-milliard-deuros/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -2067,7 +1845,7 @@
       "importance": 0.219
     },
     {
-      "id": "e47",
+      "id": "e42",
       "category": "politics",
       "tags": [
         "politics",
@@ -2109,7 +1887,7 @@
       "importance": 0.0
     },
     {
-      "id": "e48",
+      "id": "e43",
       "category": "tech",
       "tags": [
         "tech"
@@ -2150,7 +1928,7 @@
       "importance": 0.0
     },
     {
-      "id": "e49",
+      "id": "e44",
       "category": "tech",
       "tags": [
         "tech"
@@ -2178,7 +1956,7 @@
         "视频"
       ],
       "article_ids": [
-        40
+        39
       ],
       "urls": [
         "https://www.ifanr.com/1702267?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2194,7 +1972,7 @@
       "importance": 0.408
     },
     {
-      "id": "e50",
+      "id": "e45",
       "category": "politics",
       "tags": [
         "politics"
@@ -2238,7 +2016,7 @@
       "importance": 0.318
     },
     {
-      "id": "e51",
+      "id": "e46",
       "category": "politics",
       "tags": [
         "politics",
@@ -2283,7 +2061,52 @@
       "importance": 0.318
     },
     {
-      "id": "e52",
+      "id": "e47",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Cuba in Washington’s crosshairs as U.S. focus intensifies on Havana",
+      "keywords": [
+        "the",
+        "tofocus",
+        "u.s.",
+        "in",
+        "cuband",
+        "on"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio"
+      ],
+      "titles": [
+        "Cuba in Washington’s crosshairs as U.S. focus intensifies on Havana"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e48",
       "category": "politics",
       "tags": [
         "politics"
@@ -2327,7 +2150,7 @@
       "importance": 0.318
     },
     {
-      "id": "e53",
+      "id": "e49",
       "category": "other",
       "tags": [],
       "score": 19.18,
@@ -2366,7 +2189,7 @@
       "importance": 0.0
     },
     {
-      "id": "e54",
+      "id": "e50",
       "category": "other",
       "tags": [],
       "score": 19.18,
@@ -2392,7 +2215,7 @@
         "中东部"
       ],
       "article_ids": [
-        62
+        61
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-17/10750679.shtml"
@@ -2405,7 +2228,7 @@
       "importance": 0.0
     },
     {
-      "id": "e55",
+      "id": "e51",
       "category": "politics",
       "tags": [
         "politics"
@@ -2433,7 +2256,7 @@
         "said"
       ],
       "article_ids": [
-        41
+        40
       ],
       "urls": [
         "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/"
@@ -2449,7 +2272,7 @@
       "importance": 0.318
     },
     {
-      "id": "e56",
+      "id": "e52",
       "category": "tech",
       "tags": [
         "tech"
@@ -2477,7 +2300,7 @@
         "分布"
       ],
       "article_ids": [
-        55
+        53
       ],
       "urls": [
         "https://www.ifanr.com/1701882?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2490,7 +2313,7 @@
       "importance": 0.0
     },
     {
-      "id": "e57",
+      "id": "e53",
       "category": "politics",
       "tags": [
         "politics"
@@ -2518,7 +2341,7 @@
         "galaxy"
       ],
       "article_ids": [
-        66
+        64
       ],
       "urls": [
         "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/"
@@ -2534,7 +2357,7 @@
       "importance": 0.318
     },
     {
-      "id": "e58",
+      "id": "e54",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -2560,7 +2383,7 @@
         "xcd"
       ],
       "article_ids": [
-        11
+        12
       ],
       "urls": [
         "https://www.ifanr.com/1701692?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2573,7 +2396,7 @@
       "importance": 0.0
     },
     {
-      "id": "e59",
+      "id": "e55",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -2599,7 +2422,7 @@
         "中国团"
       ],
       "article_ids": [
-        61
+        60
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86198"
@@ -2612,7 +2435,7 @@
       "importance": 0.0
     },
     {
-      "id": "e60",
+      "id": "e56",
       "category": "politics",
       "tags": [
         "politics"
@@ -2640,7 +2463,7 @@
         "infrastructure"
       ],
       "article_ids": [
-        72
+        70
       ],
       "urls": [
         "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/"
@@ -2656,7 +2479,7 @@
       "importance": 0.318
     },
     {
-      "id": "e61",
+      "id": "e57",
       "category": "politics",
       "tags": [
         "politics",
@@ -2685,7 +2508,7 @@
         "itseas"
       ],
       "article_ids": [
-        78
+        75
       ],
       "urls": [
         "https://www.atlanticcouncil.org/blogs/turkeysource/turkey-and-romania-black-sea-defense-partnership/"
@@ -2701,7 +2524,7 @@
       "importance": 0.318
     },
     {
-      "id": "e62",
+      "id": "e58",
       "category": "other",
       "tags": [],
       "score": 17.54,
@@ -2727,7 +2550,7 @@
         "in"
       ],
       "article_ids": [
-        15
+        16
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict"
@@ -2743,7 +2566,7 @@
       "importance": 0.219
     },
     {
-      "id": "e63",
+      "id": "e59",
       "category": "finance",
       "tags": [
         "finance"
@@ -2787,7 +2610,7 @@
       "importance": 0.273
     },
     {
-      "id": "e64",
+      "id": "e60",
       "category": "finance",
       "tags": [
         "finance",
@@ -2816,7 +2639,7 @@
         "创新发"
       ],
       "article_ids": [
-        58
+        56
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-17/10750686.shtml"
@@ -2829,7 +2652,7 @@
       "importance": 0.0
     },
     {
-      "id": "e65",
+      "id": "e61",
       "category": "tech",
       "tags": [
         "tech",
@@ -2858,7 +2681,7 @@
         "经济"
       ],
       "article_ids": [
-        77
+        74
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-17/10750709.shtml"
@@ -2871,7 +2694,46 @@
       "importance": 0.0
     },
     {
-      "id": "e66",
+      "id": "e62",
+      "category": "other",
+      "tags": [],
+      "score": 15.75,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "几乎没多少人吃了足够的水果",
+      "keywords": [
+        "水果摄",
+        "摄入量",
+        "多少人吃了足够的水",
+        "健康",
+        "所有",
+        "几乎没多"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86196"
+      ],
+      "titles": [
+        "几乎没多少人吃了足够的水果"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e63",
       "category": "other",
       "tags": [],
       "score": 14.32,
@@ -2897,7 +2759,7 @@
         "切换离"
       ],
       "article_ids": [
-        67
+        65
       ],
       "urls": [
         "https://www.ithome.com/1/043/781.htm"
@@ -2910,7 +2772,7 @@
       "importance": 0.0
     },
     {
-      "id": "e67",
+      "id": "e64",
       "category": "other",
       "tags": [],
       "score": 13.23,
