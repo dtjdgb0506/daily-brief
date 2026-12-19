@@ -1,0 +1,1899 @@
+{
+  "generated_at": "2026-12-20T06:52:31",
+  "run_date": "2026-12-20",
+  "window_hours": 24,
+  "content_day": "2026-12-19",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-19 当天：49/74 篇）",
+  "article_total": 49,
+  "event_total": 44,
+  "selected": [
+    "e7",
+    "e8",
+    "e10",
+    "e11",
+    "e13"
+  ],
+  "followup": "e5",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 29.54,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "keywords": [
+        "on",
+        "thexit",
+        "in",
+        "of",
+        "israelisrael",
+        "lebanon"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
+      ],
+      "titles": [
+        "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "Atiku Abubakar convoy attack in Rivers state"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e2",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 28.51,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "蔡磊称渐冻症是可以被干预被阻止的：受试者用药后病情按下暂停键--快科技--科技改变未来",
+      "keywords": [
+        "渐冻症患",
+        "科技",
+        "蔡磊称渐",
+        "快科",
+        "患者",
+        "病情"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1174/1174655.htm"
+      ],
+      "titles": [
+        "蔡磊称渐冻症是可以被干预被阻止的：受试者用药后病情按下暂停键--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "安徽又攒了个局 这次不造车 只算账--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Cuban healthcare, in intensive care: ‘Life is no longer a human right’",
+      "keywords": [
+        "the",
+        "ino",
+        "tofor",
+        "and",
+        "is",
+        "whicher"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-12-19/cuban-healthcare-in-intensive-care-life-is-no-longer-a-human-right.html"
+      ],
+      "titles": [
+        "Cuban healthcare, in intensive care: ‘Life is no longer a human right’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "keywords": [
+        "on",
+        "occupiedaily",
+        "westightens",
+        "jerusalem",
+        "israelaunch",
+        "grip"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
+      ],
+      "titles": [
+        "Jerusalem Daily: Israel tightens grip on occupied West Bank"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-19",
+        "title": "Dunesday: US fans celebrate as blockbuster films released on same day"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.32,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "大量日本民众举行集会反对通过新版“安保三文件”-中新网",
+      "keywords": [
+        "日本政",
+        "集会参加者",
+        "政府",
+        "民众举",
+        "反对通",
+        "本民"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-19/10751785.shtml"
+      ],
+      "titles": [
+        "大量日本民众举行集会反对通过新版“安保三文件”-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-17",
+        "title": "国际观察：舆论操弄背后，是日本安保政策的危险转向-中新网"
+      },
+      "importance": 0.518
+    },
+    {
+      "id": "e6",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "10岁女孩拿12700元买苹果18手机 妈妈要求退货遭拒：没苹果ID店员帮忙激活--快科技--科技改变未来",
+      "keywords": [
+        "手机",
+        "苹果",
+        "科技",
+        "快科",
+        "监护人",
+        "店员"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1174/1174657.htm"
+      ],
+      "titles": [
+        "10岁女孩拿12700元买苹果18手机 妈妈要求退货遭拒：没苹果ID店员帮忙激活--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "安徽又攒了个局 这次不造车 只算账--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "keywords": [
+        "thearthshothisydney",
+        "of",
+        "inext",
+        "ton",
+        "prizenvironmental",
+        "year"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Sydney to host William's environmental Earthshot Prize in 2027"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e8",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+      "keywords": [
+        "the",
+        "tof",
+        "inew",
+        "israel",
+        "andepartmenthrough",
+        "administration"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+      ],
+      "titles": [
+        "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e9",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Secure 3.0 retirement savings proposals Congress may consider in 2027",
+      "keywords": [
+        "the",
+        "tofor",
+        "retirementhat",
+        "and",
+        "in",
+        "savingsecure"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
+      ],
+      "titles": [
+        "Secure 3.0 retirement savings proposals Congress may consider in 2027"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "Atiku Abubakar convoy attack in Rivers state"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e10",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 23.62,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "SCMP"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
+      "keywords": [
+        "thexpands",
+        "chinaircraftof",
+        "carrier",
+        "fujian",
+        "with",
+        "missile"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile"
+      ],
+      "titles": [
+        "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ein Spaziergang mit Jette Nietzard",
+      "keywords": [
+        "undaspaziergang",
+        "dieindig.",
+        "derixab",
+        "mit",
+        "nietzard",
+        "jettesichintergr"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.politico.eu/podcast/berlin-playbook-podcast/ein-spaziergang-mit-jette-nietzard/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Ein Spaziergang mit Jette Nietzard"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e12",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 21.82,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "解读中央经济工作会议：进出口增长如何延续？-中新网",
+      "keywords": [
+        "经济工",
+        "工作会议",
+        "出口增",
+        "中央经",
+        "进出",
+        "增长如何延续"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml"
+      ],
+      "titles": [
+        "解读中央经济工作会议：进出口增长如何延续？-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-17",
+        "title": "解读中央经济工作会议：新动能“新”在哪-中新网"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "What Colossal didn't say about its dire wolves",
+      "keywords": [
+        "thedits",
+        "andire",
+        "inewolf",
+        "thato",
+        "ofrom",
+        "colossaloizosaid"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+      ],
+      "titles": [
+        "What Colossal didn't say about its dire wolves"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Cybersecurity leaders are not alright",
+      "keywords": [
+        "the",
+        "and",
+        "ofor",
+        "tonotools",
+        "cybersecurity",
+        "that"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+      ],
+      "titles": [
+        "Cybersecurity leaders are not alright"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e15",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "keywords": [
+        "the",
+        "in",
+        "and",
+        "tof",
+        "ukraine",
+        "carussiattack"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "Atiku Abubakar convoy attack in Rivers state"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e16",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Renfe cyberattack exposes customer data",
+      "keywords": [
+        "andatasaid",
+        "tofrom",
+        "by",
+        "inumberspain",
+        "thexposes",
+        "renfe"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/spains-rail-operator-renfe-hit-by-cyberattack"
+      ],
+      "titles": [
+        "Renfe cyberattack exposes customer data"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e17",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ukraine hits Ilsky oil refinery in Russia",
+      "keywords": [
+        "the",
+        "in",
+        "russiandrone",
+        "refinery",
+        "saidec",
+        "oil"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/ukraine-says-it-hit-oil-refinery-in-southern-russia-while-three-injured-in-drone-attacks"
+      ],
+      "titles": [
+        "Ukraine hits Ilsky oil refinery in Russia"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "Atiku Abubakar convoy attack in Rivers state"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e18",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Three ships hit by drones off Romania’s Black Sea coast",
+      "keywords": [
+        "the",
+        "of",
+        "by",
+        "seandronesecurity",
+        "romanian",
+        "romaniauthoritiesaidrone"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Three ships hit by drones off Romania’s Black Sea coast"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e19",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
+      "keywords": [
+        "the",
+        "ofatally",
+        "andaughter",
+        "twone",
+        "washoto",
+        "in"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting"
+      ],
+      "titles": [
+        "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "Atiku Abubakar convoy attack in Rivers state"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e20",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Syria, Nepal call for UN probe into peacekeeper killings",
+      "keywords": [
+        "the",
+        "andec",
+        "inepal",
+        "un",
+        "ton",
+        "syria"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers"
+      ],
+      "titles": [
+        "Syria, Nepal call for UN probe into peacekeeper killings"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Brazil’s inequality paradox: A billionaire boom as poverty edges down",
+      "keywords": [
+        "the",
+        "inothose",
+        "of",
+        "ton",
+        "andown",
+        "brazil"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-12-19/brazils-inequality-paradox-a-billionaire-boom-as-poverty-edges-down.html"
+      ],
+      "titles": [
+        "Brazil’s inequality paradox: A billionaire boom as poverty edges down"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e22",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "keywords": [
+        "the",
+        "tofilm",
+        "in",
+        "andune",
+        "for",
+        "chinafter"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Dune distributor apologises for costume designer's comments after China premiere cancelled"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "Atiku Abubakar convoy attack in Rivers state"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e23",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.22,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+      "keywords": [
+        "ai",
+        "openai",
+        "视频",
+        "gpt-live-1.2",
+        "模型",
+        "chatgpt"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "OpenAI 发布扩展黎曼猜想证明"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e24",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.22,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+      "keywords": [
+        "model",
+        "特斯拉价",
+        "价格正上",
+        "新车还贵",
+        "马斯克",
+        "二手特"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.ithome.com/1/044/629.htm"
+      ],
+      "titles": [
+        "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e25",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.0,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Defense One"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Pentagon’s promises, Congress' inaction have arms makers in limbo",
+      "keywords": [
+        "the",
+        "tofor",
+        "inot",
+        "andefense",
+        "ithat",
+        "itsaid"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/"
+      ],
+      "titles": [
+        "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e26",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 19.99,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Costa Rica extradites cocaine trafficking suspect to US",
+      "keywords": [
+        "thextraditesuspectam",
+        "tof",
+        "costandrug",
+        "ususpected",
+        "ricasaid",
+        "trafficking"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/costa-rica-extradites-suspected-drug-trafficking-ringleader-to-us"
+      ],
+      "titles": [
+        "Costa Rica extradites cocaine trafficking suspect to US"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e27",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中外专家共议具身智能落地“最后一公里”-中新网",
+      "keywords": [
+        "机器人形",
+        "智能落",
+        "具身智",
+        "北京",
+        "专家共议具",
+        "落地"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml"
+      ],
+      "titles": [
+        "中外专家共议具身智能落地“最后一公里”-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A promise of hope for the beleaguered widows of Kenya",
+      "keywords": [
+        "the",
+        "ofor",
+        "ton",
+        "her",
+        "and",
+        "she"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+      ],
+      "titles": [
+        "A promise of hope for the beleaguered widows of Kenya"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The year Venezuela changed hands but remained in the dark",
+      "keywords": [
+        "the",
+        "in",
+        "ofor",
+        "and",
+        "ton",
+        "withe"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-12-19/the-year-venezuela-changed-hands-but-remained-in-the-dark.html"
+      ],
+      "titles": [
+        "The year Venezuela changed hands but remained in the dark"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "Atiku Abubakar convoy attack in Rivers state"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e30",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.27,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump aims to cement lax methane rules for oil and gas",
+      "keywords": [
+        "themissionsaid",
+        "tofrom",
+        "and",
+        "methane",
+        "forules",
+        "trump"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+      ],
+      "titles": [
+        "Trump aims to cement lax methane rules for oil and gas"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e31",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 19.09,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics",
+      "keywords": [
+        "thenergy",
+        "ofor",
+        "and",
+        "nuclear",
+        "inot",
+        "ton"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/uzbekistans-nuclear-gamble-money-water-and-geopolitics/"
+      ],
+      "titles": [
+        "Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e32",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.08,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
+      "keywords": [
+        "the",
+        "and",
+        "on",
+        "in",
+        "toforetail",
+        "bexton"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham"
+      ],
+      "titles": [
+        "Shoplifter jailed for using homemade flame-thrower on supermarket staff"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-14",
+        "title": "Atiku Abubakar convoy attack in Rivers state"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e33",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+      "keywords": [
+        "gemini",
+        "模型",
+        "helium",
+        "ai",
+        "谷歌",
+        "任务"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "DeepSeek首次明牌！新一代模型昇腾与英伟达联合训练--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.35,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "keywords": [
+        "thexposuresome",
+        "ofor",
+        "andatas",
+        "tor",
+        "have",
+        "in"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
+      ],
+      "titles": [
+        "Celebrities Aren’t the Worst Part of the Border Control Data Exposures"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "Several killed as five-storey building collapses in DR Congo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e35",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Rise of the Pro-Aiko Movement and the Future of Japan’s Monarchy",
+      "keywords": [
+        "themperor",
+        "ofemale",
+        "and",
+        "to",
+        "imperial",
+        "isuccession."
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/the-rise-of-the-pro-aiko-movement-and-the-future-of-japans-monarchy/"
+      ],
+      "titles": [
+        "The Rise of the Pro-Aiko Movement and the Future of Japan’s Monarchy"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e36",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+      "keywords": [
+        "thearly",
+        "andefense",
+        "missile",
+        "in",
+        "ofor",
+        "u.s."
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/"
+      ],
+      "titles": [
+        "Missile Defense Lessons From the Iran War for the Pacific Theater"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e37",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Canada Follows Japan in Reforming Intelligence Service",
+      "keywords": [
+        "theconomicollection",
+        "ofrom",
+        "and",
+        "canadas",
+        "iservice",
+        "in"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/canada-follows-japan-in-reforming-intelligence-service/"
+      ],
+      "titles": [
+        "Canada Follows Japan in Reforming Intelligence Service"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e38",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 18.17,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "What to do when you feel weird about a friend’s big work win",
+      "keywords": [
+        "tofeel",
+        "you",
+        "the",
+        "your",
+        "ithatheir",
+        "canews"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html"
+      ],
+      "titles": [
+        "What to do when you feel weird about a friend’s big work win"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e39",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本推动在菲律宾建“神风特攻队”纪念设施 以“和平”之名美化侵略-中新网",
+      "keywords": [
+        "日本政",
+        "菲律宾",
+        "特攻队",
+        "神风特",
+        "设施",
+        "侵略"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-19/10751779.shtml"
+      ],
+      "titles": [
+        "日本推动在菲律宾建“神风特攻队”纪念设施 以“和平”之名美化侵略-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e40",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "一边喊缺钱 一边扩舰队：日本打的什么算盘？-中新网",
+      "keywords": [
+        "日本打的什",
+        "一边喊缺",
+        "缺钱",
+        "舰队",
+        "宙斯盾",
+        "海上"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-19/10751787.shtml"
+      ],
+      "titles": [
+        "一边喊缺钱 一边扩舰队：日本打的什么算盘？-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e41",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "7名军人在俄军方医院火灾中死亡-中新网",
+      "keywords": [
+        "名军人在俄军",
+        "医院火",
+        "死亡",
+        "军方医",
+        "火灾中死",
+        "中新网"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml"
+      ],
+      "titles": [
+        "7名军人在俄军方医院火灾中死亡-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "菲律宾中部发现130只死亡海龟 死因仍待查明-中新网"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e42",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 15.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 2
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）-中新网",
+      "keywords": [
+        "计算机",
+        "科学",
+        "我国家",
+        "量子计",
+        "极地",
+        "卫星"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml"
+      ],
+      "titles": [
+        "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e43",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "一名女性在冬天会进入类冬眠状态",
+      "keywords": [
+        "冬眠状态",
+        "类冬天会进",
+        "在冬季",
+        "进入类",
+        "一名女性在",
+        "所有"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86210"
+      ],
+      "titles": [
+        "一名女性在冬天会进入类冬眠状态"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e44",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 13.74,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 2
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”-中新网",
+      "keywords": [
+        "邮政行",
+        "快递服",
+        "服务",
+        "增长",
+        "寄递业",
+        "行业务"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml"
+      ],
+      "titles": [
+        "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
