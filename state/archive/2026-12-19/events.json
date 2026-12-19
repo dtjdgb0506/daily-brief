@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T06:53:14",
+  "generated_at": "2026-12-19T09:45:46",
   "run_date": "2026-12-19",
   "window_hours": 24,
   "content_day": "2026-12-18",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-18 当天：65/77 篇）",
-  "article_total": 65,
-  "event_total": 60,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-18 当天：69/81 篇）",
+  "article_total": 69,
+  "event_total": 63,
   "selected": [
-    "e5",
-    "e17",
-    "e18",
-    "e24",
-    "e37"
+    "e6",
+    "e20",
+    "e21",
+    "e27",
+    "e40"
   ],
-  "followup": "e4",
+  "followup": "e3",
   "warnings": [
     "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
   ],
@@ -50,9 +50,9 @@
         "germany"
       ],
       "article_ids": [
-        31,
-        50,
-        60
+        33,
+        54,
+        64
       ],
       "urls": [
         "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -100,7 +100,7 @@
         "and"
       ],
       "article_ids": [
-        0
+        1
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html"
@@ -117,6 +117,99 @@
     },
     {
       "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 30.62,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "keywords": [
+        "the",
+        "andocumentary",
+        "was",
+        "of",
+        "ton",
+        "thatimberlake"
+      ],
+      "article_ids": [
+        2,
+        40
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+        "https://english.elpais.com/people/2026-12-18/justin-timberlakes-painful-documentary-revelation-i-was-abused.html"
+      ],
+      "titles": [
+        "Justin Timberlake tells documentary he was abused as a toddler",
+        "Justin Timberlake’s painful documentary revelation: ‘I was abused’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Will the UN enter the new year without a secretary-general?"
+      },
+      "importance": 0.492
+    },
+    {
+      "id": "e4",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 29.81,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "车圈召回王！福特因气囊召回超34万辆Mustang 年内总召回已破1500万台--快科技--科技改变未来",
+      "keywords": [
+        "召回超",
+        "福特因气",
+        "科技",
+        "气囊召",
+        "万辆",
+        "快科"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1174/1174535.htm"
+      ],
+      "titles": [
+        "车圈召回王！福特因气囊召回超34万辆Mustang 年内总召回已破1500万台--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "杨利伟：关键性技术已突破 2030 年前定会看到我国航天员在月球上！ 揭秘一趟登月怎么飞--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e5",
       "category": "politics",
       "tags": [
         "politics",
@@ -145,7 +238,7 @@
         "mauritius"
       ],
       "article_ids": [
-        28
+        30
       ],
       "urls": [
         "https://www.politico.eu/article/mauritius-push-chagos-islands-deal-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -161,56 +254,7 @@
       "importance": 0.318
     },
     {
-      "id": "e4",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 29.22,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World",
-        "El Pais EN"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "keywords": [
-        "the",
-        "andocumentary",
-        "was",
-        "of",
-        "ton",
-        "thatimberlake"
-      ],
-      "article_ids": [
-        1,
-        37
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-        "https://english.elpais.com/people/2026-12-18/justin-timberlakes-painful-documentary-revelation-i-was-abused.html"
-      ],
-      "titles": [
-        "Justin Timberlake tells documentary he was abused as a toddler",
-        "Justin Timberlake’s painful documentary revelation: ‘I was abused’"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-13",
-        "title": "Will the UN enter the new year without a secretary-general?"
-      },
-      "importance": 0.492
-    },
-    {
-      "id": "e5",
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech",
@@ -239,7 +283,7 @@
         "亿美"
       ],
       "article_ids": [
-        3
+        4
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86206"
@@ -252,7 +296,7 @@
       "importance": 0.0
     },
     {
-      "id": "e6",
+      "id": "e7",
       "category": "politics",
       "tags": [
         "politics"
@@ -280,7 +324,7 @@
         "forussia"
       ],
       "article_ids": [
-        44
+        47
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/ukraines-zelenskiy-says-he-will-continue-to-push-for-us-support"
@@ -296,7 +340,7 @@
       "importance": 0.318
     },
     {
-      "id": "e7",
+      "id": "e8",
       "category": "politics",
       "tags": [
         "politics"
@@ -324,7 +368,7 @@
         "history"
       ],
       "article_ids": [
-        22
+        23
       ],
       "urls": [
         "https://thediplomat.com/2026/12/why-china-banned-the-1644-view-of-history/"
@@ -340,7 +384,7 @@
       "importance": 0.318
     },
     {
-      "id": "e8",
+      "id": "e9",
       "category": "finance",
       "tags": [
         "finance"
@@ -368,7 +412,7 @@
         "company"
       ],
       "article_ids": [
-        29
+        31
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
@@ -384,7 +428,7 @@
       "importance": 0.273
     },
     {
-      "id": "e9",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech"
@@ -412,7 +456,7 @@
         "一代"
       ],
       "article_ids": [
-        59
+        63
       ],
       "urls": [
         "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -428,7 +472,7 @@
       "importance": 0.408
     },
     {
-      "id": "e10",
+      "id": "e11",
       "category": "finance",
       "tags": [
         "finance"
@@ -456,7 +500,7 @@
         "is"
       ],
       "article_ids": [
-        12
+        13
       ],
       "urls": [
         "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected"
@@ -472,7 +516,7 @@
       "importance": 0.273
     },
     {
-      "id": "e11",
+      "id": "e12",
       "category": "finance",
       "tags": [
         "finance"
@@ -500,7 +544,7 @@
         "thathan"
       ],
       "article_ids": [
-        16
+        17
       ],
       "urls": [
         "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
@@ -516,7 +560,52 @@
       "importance": 0.273
     },
     {
-      "id": "e12",
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 25.95,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "What’s next for Nvidia after Lutnick’s grilling in Congress Stock Chart Icon",
+      "keywords": [
+        "the",
+        "and",
+        "invidiastock",
+        "onexthathursday",
+        "for",
+        "tof"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+      ],
+      "titles": [
+        "What’s next for Nvidia after Lutnick’s grilling in Congress Stock Chart Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "Trump wants Poland in the G20. Russia is standing in the way."
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e14",
       "category": "tech",
       "tags": [
         "tech"
@@ -544,7 +633,7 @@
         "ithrough"
       ],
       "article_ids": [
-        48
+        51
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
@@ -560,7 +649,7 @@
       "importance": 0.408
     },
     {
-      "id": "e13",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech"
@@ -588,7 +677,7 @@
         "基于华为昇"
       ],
       "article_ids": [
-        57
+        61
       ],
       "urls": [
         "https://www.ithome.com/1/044/341.htm"
@@ -604,7 +693,51 @@
       "importance": 0.408
     },
     {
-      "id": "e14",
+      "id": "e16",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 23.72,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "等了五年半才打八折：“全新”RTX 3070 Ti上市！竟比5060还贵--快科技--科技改变未来",
+      "keywords": [
+        "rtx",
+        "ti",
+        "科技",
+        "显卡",
+        "快科",
+        "上市"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1174/1174534.htm"
+      ],
+      "titles": [
+        "等了五年半才打八折：“全新”RTX 3070 Ti上市！竟比5060还贵--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-13",
+        "title": "杨利伟：关键性技术已突破 2030 年前定会看到我国航天员在月球上！ 揭秘一趟登月怎么飞--快科技--科技改变未来"
+      },
+      "importance": 0.473
+    },
+    {
+      "id": "e17",
       "category": "politics",
       "tags": [
         "politics"
@@ -633,8 +766,8 @@
         "in"
       ],
       "article_ids": [
-        21,
-        47
+        22,
+        50
       ],
       "urls": [
         "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
@@ -652,7 +785,7 @@
       "importance": 0.402
     },
     {
-      "id": "e15",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -680,7 +813,7 @@
         "is"
       ],
       "article_ids": [
-        20
+        21
       ],
       "urls": [
         "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
@@ -696,7 +829,7 @@
       "importance": 0.408
     },
     {
-      "id": "e16",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech"
@@ -724,7 +857,7 @@
         "floating"
       ],
       "article_ids": [
-        33
+        35
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/floating-data-centre-will-operate-off-norway-to-show-how-offshore-wind-could-power-ai"
@@ -740,7 +873,7 @@
       "importance": 0.408
     },
     {
-      "id": "e17",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -768,7 +901,7 @@
         "全新风云"
       ],
       "article_ids": [
-        8
+        9
       ],
       "urls": [
         "https://www.ithome.com/1/044/338.htm"
@@ -781,7 +914,7 @@
       "importance": 0.0
     },
     {
-      "id": "e18",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech"
@@ -809,7 +942,7 @@
         "情绪"
       ],
       "article_ids": [
-        25
+        26
       ],
       "urls": [
         "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -822,7 +955,7 @@
       "importance": 0.0
     },
     {
-      "id": "e19",
+      "id": "e22",
       "category": "tech",
       "tags": [
         "tech"
@@ -850,7 +983,7 @@
         "modelimited"
       ],
       "article_ids": [
-        6
+        7
       ],
       "urls": [
         "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
@@ -866,7 +999,7 @@
       "importance": 0.408
     },
     {
-      "id": "e20",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech"
@@ -894,7 +1027,7 @@
         "teche"
       ],
       "article_ids": [
-        30
+        32
       ],
       "urls": [
         "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
@@ -910,7 +1043,7 @@
       "importance": 0.408
     },
     {
-      "id": "e21",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics"
@@ -938,7 +1071,7 @@
         "summitrumpresidentrade"
       ],
       "article_ids": [
-        58
+        62
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/18/g20-summit-trump-lula-brazil-canada-mexico/"
@@ -954,7 +1087,7 @@
       "importance": 0.318
     },
     {
-      "id": "e22",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech"
@@ -982,7 +1115,7 @@
         "andatas"
       ],
       "article_ids": [
-        26
+        27
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
@@ -998,7 +1131,7 @@
       "importance": 0.408
     },
     {
-      "id": "e23",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1026,7 +1159,7 @@
         "with"
       ],
       "article_ids": [
-        56
+        60
       ],
       "urls": [
         "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
@@ -1042,7 +1175,7 @@
       "importance": 0.408
     },
     {
-      "id": "e24",
+      "id": "e27",
       "category": "finance",
       "tags": [
         "finance"
@@ -1070,7 +1203,7 @@
         "安全"
       ],
       "article_ids": [
-        63
+        67
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml"
@@ -1083,7 +1216,7 @@
       "importance": 0.0
     },
     {
-      "id": "e25",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics"
@@ -1111,7 +1244,7 @@
         "inihilist"
       ],
       "article_ids": [
-        14
+        15
       ],
       "urls": [
         "https://www.straitstimes.com/world/us-designates-maniac-murder-cult-a-terrorist-organization"
@@ -1127,7 +1260,7 @@
       "importance": 0.318
     },
     {
-      "id": "e26",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -1155,7 +1288,7 @@
         "on"
       ],
       "article_ids": [
-        64
+        68
       ],
       "urls": [
         "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1171,7 +1304,7 @@
       "importance": 0.318
     },
     {
-      "id": "e27",
+      "id": "e30",
       "category": "tech",
       "tags": [
         "tech"
@@ -1199,7 +1332,7 @@
         "we"
       ],
       "article_ids": [
-        17
+        18
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/"
@@ -1215,7 +1348,7 @@
       "importance": 0.408
     },
     {
-      "id": "e28",
+      "id": "e31",
       "category": "tech",
       "tags": [
         "tech",
@@ -1244,7 +1377,7 @@
         "for"
       ],
       "article_ids": [
-        46
+        49
       ],
       "urls": [
         "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/"
@@ -1260,7 +1393,7 @@
       "importance": 0.408
     },
     {
-      "id": "e29",
+      "id": "e32",
       "category": "tech",
       "tags": [
         "tech",
@@ -1289,7 +1422,7 @@
         "订阅"
       ],
       "article_ids": [
-        2
+        3
       ],
       "urls": [
         "https://www.ifanr.com/1702556?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1302,7 +1435,7 @@
       "importance": 0.0
     },
     {
-      "id": "e30",
+      "id": "e33",
       "category": "tech",
       "tags": [
         "tech"
@@ -1330,7 +1463,7 @@
         "我的人"
       ],
       "article_ids": [
-        13
+        14
       ],
       "urls": [
         "https://www.ifanr.com/1702586?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1343,7 +1476,7 @@
       "importance": 0.0
     },
     {
-      "id": "e31",
+      "id": "e34",
       "category": "tech",
       "tags": [
         "tech",
@@ -1372,7 +1505,7 @@
         "brian"
       ],
       "article_ids": [
-        45
+        48
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/ai-cybersecurity-risks-productivity-drag-by-brian-judge-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1388,7 +1521,7 @@
       "importance": 0.408
     },
     {
-      "id": "e32",
+      "id": "e35",
       "category": "tech",
       "tags": [
         "tech",
@@ -1417,7 +1550,7 @@
         "press"
       ],
       "article_ids": [
-        52
+        56
       ],
       "urls": [
         "https://www.atlanticcouncil.org/insight-impact/in-the-news/yin-quoted-in-south-shore-press-on-further-chip-legislation-leading-beijing-to-reinstate-export-controls/"
@@ -1433,7 +1566,7 @@
       "importance": 0.408
     },
     {
-      "id": "e33",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics"
@@ -1461,7 +1594,7 @@
         "in"
       ],
       "article_ids": [
-        9
+        10
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss"
@@ -1477,7 +1610,7 @@
       "importance": 0.318
     },
     {
-      "id": "e34",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics",
@@ -1506,7 +1639,7 @@
         "inew"
       ],
       "article_ids": [
-        39
+        42
       ],
       "urls": [
         "https://www.politico.eu/article/eu-palm-oil-human-rights-deforestation-complaints-new-rules/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1522,7 +1655,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics"
@@ -1550,7 +1683,7 @@
         "ukraine"
       ],
       "article_ids": [
-        55
+        59
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
@@ -1566,7 +1699,7 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e39",
       "category": "finance",
       "tags": [
         "finance",
@@ -1595,7 +1728,7 @@
         "and"
       ],
       "article_ids": [
-        36
+        39
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
@@ -1611,7 +1744,7 @@
       "importance": 0.273
     },
     {
-      "id": "e37",
+      "id": "e40",
       "category": "finance",
       "tags": [
         "finance"
@@ -1639,7 +1772,7 @@
         "所有"
       ],
       "article_ids": [
-        53
+        57
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86209"
@@ -1652,7 +1785,7 @@
       "importance": 0.0
     },
     {
-      "id": "e38",
+      "id": "e41",
       "category": "tech",
       "tags": [
         "tech"
@@ -1680,7 +1813,7 @@
         "提供"
       ],
       "article_ids": [
-        38
+        41
       ],
       "urls": [
         "https://www.ithome.com/1/044/339.htm"
@@ -1693,7 +1826,7 @@
       "importance": 0.0
     },
     {
-      "id": "e39",
+      "id": "e42",
       "category": "tech",
       "tags": [
         "tech"
@@ -1721,7 +1854,7 @@
         "apple"
       ],
       "article_ids": [
-        62
+        66
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86208"
@@ -1734,7 +1867,7 @@
       "importance": 0.0
     },
     {
-      "id": "e40",
+      "id": "e43",
       "category": "politics",
       "tags": [
         "politics"
@@ -1762,7 +1895,7 @@
         "minister"
       ],
       "article_ids": [
-        10
+        11
       ],
       "urls": [
         "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
@@ -1778,7 +1911,7 @@
       "importance": 0.318
     },
     {
-      "id": "e41",
+      "id": "e44",
       "category": "politics",
       "tags": [
         "politics"
@@ -1806,7 +1939,7 @@
         "and"
       ],
       "article_ids": [
-        18
+        19
       ],
       "urls": [
         "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account"
@@ -1822,7 +1955,7 @@
       "importance": 0.318
     },
     {
-      "id": "e42",
+      "id": "e45",
       "category": "politics",
       "tags": [
         "politics",
@@ -1851,7 +1984,7 @@
         "melonithis"
       ],
       "article_ids": [
-        23
+        24
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral"
@@ -1867,7 +2000,7 @@
       "importance": 0.318
     },
     {
-      "id": "e43",
+      "id": "e46",
       "category": "politics",
       "tags": [
         "politics"
@@ -1895,7 +2028,7 @@
         "ton"
       ],
       "article_ids": [
-        35
+        37
       ],
       "urls": [
         "https://english.elpais.com/international/2026-12-18/is-haiti-the-latest-testing-ground-for-the-war-on-crime.html"
@@ -1911,7 +2044,7 @@
       "importance": 0.318
     },
     {
-      "id": "e44",
+      "id": "e47",
       "category": "politics",
       "tags": [
         "politics"
@@ -1939,7 +2072,7 @@
         "ton"
       ],
       "article_ids": [
-        41
+        44
       ],
       "urls": [
         "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
@@ -1955,7 +2088,7 @@
       "importance": 0.318
     },
     {
-      "id": "e45",
+      "id": "e48",
       "category": "politics",
       "tags": [
         "politics"
@@ -1983,7 +2116,7 @@
         "it"
       ],
       "article_ids": [
-        15
+        16
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
@@ -1999,7 +2132,7 @@
       "importance": 0.318
     },
     {
-      "id": "e46",
+      "id": "e49",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -2025,7 +2158,7 @@
         "圭亚那医"
       ],
       "article_ids": [
-        11
+        12
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-18/10751334.shtml"
@@ -2038,7 +2171,7 @@
       "importance": 0.0
     },
     {
-      "id": "e47",
+      "id": "e50",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -2056,15 +2189,15 @@
       "freshness": 0.25,
       "representative_title": "Linux Mint 27 释出",
       "keywords": [
+        "所有",
         "释出",
         "linux",
         "mint",
-        "所有",
         "举报专",
         "查看"
       ],
       "article_ids": [
-        24
+        25
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86207"
@@ -2077,7 +2210,7 @@
       "importance": 0.0
     },
     {
-      "id": "e48",
+      "id": "e51",
       "category": "politics",
       "tags": [
         "politics"
@@ -2105,7 +2238,7 @@
         "liviu"
       ],
       "article_ids": [
-        5
+        6
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/gaza-campus-proposal-focus-on-education-by-liviu-matei-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2121,7 +2254,7 @@
       "importance": 0.318
     },
     {
-      "id": "e49",
+      "id": "e52",
       "category": "politics",
       "tags": [
         "politics"
@@ -2149,7 +2282,7 @@
         "inow"
       ],
       "article_ids": [
-        27
+        29
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/russia-war-baltic-risk-is-low-by-carl-bildt-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2165,7 +2298,7 @@
       "importance": 0.318
     },
     {
-      "id": "e50",
+      "id": "e53",
       "category": "politics",
       "tags": [
         "politics"
@@ -2193,7 +2326,7 @@
         "ton"
       ],
       "article_ids": [
-        34
+        36
       ],
       "urls": [
         "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-us-south-korean-civil-nuclear-alliance/"
@@ -2209,7 +2342,7 @@
       "importance": 0.318
     },
     {
-      "id": "e51",
+      "id": "e54",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -2235,7 +2368,7 @@
         "内务部"
       ],
       "article_ids": [
-        40
+        43
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml"
@@ -2251,7 +2384,7 @@
       "importance": 0.219
     },
     {
-      "id": "e52",
+      "id": "e55",
       "category": "finance",
       "tags": [
         "finance"
@@ -2279,7 +2412,7 @@
         "sand"
       ],
       "article_ids": [
-        43
+        46
       ],
       "urls": [
         "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/"
@@ -2295,7 +2428,7 @@
       "importance": 0.273
     },
     {
-      "id": "e53",
+      "id": "e56",
       "category": "finance",
       "tags": [
         "finance",
@@ -2324,7 +2457,7 @@
         "incite"
       ],
       "article_ids": [
-        19
+        20
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2340,7 +2473,7 @@
       "importance": 0.273
     },
     {
-      "id": "e54",
+      "id": "e57",
       "category": "other",
       "tags": [],
       "score": 16.7,
@@ -2366,7 +2499,7 @@
         "blockbuster"
       ],
       "article_ids": [
-        7
+        8
       ],
       "urls": [
         "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
@@ -2379,7 +2512,7 @@
       "importance": 0.0
     },
     {
-      "id": "e55",
+      "id": "e58",
       "category": "politics",
       "tags": [
         "politics",
@@ -2408,7 +2541,7 @@
         "问题获联"
       ],
       "article_ids": [
-        49
+        52
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-18/10751438.shtml"
@@ -2421,7 +2554,7 @@
       "importance": 0.0
     },
     {
-      "id": "e56",
+      "id": "e59",
       "category": "other",
       "tags": [],
       "score": 15.75,
@@ -2447,7 +2580,7 @@
         "tng"
       ],
       "article_ids": [
-        32
+        34
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-18/10751407.shtml"
@@ -2460,7 +2593,7 @@
       "importance": 0.0
     },
     {
-      "id": "e57",
+      "id": "e60",
       "category": "other",
       "tags": [],
       "score": 15.66,
@@ -2486,7 +2619,7 @@
         "quotedeclaration"
       ],
       "article_ids": [
-        4
+        5
       ],
       "urls": [
         "https://www.atlanticcouncil.org/insight-impact/in-the-news/lipsky-and-chhangani-quoted-in-mid-day-on-the-language-that-disappeared-in-the-doral-declaration/"
@@ -2502,7 +2635,7 @@
       "importance": 0.219
     },
     {
-      "id": "e58",
+      "id": "e61",
       "category": "other",
       "tags": [],
       "score": 13.83,
@@ -2528,7 +2661,7 @@
         "特优农业"
       ],
       "article_ids": [
-        61
+        65
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-18/10751415.shtml"
@@ -2541,7 +2674,7 @@
       "importance": 0.0
     },
     {
-      "id": "e59",
+      "id": "e62",
       "category": "other",
       "tags": [],
       "score": 12.63,
@@ -2567,7 +2700,7 @@
         "通道"
       ],
       "article_ids": [
-        54
+        58
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-18/10751414.shtml"
@@ -2580,7 +2713,7 @@
       "importance": 0.0
     },
     {
-      "id": "e60",
+      "id": "e63",
       "category": "tech",
       "tags": [
         "tech",
@@ -2609,7 +2742,7 @@
         "传统"
       ],
       "article_ids": [
-        51
+        55
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-18/10751408.shtml"
