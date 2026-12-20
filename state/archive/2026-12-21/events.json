@@ -1,0 +1,1714 @@
+{
+  "generated_at": "2026-12-21T06:52:54",
+  "run_date": "2026-12-21",
+  "window_hours": 24,
+  "content_day": "2026-12-20",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-20 当天：45/55 篇）",
+  "article_total": 45,
+  "event_total": 39,
+  "selected": [
+    "e5",
+    "e6",
+    "e8",
+    "e17",
+    "e30"
+  ],
+  "followup": "e3",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.42,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World",
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ukraine strikes halt Crimean Bridge transport",
+      "keywords": [
+        "the",
+        "ofrom",
+        "on",
+        "in",
+        "and",
+        "to"
+      ],
+      "article_ids": [
+        8,
+        22
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says",
+        "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+      ],
+      "titles": [
+        "Ukraine strikes halt Crimean Bridge transport",
+        "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "Several killed as five-storey building collapses in DR Congo"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "keywords": [
+        "the",
+        "ofor",
+        "and",
+        "in",
+        "christmasunday",
+        "pope"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+      ],
+      "titles": [
+        "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 27.09,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "微软竟然还没删！初代Win10安装界面仍藏在Win11里：网友成功复活--快科技--科技改变未来",
+      "keywords": [
+        "安装界",
+        "windows",
+        "科技",
+        "微软竟然还没删",
+        "快科",
+        "界面仍藏在"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1174/1174738.htm"
+      ],
+      "titles": [
+        "微软竟然还没删！初代Win10安装界面仍藏在Win11里：网友成功复活--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "安徽又攒了个局 这次不造车 只算账--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e4",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.22,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Win11 27H2要解决一大隐患！用户不用再替厂商当小白鼠：新驱动必须测试--快科技--科技改变未来",
+      "keywords": [
+        "驱动必",
+        "科技",
+        "测试",
+        "微软",
+        "快科",
+        "windows"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1174/1174739.htm"
+      ],
+      "titles": [
+        "Win11 27H2要解决一大隐患！用户不用再替厂商当小白鼠：新驱动必须测试--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "安徽又攒了个局 这次不造车 只算账--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.32,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "美媒：美情报评估称伊朗可能策划袭击华盛顿高级官员-中新网",
+      "keywords": [
+        "情报评",
+        "可能策划袭",
+        "袭击华盛顿高",
+        "官员",
+        "美国",
+        "评估称伊"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-20/10752062.shtml"
+      ],
+      "titles": [
+        "美媒：美情报评估称伊朗可能策划袭击华盛顿高级官员-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e6",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "大部分 985 高校研究生新生人数超过本科",
+      "keywords": [
+        "新生新",
+        "研究生人数超",
+        "本科新",
+        "大学",
+        "部分",
+        "高校研"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86214"
+      ],
+      "titles": [
+        "大部分 985 高校研究生新生人数超过本科"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "4 dead and dozens injured following Russian strikes on Ukrainian city",
+      "keywords": [
+        "the",
+        "andeadozensaid",
+        "on",
+        "in",
+        "ofollowing",
+        "russian"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "4 dead and dozens injured following Russian strikes on Ukrainian city"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e8",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "“霾”字当选2026年马来西亚年度汉字-中新网",
+      "keywords": [
+        "马来西亚年马",
+        "汉字当选",
+        "年度汉文",
+        "中新网",
+        "文化",
+        "于晓"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml"
+      ],
+      "titles": [
+        "“霾”字当选2026年马来西亚年度汉字-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "曾没钱面临关站：博客园一年狂发170万篇GEO软文投毒AI！换来百万罚单--快科技--科技改变未来",
+      "keywords": [
+        "ai",
+        "科技",
+        "博客园一",
+        "快科",
+        "geo",
+        "文章"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1174/1174737.htm"
+      ],
+      "titles": [
+        "曾没钱面临关站：博客园一年狂发170万篇GEO软文投毒AI！换来百万罚单--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "安徽又攒了个局 这次不造车 只算账--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e10",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 22.36,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "keywords": [
+        "thel",
+        "and",
+        "inis",
+        "tof",
+        "thatemperatures",
+        "morextraordinary"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
+      ],
+      "titles": [
+        "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer."
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter",
+      "keywords": [
+        "die",
+        "derixauf",
+        "mit",
+        "undasecurity",
+        "wie",
+        "kriegeneral"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-wie-ki-den-krieg-verandert-mit-general-michael-vetter/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Security Sunday: Wie KI den Krieg verändert – mit General Michael Vetter"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Ein Spaziergang mit Jette Nietzard"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Europe’s expanding data centers: They could use as much electricity as Germany and emit as much greenhouse gas as Belgiu",
+      "keywords": [
+        "theuropelectricity",
+        "ofor",
+        "andatas",
+        "ton",
+        "thathis",
+        "centers"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://english.elpais.com/technology/2026-12-20/europes-expanding-data-centers-they-could-use-as-much-electricity-as-germany-and-emit-as-much-greenhouse-gas-as-belgium.html"
+      ],
+      "titles": [
+        "Europe’s expanding data centers: They could use as much electricity as Germany and emit as much greenhouse gas as Belgiu"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Cybersecurity leaders are not alright"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e13",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+      "keywords": [
+        "the",
+        "ton",
+        "frenche",
+        "in",
+        "and",
+        "lenchon"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e14",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Berlin police detain suspect over plot to attack Christmas market",
+      "keywords": [
+        "the",
+        "christmasuspect",
+        "on",
+        "tof",
+        "attack",
+        "berlin"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/german-police-detain-suspect-over-plot-to-attack-christmas-market"
+      ],
+      "titles": [
+        "Berlin police detain suspect over plot to attack Christmas market"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e15",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Janeese Lewis George, the incoming mayor set to push Washington further to the left",
+      "keywords": [
+        "the",
+        "tofor",
+        "she",
+        "and",
+        "in",
+        "wither"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://english.elpais.com/usa/2026-12-20/janeese-lewis-george-the-incoming-mayor-set-to-push-washington-further-to-the-left.html"
+      ],
+      "titles": [
+        "Janeese Lewis George, the incoming mayor set to push Washington further to the left"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.23,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "keywords": [
+        "数学家",
+        "研究",
+        "ai",
+        "openai",
+        "猜想",
+        "证明"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-17",
+        "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.23,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局-中新网",
+      "keywords": [
+        "半导体产",
+        "中国科学院士",
+        "叶志镇",
+        "产业",
+        "三角半",
+        "长三"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml"
+      ],
+      "titles": [
+        "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游-中新网",
+      "keywords": [
+        "工业",
+        "湖南",
+        "材料",
+        "合金天",
+        "硬质合",
+        "产品"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml"
+      ],
+      "titles": [
+        "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e19",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "keywords": [
+        "the",
+        "tofromauritiusaidocuments",
+        "islandsays",
+        "ithat",
+        "uk",
+        "maldives"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Maldives says it has documents showing historic claim to Chagos Islands"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e20",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Vance calls out hecklers as he's booed at conservative conference",
+      "keywords": [
+        "the",
+        "vance",
+        "ofor",
+        "ton",
+        "in",
+        "he"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Vance calls out hecklers as he's booed at conservative conference"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Iran-backed Houthis hit Jeddah gas company, Saudi-led coalition saysStock Chart Icon",
+      "keywords": [
+        "thenergy",
+        "oforces",
+        "in",
+        "on",
+        "and",
+        "asaudi-led"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+      ],
+      "titles": [
+        "Iran-backed Houthis hit Jeddah gas company, Saudi-led coalition saysStock Chart Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e22",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Jordan executes three men over deadly church shooting",
+      "keywords": [
+        "the",
+        "in",
+        "on",
+        "andeadly",
+        "tofor",
+        "jordan"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Jordan executes three men over deadly church shooting"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Iraq oil tankers struck by drone at Basra ports",
+      "keywords": [
+        "the",
+        "iraq",
+        "by",
+        "drone",
+        "struck",
+        "toil"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources"
+      ],
+      "titles": [
+        "Iraq oil tankers struck by drone at Basra ports"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Iraq and Kurdistan agree border security coordination",
+      "keywords": [
+        "the",
+        "and",
+        "toil",
+        "kurdistan",
+        "withave",
+        "borderegion"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/iraqi-kurdish-authorities-agree-to-coordinate-international-border-security"
+      ],
+      "titles": [
+        "Iraq and Kurdistan agree border security coordination"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e25",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "keywords": [
+        "theisenkot",
+        "ofor",
+        "and",
+        "ton",
+        "inetanyahu",
+        "israel"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Cybersecurity leaders are not alright"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e26",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
+      "keywords": [
+        "stevenshe",
+        "the",
+        "thatof",
+        "in",
+        "for",
+        "trumparty"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role"
+      ],
+      "titles": [
+        "Haley Stevens says she would consider working for Trump despite being a Democrat"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "What Colossal didn't say about its dire wolves"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e27",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "keywords": [
+        "theisenkotoffice",
+        "inetanyahu",
+        "israel",
+        "ofor",
+        "and",
+        "minister"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+      ],
+      "titles": [
+        "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+      "keywords": [
+        "reuters",
+        "militias",
+        "in",
+        "gazandec",
+        "israel",
+        "funding"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss"
+      ],
+      "titles": [
+        "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+      "keywords": [
+        "ofiennesystem",
+        "the",
+        "and",
+        "thatoveranulphad",
+        "power",
+        "it"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul"
+      ],
+      "titles": [
+        "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e30",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.92,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "韩文秀：地方政府隐性债务于2028年底之前清零-中新网",
+      "keywords": [
+        "政府隐",
+        "债务于",
+        "地方政策",
+        "韩文秀",
+        "隐性债",
+        "底之前清零"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml"
+      ],
+      "titles": [
+        "韩文秀：地方政府隐性债务于2028年底之前清零-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e31",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.92,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮-中新网",
+      "keywords": [
+        "vip",
+        "技术第",
+        "fmm",
+        "产线点",
+        "生产品",
+        "amoled"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml"
+      ],
+      "titles": [
+        "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e32",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中国开始允许大学师生合规访问 Google 等网站",
+      "keywords": [
+        "中国开始允许大",
+        "师生合规访",
+        "访问",
+        "网站",
+        "大学术",
+        "google"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86213"
+      ],
+      "titles": [
+        "中国开始允许大学师生合规访问 Google 等网站"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e33",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "keywords": [
+        "the",
+        "hezbollahave",
+        "ofor",
+        "beiruto",
+        "in",
+        "supporterstream"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+      ],
+      "titles": [
+        "Hezbollah supporters stream into Beirut for anti-government protest"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests",
+      "keywords": [
+        "the",
+        "of",
+        "inetanyahu",
+        "ton",
+        "government",
+        "and"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+      ],
+      "titles": [
+        "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e35",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.27,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "keywords": [
+        "thenvironmentalot",
+        "and",
+        "ofor",
+        "tor",
+        "in",
+        "ithathis"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/"
+      ],
+      "titles": [
+        "The US Has a Poop Problem, and Congress Just Made It Worse"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e36",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.91,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "越来越多的欧美男性终身未婚",
+      "keywords": [
+        "男性终身未婚",
+        "教育程",
+        "越来越多的欧",
+        "欧美男",
+        "女性",
+        "经济"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86216"
+      ],
+      "titles": [
+        "越来越多的欧美男性终身未婚"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e37",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "台电推出 N35 迷你主机，锐龙 5 3501U 处理器",
+      "keywords": [
+        "迷你主机",
+        "台电推",
+        "处理器",
+        "推出",
+        "锐龙",
+        "n35"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://www.ithome.com/1/044/839.htm"
+      ],
+      "titles": [
+        "台电推出 N35 迷你主机，锐龙 5 3501U 处理器"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-15",
+        "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e38",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW",
+      "keywords": [
+        "kmm",
+        "功率",
+        "kw",
+        "小米",
+        "su7",
+        "ultra"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.ithome.com/1/044/838.htm"
+      ],
+      "titles": [
+        "新款小米 SU7 Ultra 动力信息曝光：最大续航 630km，综合功率 1138kW"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e39",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 16.62,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "伊朗德黑兰省发生两辆汽车爆炸事件-中新网",
+      "keywords": [
+        "伊朗德黑兰省发",
+        "爆炸事件",
+        "发生两辆汽车爆",
+        "中新网",
+        "于晓",
+        "来源"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml"
+      ],
+      "titles": [
+        "伊朗德黑兰省发生两辆汽车爆炸事件-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
