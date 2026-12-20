@@ -1,68 +1,24 @@
 {
-  "generated_at": "2026-12-20T06:52:31",
+  "generated_at": "2026-12-20T09:30:35",
   "run_date": "2026-12-20",
   "window_hours": 24,
   "content_day": "2026-12-19",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-19 当天：49/74 篇）",
-  "article_total": 49,
-  "event_total": 44,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-19 当天：46/69 篇）",
+  "article_total": 46,
+  "event_total": 41,
   "selected": [
-    "e7",
+    "e5",
+    "e6",
     "e8",
-    "e10",
-    "e11",
-    "e13"
+    "e9",
+    "e11"
   ],
-  "followup": "e5",
+  "followup": "e3",
   "warnings": [],
   "events": [
     {
       "id": "e1",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 29.54,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "keywords": [
-        "on",
-        "thexit",
-        "in",
-        "of",
-        "israelisrael",
-        "lebanon"
-      ],
-      "article_ids": [
-        8
-      ],
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
-      ],
-      "titles": [
-        "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-14",
-        "title": "Atiku Abubakar convoy attack in Rivers state"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e2",
       "category": "tech",
       "tags": [
         "tech"
@@ -90,7 +46,7 @@
         "病情"
       ],
       "article_ids": [
-        13
+        12
       ],
       "urls": [
         "https://news.mydrivers.com/1/1174/1174655.htm"
@@ -106,7 +62,7 @@
       "importance": 0.408
     },
     {
-      "id": "e3",
+      "id": "e2",
       "category": "politics",
       "tags": [
         "politics",
@@ -135,7 +91,7 @@
         "whicher"
       ],
       "article_ids": [
-        30
+        28
       ],
       "urls": [
         "https://english.elpais.com/international/2026-12-19/cuban-healthcare-in-intensive-care-life-is-no-longer-a-human-right.html"
@@ -151,51 +107,7 @@
       "importance": 0.318
     },
     {
-      "id": "e4",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 26.85,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "keywords": [
-        "on",
-        "occupiedaily",
-        "westightens",
-        "jerusalem",
-        "israelaunch",
-        "grip"
-      ],
-      "article_ids": [
-        46
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
-      ],
-      "titles": [
-        "Jerusalem Daily: Israel tightens grip on occupied West Bank"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-19",
-        "title": "Dunesday: US fans celebrate as blockbuster films released on same day"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e5",
+      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -223,7 +135,7 @@
         "本民"
       ],
       "article_ids": [
-        45
+        43
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-19/10751785.shtml"
@@ -239,7 +151,7 @@
       "importance": 0.518
     },
     {
-      "id": "e6",
+      "id": "e4",
       "category": "tech",
       "tags": [
         "tech"
@@ -267,7 +179,7 @@
         "店员"
       ],
       "article_ids": [
-        44
+        42
       ],
       "urls": [
         "https://news.mydrivers.com/1/1174/1174657.htm"
@@ -283,7 +195,7 @@
       "importance": 0.408
     },
     {
-      "id": "e7",
+      "id": "e5",
       "category": "politics",
       "tags": [
         "politics"
@@ -324,7 +236,7 @@
       "importance": 0.0
     },
     {
-      "id": "e8",
+      "id": "e6",
       "category": "politics",
       "tags": [
         "politics"
@@ -352,7 +264,7 @@
         "administration"
       ],
       "article_ids": [
-        19
+        18
       ],
       "urls": [
         "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
@@ -365,7 +277,7 @@
       "importance": 0.0
     },
     {
-      "id": "e9",
+      "id": "e7",
       "category": "politics",
       "tags": [
         "politics"
@@ -393,7 +305,7 @@
         "savingsecure"
       ],
       "article_ids": [
-        27
+        26
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
@@ -409,7 +321,7 @@
       "importance": 0.318
     },
     {
-      "id": "e10",
+      "id": "e8",
       "category": "politics",
       "tags": [
         "politics"
@@ -437,7 +349,7 @@
         "missile"
       ],
       "article_ids": [
-        43
+        41
       ],
       "urls": [
         "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile"
@@ -450,7 +362,7 @@
       "importance": 0.0
     },
     {
-      "id": "e11",
+      "id": "e9",
       "category": "tech",
       "tags": [
         "tech"
@@ -491,7 +403,7 @@
       "importance": 0.0
     },
     {
-      "id": "e12",
+      "id": "e10",
       "category": "finance",
       "tags": [
         "finance"
@@ -519,7 +431,7 @@
         "增长如何延续"
       ],
       "article_ids": [
-        47
+        44
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml"
@@ -535,7 +447,7 @@
       "importance": 0.273
     },
     {
-      "id": "e13",
+      "id": "e11",
       "category": "tech",
       "tags": [
         "tech",
@@ -558,13 +470,13 @@
       "keywords": [
         "thedits",
         "andire",
-        "inewolf",
+        "inewolfor",
+        "colossal",
         "thato",
-        "ofrom",
-        "colossaloizosaid"
+        "ofrom"
       ],
       "article_ids": [
-        23
+        22
       ],
       "urls": [
         "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
@@ -577,7 +489,7 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech",
@@ -606,7 +518,7 @@
         "that"
       ],
       "article_ids": [
-        18
+        17
       ],
       "urls": [
         "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
@@ -619,7 +531,7 @@
       "importance": 0.0
     },
     {
-      "id": "e15",
+      "id": "e13",
       "category": "politics",
       "tags": [
         "politics"
@@ -663,7 +575,7 @@
       "importance": 0.318
     },
     {
-      "id": "e16",
+      "id": "e14",
       "category": "politics",
       "tags": [
         "politics"
@@ -691,7 +603,7 @@
         "renfe"
       ],
       "article_ids": [
-        9
+        8
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/spains-rail-operator-renfe-hit-by-cyberattack"
@@ -707,7 +619,7 @@
       "importance": 0.318
     },
     {
-      "id": "e17",
+      "id": "e15",
       "category": "politics",
       "tags": [
         "politics",
@@ -736,7 +648,7 @@
         "oil"
       ],
       "article_ids": [
-        22
+        21
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/ukraine-says-it-hit-oil-refinery-in-southern-russia-while-three-injured-in-drone-attacks"
@@ -752,7 +664,7 @@
       "importance": 0.318
     },
     {
-      "id": "e18",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics"
@@ -780,7 +692,7 @@
         "romaniauthoritiesaidrone"
       ],
       "article_ids": [
-        25
+        24
       ],
       "urls": [
         "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -796,51 +708,7 @@
       "importance": 0.318
     },
     {
-      "id": "e19",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
-      "keywords": [
-        "the",
-        "ofatally",
-        "andaughter",
-        "twone",
-        "washoto",
-        "in"
-      ],
-      "article_ids": [
-        29
-      ],
-      "urls": [
-        "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting"
-      ],
-      "titles": [
-        "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-14",
-        "title": "Atiku Abubakar convoy attack in Rivers state"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e20",
+      "id": "e17",
       "category": "politics",
       "tags": [
         "politics",
@@ -869,7 +737,7 @@
         "syria"
       ],
       "article_ids": [
-        34
+        32
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers"
@@ -882,7 +750,7 @@
       "importance": 0.0
     },
     {
-      "id": "e21",
+      "id": "e18",
       "category": "politics",
       "tags": [
         "politics"
@@ -910,7 +778,7 @@
         "brazil"
       ],
       "article_ids": [
-        37
+        35
       ],
       "urls": [
         "https://english.elpais.com/international/2026-12-19/brazils-inequality-paradox-a-billionaire-boom-as-poverty-edges-down.html"
@@ -923,7 +791,7 @@
       "importance": 0.0
     },
     {
-      "id": "e22",
+      "id": "e19",
       "category": "politics",
       "tags": [
         "politics"
@@ -951,7 +819,7 @@
         "chinafter"
       ],
       "article_ids": [
-        48
+        45
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
@@ -967,7 +835,7 @@
       "importance": 0.318
     },
     {
-      "id": "e23",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -995,7 +863,7 @@
         "chatgpt"
       ],
       "article_ids": [
-        11
+        10
       ],
       "urls": [
         "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1011,7 +879,7 @@
       "importance": 0.408
     },
     {
-      "id": "e24",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech",
@@ -1040,7 +908,7 @@
         "二手特"
       ],
       "article_ids": [
-        28
+        27
       ],
       "urls": [
         "https://www.ithome.com/1/044/629.htm"
@@ -1053,7 +921,7 @@
       "importance": 0.0
     },
     {
-      "id": "e25",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics"
@@ -1094,7 +962,7 @@
       "importance": 0.0
     },
     {
-      "id": "e26",
+      "id": "e23",
       "category": "finance",
       "tags": [
         "finance",
@@ -1123,7 +991,7 @@
         "trafficking"
       ],
       "article_ids": [
-        39
+        37
       ],
       "urls": [
         "https://www.straitstimes.com/world/costa-rica-extradites-suspected-drug-trafficking-ringleader-to-us"
@@ -1136,7 +1004,7 @@
       "importance": 0.0
     },
     {
-      "id": "e27",
+      "id": "e24",
       "category": "tech",
       "tags": [
         "tech",
@@ -1165,7 +1033,7 @@
         "落地"
       ],
       "article_ids": [
-        20
+        19
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml"
@@ -1178,7 +1046,7 @@
       "importance": 0.0
     },
     {
-      "id": "e28",
+      "id": "e25",
       "category": "politics",
       "tags": [
         "politics"
@@ -1206,7 +1074,7 @@
         "she"
       ],
       "article_ids": [
-        14
+        13
       ],
       "urls": [
         "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
@@ -1219,7 +1087,7 @@
       "importance": 0.0
     },
     {
-      "id": "e29",
+      "id": "e26",
       "category": "politics",
       "tags": [
         "politics"
@@ -1247,7 +1115,7 @@
         "withe"
       ],
       "article_ids": [
-        21
+        20
       ],
       "urls": [
         "https://english.elpais.com/international/2026-12-19/the-year-venezuela-changed-hands-but-remained-in-the-dark.html"
@@ -1263,7 +1131,7 @@
       "importance": 0.318
     },
     {
-      "id": "e30",
+      "id": "e27",
       "category": "politics",
       "tags": [
         "politics",
@@ -1292,7 +1160,7 @@
         "trump"
       ],
       "article_ids": [
-        31
+        29
       ],
       "urls": [
         "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
@@ -1305,7 +1173,7 @@
       "importance": 0.0
     },
     {
-      "id": "e31",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics",
@@ -1334,7 +1202,7 @@
         "ton"
       ],
       "article_ids": [
-        33
+        31
       ],
       "urls": [
         "https://thediplomat.com/2026/12/uzbekistans-nuclear-gamble-money-water-and-geopolitics/"
@@ -1347,7 +1215,7 @@
       "importance": 0.0
     },
     {
-      "id": "e32",
+      "id": "e29",
       "category": "finance",
       "tags": [
         "finance"
@@ -1375,7 +1243,7 @@
         "bexton"
       ],
       "article_ids": [
-        24
+        23
       ],
       "urls": [
         "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham"
@@ -1391,7 +1259,7 @@
       "importance": 0.273
     },
     {
-      "id": "e33",
+      "id": "e30",
       "category": "tech",
       "tags": [
         "tech"
@@ -1419,7 +1287,7 @@
         "任务"
       ],
       "article_ids": [
-        36
+        34
       ],
       "urls": [
         "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1435,7 +1303,7 @@
       "importance": 0.408
     },
     {
-      "id": "e34",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics"
@@ -1463,7 +1331,7 @@
         "in"
       ],
       "article_ids": [
-        15
+        14
       ],
       "urls": [
         "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"
@@ -1479,7 +1347,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e32",
       "category": "politics",
       "tags": [
         "politics"
@@ -1507,7 +1375,7 @@
         "isuccession."
       ],
       "article_ids": [
-        16
+        15
       ],
       "urls": [
         "https://thediplomat.com/2026/12/the-rise-of-the-pro-aiko-movement-and-the-future-of-japans-monarchy/"
@@ -1520,7 +1388,7 @@
       "importance": 0.0
     },
     {
-      "id": "e36",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1548,7 +1416,7 @@
         "u.s."
       ],
       "article_ids": [
-        26
+        25
       ],
       "urls": [
         "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/"
@@ -1564,7 +1432,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics",
@@ -1593,7 +1461,7 @@
         "in"
       ],
       "article_ids": [
-        32
+        30
       ],
       "urls": [
         "https://thediplomat.com/2026/12/canada-follows-japan-in-reforming-intelligence-service/"
@@ -1609,7 +1477,7 @@
       "importance": 0.318
     },
     {
-      "id": "e38",
+      "id": "e35",
       "category": "finance",
       "tags": [
         "finance"
@@ -1650,7 +1518,7 @@
       "importance": 0.0
     },
     {
-      "id": "e39",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics"
@@ -1691,7 +1559,7 @@
       "importance": 0.0
     },
     {
-      "id": "e40",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics"
@@ -1719,7 +1587,7 @@
         "海上"
       ],
       "article_ids": [
-        42
+        40
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-19/10751787.shtml"
@@ -1732,7 +1600,7 @@
       "importance": 0.0
     },
     {
-      "id": "e41",
+      "id": "e38",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1758,7 +1626,7 @@
         "中新网"
       ],
       "article_ids": [
-        35
+        33
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml"
@@ -1774,7 +1642,7 @@
       "importance": 0.219
     },
     {
-      "id": "e42",
+      "id": "e39",
       "category": "tech",
       "tags": [
         "tech",
@@ -1803,7 +1671,7 @@
         "卫星"
       ],
       "article_ids": [
-        40
+        38
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml"
@@ -1816,7 +1684,7 @@
       "importance": 0.0
     },
     {
-      "id": "e43",
+      "id": "e40",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -1855,7 +1723,7 @@
       "importance": 0.0
     },
     {
-      "id": "e44",
+      "id": "e41",
       "category": "finance",
       "tags": [
         "finance"
@@ -1883,7 +1751,7 @@
         "行业务"
       ],
       "article_ids": [
-        12
+        11
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml"
