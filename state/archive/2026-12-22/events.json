@@ -1,0 +1,2637 @@
+{
+  "generated_at": "2026-12-22T06:53:17",
+  "run_date": "2026-12-22",
+  "window_hours": 24,
+  "content_day": "2026-12-21",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-21 当天：68/75 篇）",
+  "article_total": 68,
+  "event_total": 60,
+  "selected": [
+    "e11",
+    "e21",
+    "e25",
+    "e28",
+    "e32"
+  ],
+  "followup": "e1",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 35.59,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World",
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The six worst technologies of 2026",
+      "keywords": [
+        "the",
+        "tofor",
+        "and",
+        "in",
+        "ithathisaid",
+        "isix"
+      ],
+      "article_ids": [
+        4,
+        16
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+        "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax"
+      ],
+      "titles": [
+        "The six worst technologies of 2026",
+        "The six bills Jess Wilson wants passed in Victoria before Christmas"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.492
+    },
+    {
+      "id": "e2",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 31.75,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+      "keywords": [
+        "tofor",
+        "thexternal",
+        "amazon",
+        "ainstincthem",
+        "on",
+        "andeal"
+      ],
+      "article_ids": [
+        58
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+      ],
+      "titles": [
+        "Amazon strikes AI deal with Instinct, ending ban on outside bots"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 28.62,
+      "source_tier": "tech",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "2026 Was the Year of ‘Too Big to Fire’",
+      "keywords": [
+        "the",
+        "and",
+        "ofor",
+        "tonvidian",
+        "huang",
+        "in"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/"
+      ],
+      "titles": [
+        "2026 Was the Year of ‘Too Big to Fire’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "European investigators to help Serbia establish cause of deadly explosion",
+      "keywords": [
+        "theuropean",
+        "toforussia",
+        "on",
+        "andeadly",
+        "in",
+        "thathis"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "European investigators to help Serbia establish cause of deadly explosion"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 27.69,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "US states secure $59M from AT&T after dual breaches exposed millions of customers' data",
+      "keywords": [
+        "the",
+        "atofromillionsaid",
+        "datand",
+        "customerstatesecurity",
+        "in",
+        "thatheir"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+      ],
+      "titles": [
+        "US states secure $59M from AT&T after dual breaches exposed millions of customers' data"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "What to do when you feel weird about a friend’s big work win"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e6",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 27.68,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "UK and EU strike deal to dodge Brexit EV tariff cliff edge",
+      "keywords": [
+        "theuk",
+        "tofrom",
+        "andealondon",
+        "in",
+        "arev",
+        "vehiclestrike"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://www.politico.eu/article/uk-eu-deal-brexit-ev-tariff/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "UK and EU strike deal to dodge Brexit EV tariff cliff edge"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Uzbekistan’s Nuclear Gamble: Money, Water, and Geopolitics"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+      "keywords": [
+        "the",
+        "and",
+        "ofire",
+        "summer",
+        "onot",
+        "in"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"
+      ],
+      "titles": [
+        "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e8",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 26.42,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "keywords": [
+        "theu",
+        "tofor",
+        "in",
+        "and",
+        "uk",
+        "on"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+      ],
+      "titles": [
+        "EU and UK agree to suspend tariffs on each other’s EV exports"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.22,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "蔚来重造ET5T 李斌重建蔚来--快科技--科技改变未来",
+      "keywords": [
+        "蔚来的",
+        "李斌",
+        "et5t",
+        "模型",
+        "科技",
+        "ai"
+      ],
+      "article_ids": [
+        63
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1175/1175044.htm"
+      ],
+      "titles": [
+        "蔚来重造ET5T 李斌重建蔚来--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-17",
+        "title": "Agent 太闹腾，亚马逊云科技「用 AI 管 AI」立规矩了"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e10",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.96,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 3,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Foreign Policy"
+      ],
+      "freshness": 0.25,
+      "representative_title": "When President Ford Testified Before Congress About His Nixon PardonSearch IconShare iconCopy Link iconEmail iconFaceboo",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "and",
+        "thathis",
+        "hiskip"
+      ],
+      "article_ids": [
+        31,
+        34,
+        42
+      ],
+      "urls": [
+        "https://foreignpolicy.com/2026/12/21/slovakia-election-fico-ukraine-russia/",
+        "https://foreignpolicy.com/2026/12/21/cameroon-biya-succession-united-states-russia-security-terrorism/",
+        "https://foreignpolicy.com/2026/12/21/ford-nixon-pardon-congress-investigation/"
+      ],
+      "titles": [
+        "Ukraine's Front Line Now Runs Through Robert Fico's SlovakiaSearch IconShare iconCopy Link iconEmail iconFacebook iconBl",
+        "Cameroon's Presidential Transition: Why the U.S. Should Get InvolvedSearch IconShare iconCopy Link iconEmail iconFaceboo",
+        "When President Ford Testified Before Congress About His Nixon PardonSearch IconShare iconCopy Link iconEmail iconFaceboo"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.485
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI 辅助论文中的引用错误在 2026 年显著减少",
+      "keywords": [
+        "论文中的",
+        "ai",
+        "引用错",
+        "错误在",
+        "辅助论",
+        "的引"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86224"
+      ],
+      "titles": [
+        "AI 辅助论文中的引用错误在 2026 年显著减少"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e12",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Beirut port blast indictment over 2020 explosion",
+      "keywords": [
+        "thexplosion",
+        "ofor",
+        "in",
+        "and",
+        "blastover",
+        "beirut"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/explainer-why-has-accountability-for-beiruts-2020-port-explosion-remained-elusive"
+      ],
+      "titles": [
+        "Beirut port blast indictment over 2020 explosion"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e13",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "3 people survive U.S. strike on boat in Eastern Pacific",
+      "keywords": [
+        "theasternpr",
+        "u.s.",
+        "on",
+        "and",
+        "tofor",
+        "in"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
+      ],
+      "titles": [
+        "3 people survive U.S. strike on boat in Eastern Pacific"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e14",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "keywords": [
+        "and",
+        "thexternal",
+        "in",
+        "actor",
+        "wasaid",
+        "henriksen"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Aliens and Terminator actor Lance Henriksen dies at 86"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e15",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+      "keywords": [
+        "thentry",
+        "oforeign",
+        "ton",
+        "gazanday-oldied",
+        "in",
+        "minister"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
+      ],
+      "titles": [
+        "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e16",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "War and political upheaval: Defining geopolitical moments of 2026",
+      "keywords": [
+        "the",
+        "andemocrats",
+        "in",
+        "ofrom",
+        "ton",
+        "u.s."
+      ],
+      "article_ids": [
+        54
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html"
+      ],
+      "titles": [
+        "War and political upheaval: Defining geopolitical moments of 2026"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 24.77,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Nvidia customer Megaspeed could face further action in Singapore",
+      "keywords": [
+        "the",
+        "tofurther",
+        "megaspeed",
+        "and",
+        "invidiaction",
+        "that"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+      ],
+      "titles": [
+        "Nvidia customer Megaspeed could face further action in Singapore"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "What Colossal didn't say about its dire wolves"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 24.77,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "keywords": [
+        "and",
+        "topenainewill",
+        "the",
+        "that",
+        "ofromodelsaid",
+        "on"
+      ],
+      "article_ids": [
+        66
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+      ],
+      "titles": [
+        "OpenAI launches Voyager, bringing advanced models and capabilities to select companies"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e19",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI cyber risks could mean a 'permanent tax': Microsoft CEO",
+      "keywords": [
+        "tofasterisks",
+        "ain",
+        "the",
+        "and",
+        "as",
+        "on"
+      ],
+      "article_ids": [
+        57
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+      ],
+      "titles": [
+        "AI cyber risks could mean a 'permanent tax': Microsoft CEO"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e20",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Egypt uncovers burial shaft linked to Ramses II son",
+      "keywords": [
+        "thegypthat",
+        "andec",
+        "of",
+        "ton",
+        "shaft",
+        "in"
+      ],
+      "article_ids": [
+        67
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/archaeologists-in-egypt-discover-a-burial-shaft-linked-to-son-of-king-ramses-ii"
+      ],
+      "titles": [
+        "Egypt uncovers burial shaft linked to Ramses II son"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 23.62,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Sudan drone attack kills more than 40 civilians, says MSF",
+      "keywords": [
+        "sudan",
+        "dronemergency",
+        "attackillsouth",
+        "civiliansays",
+        "more",
+        "than"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss"
+      ],
+      "titles": [
+        "Sudan drone attack kills more than 40 civilians, says MSF"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e22",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 23.24,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trader who made $300 million timing March low makes S&P 500 rally betStock Chart Icon",
+      "keywords": [
+        "the",
+        "in",
+        "toforally",
+        "trader",
+        "and",
+        "million"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html"
+      ],
+      "titles": [
+        "Trader who made $300 million timing March low makes S&P 500 rally betStock Chart Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e23",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "keywords": [
+        "taiwan",
+        "the",
+        "in",
+        "trumpolicy",
+        "ofor",
+        "chinand"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
+      ],
+      "titles": [
+        "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e24",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.8,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界",
+      "keywords": [
+        "模型的",
+        "ai",
+        "tripo",
+        "生成",
+        "h3.5",
+        "gpt-6.3"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.ifanr.com/1703201?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "让 GPT-6.3 复刻《红楼梦》，我们看清了大语言模型的能力边界"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-18",
+        "title": "Adobe 为其应用加入生成式 AI 关闭开关"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e25",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 22.8,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+      "keywords": [
+        "闪光灯",
+        "vivo",
+        "s70",
+        "手机",
+        "gb",
+        "一台"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.74,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "datand",
+        "thatrumprojects",
+        "ais"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
+      ],
+      "titles": [
+        "“The answer is no”: What comes next after Americans voted against data centers?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e27",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.74,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "keywords": [
+        "in",
+        "appsensor",
+        "the",
+        "astrologyear",
+        "tofor",
+        "indiandating"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+      ],
+      "titles": [
+        "In India, astrology apps have overtaken dating apps, with a boost from AI"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e28",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 22.64,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
+      "keywords": [
+        "bank",
+        "银行暂",
+        "所有",
+        "网络攻击风险孟",
+        "孟加拉国众多银",
+        "暂停服"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86222"
+      ],
+      "titles": [
+        "为解决网络攻击风险孟加拉国众多银行暂停服务"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.32,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots",
+      "keywords": [
+        "the",
+        "tof",
+        "ain",
+        "openait",
+        "perplexityou",
+        "on"
+      ],
+      "article_ids": [
+        62
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      ],
+      "titles": [
+        "OpenAI thinks 'perplexity' could help put a speed limit on AI — researchers see some blind spots"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e30",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.14,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Asia’s Top 10 Arms Exporting Countries, Ranked",
+      "keywords": [
+        "thexporting",
+        "arms",
+        "toplacever",
+        "countries",
+        "asiare",
+        "rankedefense"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/asias-top-10-arms-exporting-countries-ranked/"
+      ],
+      "titles": [
+        "Asia’s Top 10 Arms Exporting Countries, Ranked"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e31",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
+      "keywords": [
+        "tofor",
+        "the",
+        "amazonow",
+        "instincthat",
+        "ain",
+        "and"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      ],
+      "titles": [
+        "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e32",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 21.53,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "两个月卖不掉就亏几万！车商：卖二手车成了高危行业--快科技--科技改变未来",
+      "keywords": [
+        "二手车商",
+        "科技",
+        "快科",
+        "几万元",
+        "汽车",
+        "个月卖二"
+      ],
+      "article_ids": [
+        53
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1175/1175043.htm"
+      ],
+      "titles": [
+        "两个月卖不掉就亏几万！车商：卖二手车成了高危行业--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e33",
+      "category": "other",
+      "tags": [],
+      "score": 21.36,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Frankie Valli: Four Seasons singer dies aged 92",
+      "keywords": [
+        "the",
+        "and",
+        "ofour",
+        "ton",
+        "hiseasonsinger",
+        "vallin"
+      ],
+      "article_ids": [
+        55
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Frankie Valli: Four Seasons singer dies aged 92"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Cybersecurity leaders are not alright"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ceuta migrant crisis leaves thousands of minors stranded",
+      "keywords": [
+        "the",
+        "tof",
+        "in",
+        "minorspain",
+        "ceutand",
+        "unaccompanied"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/nearly-4000-unaccompanied-minors-stranded-in-spains-ceuta-government-says"
+      ],
+      "titles": [
+        "Ceuta migrant crisis leaves thousands of minors stranded"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e35",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Zelenskiy faces challenge from Zaluzhnyi in Ukraine politics",
+      "keywords": [
+        "tofor",
+        "thelections",
+        "zelenskiy",
+        "zaluzhnyinew",
+        "ukraine",
+        "and"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/ukraines-zelenskiy-could-face-new-challenge-from-rival-zaluzhnyi"
+      ],
+      "titles": [
+        "Zelenskiy faces challenge from Zaluzhnyi in Ukraine politics"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e36",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Eurostar suffers cyberattack affecting customer data",
+      "keywords": [
+        "theurostarail",
+        "affecting",
+        "of",
+        "cyberattack",
+        "datand",
+        "iton"
+      ],
+      "article_ids": [
+        50
+      ],
+      "urls": [
+        "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "Eurostar suffers cyberattack affecting customer data"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Costa Rica extradites cocaine trafficking suspect to US"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e37",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "keywords": [
+        "the",
+        "lake",
+        "tofor",
+        "ontariorderename",
+        "and",
+        "name"
+      ],
+      "article_ids": [
+        52
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e38",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 20.87,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "5000 万新手机将装上「二手内存」，但你先别慌",
+      "keywords": [
+        "芯片",
+        "手机的",
+        "回收芯",
+        "gb",
+        "内存储芯",
+        "消费者"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.ifanr.com/1702947?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "5000 万新手机将装上「二手内存」，但你先别慌"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e39",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Meta 将监视 Muse 用户的会话",
+      "keywords": [
+        "用户的会",
+        "meta",
+        "muse",
+        "监视",
+        "会话",
+        "所有"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86223"
+      ],
+      "titles": [
+        "Meta 将监视 Muse 用户的会话"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e40",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "国产光子CT批量启程 沈阳高端医疗装备产业迈入规模交付新阶段-中新网",
+      "keywords": [
+        "光子计数",
+        "ct",
+        "医疗装备产光",
+        "高端医",
+        "沈阳高",
+        "产业"
+      ],
+      "article_ids": [
+        61
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-21/10752575.shtml"
+      ],
+      "titles": [
+        "国产光子CT批量启程 沈阳高端医疗装备产业迈入规模交付新阶段-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e41",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "How Hyperscalers Could Help Cut Methane Emissions by Georges Tijbosch",
+      "keywords": [
+        "themissions",
+        "tofor",
+        "andata",
+        "methane",
+        "in",
+        "could"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/data-center-hyperscalers-demand-for-natural-gas-leverage-on-methane-emissions-by-georges-tijbosch-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "How Hyperscalers Could Help Cut Methane Emissions by Georges Tijbosch"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e42",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "War on the Rocks"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
+      "keywords": [
+        "the",
+        "and",
+        "killayerebesco",
+        "chain",
+        "together",
+        "sensing"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/"
+      ],
+      "titles": [
+        "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e43",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM",
+      "keywords": [
+        "the",
+        "in",
+        "greenland",
+        "toforeveals",
+        "and",
+        "trumprepared"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://www.politico.eu/article/greenland-jens-frederik-nielsen-donald-trump-kidnap/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "‘Completely macabre’: Greenland reveals it prepared for Trump to kidnap the PM"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e44",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Politico Europe"
+      ],
+      "freshness": 0.25,
+      "representative_title": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+      "keywords": [
+        "the",
+        "tofor",
+        "thatold",
+        "in",
+        "intelligence",
+        "by"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+      ],
+      "titles": [
+        "EU says it’s perturbed by reports linking Russia to Serbian explosion"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e45",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.95,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 4,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "意大利学者：海南自贸港封关首年跑出加速度-中新网",
+      "keywords": [
+        "海南自",
+        "封关首年跑出加速度",
+        "国际",
+        "自贸港封",
+        "运作",
+        "中国日报"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-21/10752646.shtml"
+      ],
+      "titles": [
+        "意大利学者：海南自贸港封关首年跑出加速度-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-18",
+        "title": "跨越中欧二十余年携手 专家：把国际科研合作优势转化为海南自贸港创新动能-中新网"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e46",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
+      "keywords": [
+        "安娜档",
+        "档案馆的数",
+        "图书馆藏",
+        "数据库",
+        "团队",
+        "可能"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e47",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏-中新网",
+      "keywords": [
+        "屠宰销",
+        "企业",
+        "濒死病猪非法屠",
+        "生猪",
+        "中新网",
+        "涉事件"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml"
+      ],
+      "titles": [
+        "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e48",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.09,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Tragedy in Chinakuri Coal Mine Exposes Injustices Already Shaping India’s Energy Transition",
+      "keywords": [
+        "the",
+        "ofor",
+        "in",
+        "ton",
+        "coal",
+        "and"
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/tragedy-in-chinakuri-coal-mine-exposes-injustices-already-shaping-indias-energy-transition/"
+      ],
+      "titles": [
+        "Tragedy in Chinakuri Coal Mine Exposes Injustices Already Shaping India’s Energy Transition"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e49",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.09,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Cricket: The New Theater of the India-Pakistan Proxy War",
+      "keywords": [
+        "the",
+        "ofor",
+        "to",
+        "and",
+        "crickethatwo",
+        "inew"
+      ],
+      "article_ids": [
+        60
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/cricket-the-new-theater-of-the-india-pakistan-proxy-war/"
+      ],
+      "titles": [
+        "Cricket: The New Theater of the India-Pakistan Proxy War"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e50",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本长崎市民团体举行集会 反对安保政策转向-中新网",
+      "keywords": [
+        "日本长",
+        "长崎市",
+        "安保政策转向",
+        "团体举行集会",
+        "反对安",
+        "市民团"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-21/10752648.shtml"
+      ],
+      "titles": [
+        "日本长崎市民团体举行集会 反对安保政策转向-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e51",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Nothing Lasts Forever: The Conviction of Sara Duterte and the Future of Philippine Politics",
+      "keywords": [
+        "the",
+        "ofuture",
+        "anduterte",
+        "in",
+        "ton",
+        "philippine"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/nothing-lasts-forever-the-conviction-of-sara-duterte-and-the-future-of-philippine-politics/"
+      ],
+      "titles": [
+        "Nothing Lasts Forever: The Conviction of Sara Duterte and the Future of Philippine Politics"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e52",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Middle Powers Are Hedging Against the US by Brahma Chellaney",
+      "keywords": [
+        "the",
+        "ushare",
+        "ton",
+        "middle",
+        "powers",
+        "are"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Middle Powers Are Hedging Against the US by Brahma Chellaney"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Cybersecurity leaders are not alright"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e53",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Specter of Revolt Is Haunting the World’s Old Guard by Nina L. Khrushcheva",
+      "keywords": [
+        "theven",
+        "oforussian",
+        "told",
+        "and",
+        "specterevolt",
+        "isharerupted"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/recent-wave-of-youth-led-protests-carries-a-stark-lesson-for-vladimir-putin-by-nina-l-khrushcheva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "The Specter of Revolt Is Haunting the World’s Old Guard by Nina L. Khrushcheva"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "A promise of hope for the beleaguered widows of Kenya"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e54",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "War on the Rocks"
+      ],
+      "freshness": 0.25,
+      "representative_title": "An Assessment of the U.S. Army’s New Warfighting Blueprint",
+      "keywords": [
+        "the",
+        "of",
+        "army",
+        "and",
+        "inewithow",
+        "toperational"
+      ],
+      "article_ids": [
+        65
+      ],
+      "urls": [
+        "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/"
+      ],
+      "titles": [
+        "An Assessment of the U.S. Army’s New Warfighting Blueprint"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e55",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本智能手机竞争法生效一年之后佣金下降",
+      "keywords": [
+        "佣金下",
+        "日本智",
+        "智能手机竞争法生",
+        "生效一",
+        "一年之后佣",
+        "下降"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86225"
+      ],
+      "titles": [
+        "日本智能手机竞争法生效一年之后佣金下降"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e56",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.13,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "葡萄牙央行上调今明两年经济增长预期",
+      "keywords": [
+        "经济增长预期",
+        "汽车早报",
+        "葡萄牙央行上调今明两年经",
+        "评论",
+        "分享",
+        "未来"
+      ],
+      "article_ids": [
+        64
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15472764.html"
+      ],
+      "titles": [
+        "葡萄牙央行上调今明两年经济增长预期"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e57",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.04,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Atlantic Council"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The DRC is losing its musical soft power, but the country can regain it",
+      "keywords": [
+        "the",
+        "in",
+        "tofromusicalosing",
+        "andrcultural",
+        "isoft",
+        "musicongolese"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.atlanticcouncil.org/blogs/africasource/the-drc-is-losing-its-musical-soft-power-but-the-country-can-regain-it/"
+      ],
+      "titles": [
+        "The DRC is losing its musical soft power, but the country can regain it"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-16",
+        "title": "Can David Lisnard Win the French Presidency? by Zaki Laïdi"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e58",
+      "category": "other",
+      "tags": [],
+      "score": 15.81,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "keywords": [
+        "the",
+        "tof1",
+        "inew",
+        "forace",
+        "andriver",
+        "alonsoff-road"
+      ],
+      "article_ids": [
+        59
+      ],
+      "urls": [
+        "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/"
+      ],
+      "titles": [
+        "This off-road Aston Martin is Fernando Alonso’s new race car"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e59",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场-中新网",
+      "keywords": [
+        "雪假期",
+        "冰雪场",
+        "滑雪",
+        "消费",
+        "安排",
+        "周边消"
+      ],
+      "article_ids": [
+        56
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-21/10752650.shtml"
+      ],
+      "titles": [
+        "错峰“雪假”催热多元周边消费 “冷冰雪”热力四射“滑”出红火大市场-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e60",
+      "category": "other",
+      "tags": [],
+      "score": 14.32,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
+      "keywords": [
+        "澳门轻",
+        "闸机",
+        "支付宝",
+        "轻轨上线首",
+        "新闸",
+        "交通一卡通"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.ithome.com/1/045/413.htm"
+      ],
+      "titles": [
+        "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
