@@ -1,26 +1,74 @@
 {
-  "generated_at": "2026-12-21T06:52:54",
+  "generated_at": "2026-12-21T09:37:47",
   "run_date": "2026-12-21",
   "window_hours": 24,
   "content_day": "2026-12-20",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-20 当天：45/55 篇）",
-  "article_total": 45,
-  "event_total": 39,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-20 当天：44/53 篇）",
+  "article_total": 44,
+  "event_total": 37,
   "selected": [
-    "e5",
     "e6",
-    "e8",
-    "e17",
-    "e30"
+    "e7",
+    "e9",
+    "e18",
+    "e28"
   ],
-  "followup": "e3",
+  "followup": "e4",
   "warnings": [
     "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
   ],
   "events": [
     {
       "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 31.61,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "keywords": [
+        "theisenkotel",
+        "and",
+        "tofor",
+        "inetanyahu",
+        "government",
+        "onot"
+      ],
+      "article_ids": [
+        16,
+        37
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+        "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Cybersecurity leaders are not alright"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e2",
       "category": "politics",
       "tags": [
         "politics"
@@ -50,7 +98,7 @@
       ],
       "article_ids": [
         8,
-        22
+        23
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says",
@@ -68,7 +116,7 @@
       "importance": 0.402
     },
     {
-      "id": "e2",
+      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -96,7 +144,7 @@
         "pope"
       ],
       "article_ids": [
-        18
+        19
       ],
       "urls": [
         "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
@@ -112,7 +160,7 @@
       "importance": 0.318
     },
     {
-      "id": "e3",
+      "id": "e4",
       "category": "tech",
       "tags": [
         "tech"
@@ -140,7 +188,7 @@
         "界面仍藏在"
       ],
       "article_ids": [
-        40
+        41
       ],
       "urls": [
         "https://news.mydrivers.com/1/1174/1174738.htm"
@@ -156,7 +204,7 @@
       "importance": 0.408
     },
     {
-      "id": "e4",
+      "id": "e5",
       "category": "tech",
       "tags": [
         "tech"
@@ -200,7 +248,7 @@
       "importance": 0.408
     },
     {
-      "id": "e5",
+      "id": "e6",
       "category": "politics",
       "tags": [
         "politics"
@@ -228,7 +276,7 @@
         "评估称伊"
       ],
       "article_ids": [
-        35
+        36
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-20/10752062.shtml"
@@ -241,7 +289,7 @@
       "importance": 0.0
     },
     {
-      "id": "e6",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech",
@@ -270,7 +318,7 @@
         "高校研"
       ],
       "article_ids": [
-        16
+        17
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86214"
@@ -283,7 +331,7 @@
       "importance": 0.0
     },
     {
-      "id": "e7",
+      "id": "e8",
       "category": "politics",
       "tags": [
         "politics"
@@ -311,7 +359,7 @@
         "russian"
       ],
       "article_ids": [
-        23
+        24
       ],
       "urls": [
         "https://www.politico.eu/article/4-dead-dozens-injured-following-russian-strikes-ukrainian-city/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -327,7 +375,7 @@
       "importance": 0.318
     },
     {
-      "id": "e8",
+      "id": "e9",
       "category": "tech",
       "tags": [
         "tech",
@@ -356,7 +404,7 @@
         "于晓"
       ],
       "article_ids": [
-        20
+        21
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml"
@@ -369,7 +417,7 @@
       "importance": 0.0
     },
     {
-      "id": "e9",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech"
@@ -397,7 +445,7 @@
         "文章"
       ],
       "article_ids": [
-        21
+        22
       ],
       "urls": [
         "https://news.mydrivers.com/1/1174/1174737.htm"
@@ -413,7 +461,7 @@
       "importance": 0.408
     },
     {
-      "id": "e10",
+      "id": "e11",
       "category": "politics",
       "tags": [
         "politics",
@@ -458,7 +506,7 @@
       "importance": 0.318
     },
     {
-      "id": "e11",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech"
@@ -502,7 +550,7 @@
       "importance": 0.408
     },
     {
-      "id": "e12",
+      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -530,7 +578,7 @@
         "centers"
       ],
       "article_ids": [
-        31
+        32
       ],
       "urls": [
         "https://english.elpais.com/technology/2026-12-20/europes-expanding-data-centers-they-could-use-as-much-electricity-as-germany-and-emit-as-much-greenhouse-gas-as-belgium.html"
@@ -546,7 +594,7 @@
       "importance": 0.408
     },
     {
-      "id": "e13",
+      "id": "e14",
       "category": "politics",
       "tags": [
         "politics"
@@ -590,7 +638,7 @@
       "importance": 0.318
     },
     {
-      "id": "e14",
+      "id": "e15",
       "category": "politics",
       "tags": [
         "politics",
@@ -619,7 +667,7 @@
         "berlin"
       ],
       "article_ids": [
-        27
+        28
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/german-police-detain-suspect-over-plot-to-attack-christmas-market"
@@ -635,7 +683,7 @@
       "importance": 0.318
     },
     {
-      "id": "e15",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics"
@@ -679,7 +727,7 @@
       "importance": 0.318
     },
     {
-      "id": "e16",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -707,7 +755,7 @@
         "证明"
       ],
       "article_ids": [
-        24
+        25
       ],
       "urls": [
         "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -723,7 +771,7 @@
       "importance": 0.408
     },
     {
-      "id": "e17",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -751,7 +799,7 @@
         "长三"
       ],
       "article_ids": [
-        28
+        29
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml"
@@ -764,7 +812,7 @@
       "importance": 0.0
     },
     {
-      "id": "e18",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech",
@@ -806,7 +854,7 @@
       "importance": 0.0
     },
     {
-      "id": "e19",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics",
@@ -851,7 +899,7 @@
       "importance": 0.318
     },
     {
-      "id": "e20",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics"
@@ -895,7 +943,7 @@
       "importance": 0.318
     },
     {
-      "id": "e21",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics",
@@ -940,7 +988,7 @@
       "importance": 0.318
     },
     {
-      "id": "e22",
+      "id": "e23",
       "category": "politics",
       "tags": [
         "politics"
@@ -968,7 +1016,7 @@
         "jordan"
       ],
       "article_ids": [
-        30
+        31
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
@@ -984,7 +1032,7 @@
       "importance": 0.318
     },
     {
-      "id": "e23",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics",
@@ -1013,7 +1061,7 @@
         "toil"
       ],
       "article_ids": [
-        32
+        33
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources"
@@ -1029,7 +1077,7 @@
       "importance": 0.318
     },
     {
-      "id": "e24",
+      "id": "e25",
       "category": "politics",
       "tags": [
         "politics"
@@ -1057,7 +1105,7 @@
         "borderegion"
       ],
       "article_ids": [
-        34
+        35
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/iraqi-kurdish-authorities-agree-to-coordinate-international-border-security"
@@ -1069,50 +1117,6 @@
       "followup_of": {
         "date": "2026-12-20",
         "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e25",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "keywords": [
-        "theisenkot",
-        "ofor",
-        "and",
-        "ton",
-        "inetanyahu",
-        "israel"
-      ],
-      "article_ids": [
-        36
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "Cybersecurity leaders are not alright"
       },
       "importance": 0.318
     },
@@ -1145,7 +1149,7 @@
         "trumparty"
       ],
       "article_ids": [
-        37
+        38
       ],
       "urls": [
         "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role"
@@ -1189,7 +1193,7 @@
         "minister"
       ],
       "article_ids": [
-        38
+        39
       ],
       "urls": [
         "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
@@ -1206,94 +1210,6 @@
     },
     {
       "id": "e28",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
-      "keywords": [
-        "reuters",
-        "militias",
-        "in",
-        "gazandec",
-        "israel",
-        "funding"
-      ],
-      "article_ids": [
-        41
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss"
-      ],
-      "titles": [
-        "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e29",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
-      "keywords": [
-        "ofiennesystem",
-        "the",
-        "and",
-        "thatoveranulphad",
-        "power",
-        "it"
-      ],
-      "article_ids": [
-        44
-      ],
-      "urls": [
-        "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul"
-      ],
-      "titles": [
-        "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e30",
       "category": "finance",
       "tags": [
         "finance"
@@ -1334,7 +1250,7 @@
       "importance": 0.0
     },
     {
-      "id": "e31",
+      "id": "e29",
       "category": "finance",
       "tags": [
         "finance"
@@ -1375,7 +1291,7 @@
       "importance": 0.0
     },
     {
-      "id": "e32",
+      "id": "e30",
       "category": "tech",
       "tags": [
         "tech"
@@ -1416,7 +1332,7 @@
       "importance": 0.0
     },
     {
-      "id": "e33",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics"
@@ -1460,7 +1376,7 @@
       "importance": 0.318
     },
     {
-      "id": "e34",
+      "id": "e32",
       "category": "politics",
       "tags": [
         "politics"
@@ -1504,7 +1420,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1548,7 +1464,7 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e34",
       "category": "finance",
       "tags": [
         "finance"
@@ -1576,7 +1492,7 @@
         "经济"
       ],
       "article_ids": [
-        33
+        34
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86216"
@@ -1589,7 +1505,7 @@
       "importance": 0.0
     },
     {
-      "id": "e37",
+      "id": "e35",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1631,7 +1547,7 @@
       "importance": 0.219
     },
     {
-      "id": "e38",
+      "id": "e36",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1657,7 +1573,7 @@
         "ultra"
       ],
       "article_ids": [
-        39
+        40
       ],
       "urls": [
         "https://www.ithome.com/1/044/838.htm"
@@ -1670,7 +1586,7 @@
       "importance": 0.0
     },
     {
-      "id": "e39",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics"
@@ -1698,7 +1614,7 @@
         "来源"
       ],
       "article_ids": [
-        29
+        30
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml"
