@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T06:53:25",
+  "generated_at": "2026-12-23T11:00:08",
   "run_date": "2026-12-23",
   "window_hours": 24,
   "content_day": "2026-12-22",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-22 当天：67/80 篇）",
-  "article_total": 67,
-  "event_total": 59,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-22 当天：63/75 篇）",
+  "article_total": 63,
+  "event_total": 55,
   "selected": [
-    "e12",
-    "e14",
-    "e19",
+    "e24",
+    "e35",
+    "e36",
     "e39",
-    "e40"
+    "e41"
   ],
   "followup": "e2",
   "warnings": [],
@@ -46,7 +46,7 @@
         "anthropic"
       ],
       "article_ids": [
-        60
+        56
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
@@ -93,9 +93,9 @@
       "article_ids": [
         1,
         5,
-        38,
-        46,
-        50
+        36,
+        44,
+        48
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/22/trump-europe-ukraine-russia-leverage-war-nato-lame-duck/",
@@ -147,7 +147,7 @@
         "parliament"
       ],
       "article_ids": [
-        28
+        26
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/libyas-tripoli-parliament-rejects-rival-chambers-appointment-of-army-chief"
@@ -191,7 +191,7 @@
         "usanctionsaid"
       ],
       "article_ids": [
-        30
+        28
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/states-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says"
@@ -236,7 +236,7 @@
         "测算"
       ],
       "article_ids": [
-        35
+        33
       ],
       "urls": [
         "https://news.mydrivers.com/1/1175/1175322.htm"
@@ -280,7 +280,7 @@
         "thatrade"
       ],
       "article_ids": [
-        40
+        38
       ],
       "urls": [
         "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands"
@@ -324,7 +324,7 @@
         "所有"
       ],
       "article_ids": [
-        62
+        58
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86230"
@@ -412,7 +412,7 @@
         "and"
       ],
       "article_ids": [
-        49
+        47
       ],
       "urls": [
         "https://www.politico.eu/article/brussels-completes-e45b-payout-to-cash-strapped-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -457,7 +457,7 @@
         "to"
       ],
       "article_ids": [
-        55
+        52
       ],
       "urls": [
         "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
@@ -488,7 +488,7 @@
         "jargon": 0
       },
       "source_names": [
-        "CNBC World"
+        "CNBC Top News"
       ],
       "freshness": 0.25,
       "representative_title": "Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -501,7 +501,7 @@
         "billion"
       ],
       "article_ids": [
-        59
+        55
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
@@ -518,48 +518,6 @@
     },
     {
       "id": "e12",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 25.86,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
-      "keywords": [
-        "用户",
-        "订阅",
-        "部分用",
-        "谷歌",
-        "优惠",
-        "退款"
-      ],
-      "article_ids": [
-        51
-      ],
-      "urls": [
-        "https://www.ithome.com/1/045/997.htm"
-      ],
-      "titles": [
-        "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -603,49 +561,7 @@
       "importance": 0.408
     },
     {
-      "id": "e14",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 25.08,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见",
-      "keywords": [
-        "荣耀",
-        "折叠工程机",
-        "阔折痕",
-        "电池",
-        "nm",
-        "骁龙旗"
-      ],
-      "article_ids": [
-        57
-      ],
-      "urls": [
-        "https://www.ithome.com/1/045/996.htm"
-      ],
-      "titles": [
-        "消息称荣耀 2nm 骁龙旗舰芯阔折叠工程机电池 7K 开头：主打“超平整无感折痕”，春节后见"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e15",
+      "id": "e13",
       "category": "politics",
       "tags": [
         "politics"
@@ -689,7 +605,7 @@
       "importance": 0.318
     },
     {
-      "id": "e16",
+      "id": "e14",
       "category": "politics",
       "tags": [
         "politics"
@@ -717,7 +633,7 @@
         "to"
       ],
       "article_ids": [
-        33
+        31
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame"
@@ -733,7 +649,7 @@
       "importance": 0.318
     },
     {
-      "id": "e17",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech"
@@ -777,7 +693,7 @@
       "importance": 0.408
     },
     {
-      "id": "e18",
+      "id": "e16",
       "category": "other",
       "tags": [],
       "score": 23.13,
@@ -803,7 +719,7 @@
         "asouthad"
       ],
       "article_ids": [
-        48
+        46
       ],
       "urls": [
         "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"
@@ -819,89 +735,7 @@
       "importance": 0.219
     },
     {
-      "id": "e19",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.8,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App",
-      "keywords": [
-        "应用市场景",
-        "matebook",
-        "华为",
-        "鸿蒙电脑",
-        "升级",
-        "允许"
-      ],
-      "article_ids": [
-        18
-      ],
-      "urls": [
-        "https://www.ithome.com/1/045/994.htm"
-      ],
-      "titles": [
-        "支持侧载！华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.136 升级，允许安装非应用市场 App"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e20",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.8,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证",
-      "keywords": [
-        "算力集",
-        "昇腾",
-        "适配验证",
-        "dt",
-        "无锡首个华",
-        "华为昇"
-      ],
-      "article_ids": [
-        25
-      ],
-      "urls": [
-        "https://www.ithome.com/1/045/995.htm"
-      ],
-      "titles": [
-        "无锡首个华为昇腾 950DT 算力集群上线，已完成 DeepSeek、Kimi 适配验证"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e21",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -929,7 +763,7 @@
         "对模"
       ],
       "article_ids": [
-        66
+        62
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86229"
@@ -945,7 +779,7 @@
       "importance": 0.408
     },
     {
-      "id": "e22",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -973,7 +807,7 @@
         "metassistants"
       ],
       "article_ids": [
-        22
+        21
       ],
       "urls": [
         "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
@@ -989,7 +823,7 @@
       "importance": 0.408
     },
     {
-      "id": "e23",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech"
@@ -1033,7 +867,7 @@
       "importance": 0.408
     },
     {
-      "id": "e24",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics"
@@ -1061,7 +895,7 @@
         "killedecity"
       ],
       "article_ids": [
-        21
+        20
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/gaza-rescuers-say-five-killed-in-israeli-strikes"
@@ -1077,7 +911,7 @@
       "importance": 0.318
     },
     {
-      "id": "e25",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics",
@@ -1106,7 +940,7 @@
         "on"
       ],
       "article_ids": [
-        23
+        22
       ],
       "urls": [
         "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
@@ -1122,7 +956,7 @@
       "importance": 0.318
     },
     {
-      "id": "e26",
+      "id": "e22",
       "category": "tech",
       "tags": [
         "tech"
@@ -1146,11 +980,11 @@
         "muse",
         "tor",
         "and",
-        "with",
-        "onetwork"
+        "for",
+        "aitheir"
       ],
       "article_ids": [
-        54
+        51
       ],
       "urls": [
         "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
@@ -1161,12 +995,12 @@
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-20",
-        "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile"
+        "title": "What Colossal didn't say about its dire wolves"
       },
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech"
@@ -1194,7 +1028,7 @@
         "that"
       ],
       "article_ids": [
-        56
+        53
       ],
       "urls": [
         "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/"
@@ -1210,7 +1044,7 @@
       "importance": 0.408
     },
     {
-      "id": "e28",
+      "id": "e24",
       "category": "tech",
       "tags": [
         "tech"
@@ -1238,7 +1072,7 @@
         "eff"
       ],
       "article_ids": [
-        36
+        34
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86231"
@@ -1251,7 +1085,7 @@
       "importance": 0.0
     },
     {
-      "id": "e29",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech",
@@ -1280,7 +1114,7 @@
         "by"
       ],
       "article_ids": [
-        24
+        23
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/un80-reform-needs-bottom-up-engagement-local-communities-by-marisa-viana-da-silva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1296,7 +1130,7 @@
       "importance": 0.408
     },
     {
-      "id": "e30",
+      "id": "e26",
       "category": "politics",
       "tags": [
         "politics"
@@ -1324,7 +1158,7 @@
         "australiare"
       ],
       "article_ids": [
-        26
+        24
       ],
       "urls": [
         "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
@@ -1340,7 +1174,7 @@
       "importance": 0.318
     },
     {
-      "id": "e31",
+      "id": "e27",
       "category": "politics",
       "tags": [
         "politics"
@@ -1368,7 +1202,7 @@
         "to"
       ],
       "article_ids": [
-        41
+        39
       ],
       "urls": [
         "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
@@ -1384,7 +1218,7 @@
       "importance": 0.318
     },
     {
-      "id": "e32",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics"
@@ -1409,10 +1243,10 @@
         "androne",
         "of",
         "iraq",
-        "usaid"
+        "iran"
       ],
       "article_ids": [
-        42
+        40
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
@@ -1428,7 +1262,7 @@
       "importance": 0.318
     },
     {
-      "id": "e33",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -1443,7 +1277,7 @@
         "jargon": 0
       },
       "source_names": [
-        "CNBC Top News"
+        "CNBC World"
       ],
       "freshness": 0.25,
       "representative_title": "Trump says defense bill setback will cost lives as Iran war continues",
@@ -1456,7 +1290,7 @@
         "iran"
       ],
       "article_ids": [
-        43
+        41
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html"
@@ -1472,7 +1306,7 @@
       "importance": 0.318
     },
     {
-      "id": "e34",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -1500,7 +1334,7 @@
         "targetheir"
       ],
       "article_ids": [
-        63
+        59
       ],
       "urls": [
         "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1516,7 +1350,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics"
@@ -1544,7 +1378,7 @@
         "on"
       ],
       "article_ids": [
-        65
+        61
       ],
       "urls": [
         "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso"
@@ -1560,7 +1394,7 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e32",
       "category": "politics",
       "tags": [
         "politics",
@@ -1589,7 +1423,7 @@
         "ais"
       ],
       "article_ids": [
-        47
+        45
       ],
       "urls": [
         "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
@@ -1605,7 +1439,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1633,7 +1467,7 @@
         "原则"
       ],
       "article_ids": [
-        52
+        49
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml"
@@ -1649,7 +1483,7 @@
       "importance": 0.318
     },
     {
-      "id": "e38",
+      "id": "e34",
       "category": "tech",
       "tags": [
         "tech"
@@ -1693,7 +1527,7 @@
       "importance": 0.408
     },
     {
-      "id": "e39",
+      "id": "e35",
       "category": "politics",
       "tags": [
         "politics"
@@ -1721,7 +1555,7 @@
         "unene"
       ],
       "article_ids": [
-        19
+        18
       ],
       "urls": [
         "https://www.politico.eu/article/commerce-ia-ukraine-les-deputes-europeens-veulent-amadouer-leurs-homologues-americains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
@@ -1734,7 +1568,7 @@
       "importance": 0.0
     },
     {
-      "id": "e40",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics"
@@ -1762,7 +1596,7 @@
         "worth"
       ],
       "article_ids": [
-        58
+        54
       ],
       "urls": [
         "https://english.elpais.com/spain/2026-12-22/spains-christmas-lottery-showers-winners-with-millions-in-prizes.html"
@@ -1775,7 +1609,7 @@
       "importance": 0.0
     },
     {
-      "id": "e41",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics"
@@ -1803,7 +1637,7 @@
         "administration"
       ],
       "article_ids": [
-        27
+        25
       ],
       "urls": [
         "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/"
@@ -1819,7 +1653,7 @@
       "importance": 0.318
     },
     {
-      "id": "e42",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics"
@@ -1847,7 +1681,7 @@
         "isuper"
       ],
       "article_ids": [
-        31
+        29
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
@@ -1863,7 +1697,7 @@
       "importance": 0.318
     },
     {
-      "id": "e43",
+      "id": "e39",
       "category": "politics",
       "tags": [
         "politics",
@@ -1892,7 +1726,7 @@
         "可能力"
       ],
       "article_ids": [
-        37
+        35
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-22/10753213.shtml"
@@ -1905,7 +1739,7 @@
       "importance": 0.0
     },
     {
-      "id": "e44",
+      "id": "e40",
       "category": "politics",
       "tags": [
         "politics"
@@ -1933,7 +1767,7 @@
         "军事扩张"
       ],
       "article_ids": [
-        53
+        50
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-22/10753208.shtml"
@@ -1946,7 +1780,7 @@
       "importance": 0.0
     },
     {
-      "id": "e45",
+      "id": "e41",
       "category": "finance",
       "tags": [
         "finance"
@@ -1987,7 +1821,7 @@
       "importance": 0.0
     },
     {
-      "id": "e46",
+      "id": "e42",
       "category": "tech",
       "tags": [
         "tech"
@@ -2028,7 +1862,7 @@
       "importance": 0.0
     },
     {
-      "id": "e47",
+      "id": "e43",
       "category": "tech",
       "tags": [
         "tech"
@@ -2056,7 +1890,7 @@
         "网页"
       ],
       "article_ids": [
-        32
+        30
       ],
       "urls": [
         "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2069,7 +1903,7 @@
       "importance": 0.0
     },
     {
-      "id": "e48",
+      "id": "e44",
       "category": "politics",
       "tags": [
         "politics"
@@ -2097,7 +1931,7 @@
         "to"
       ],
       "article_ids": [
-        39
+        37
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/"
@@ -2113,7 +1947,7 @@
       "importance": 0.318
     },
     {
-      "id": "e49",
+      "id": "e45",
       "category": "politics",
       "tags": [
         "politics"
@@ -2157,7 +1991,7 @@
       "importance": 0.318
     },
     {
-      "id": "e50",
+      "id": "e46",
       "category": "politics",
       "tags": [
         "politics"
@@ -2201,7 +2035,7 @@
       "importance": 0.318
     },
     {
-      "id": "e51",
+      "id": "e47",
       "category": "politics",
       "tags": [
         "politics",
@@ -2230,7 +2064,7 @@
         "inewhich"
       ],
       "article_ids": [
-        45
+        43
       ],
       "urls": [
         "https://thediplomat.com/2026/12/australia-timor-leste-set-out-plan-for-deeper-relations/"
@@ -2246,7 +2080,7 @@
       "importance": 0.318
     },
     {
-      "id": "e52",
+      "id": "e48",
       "category": "politics",
       "tags": [
         "politics"
@@ -2274,7 +2108,7 @@
         "hasouth"
       ],
       "article_ids": [
-        64
+        60
       ],
       "urls": [
         "https://thediplomat.com/2026/12/what-japans-updated-national-security-strategy-means-for-southeast-asia/"
@@ -2290,7 +2124,7 @@
       "importance": 0.318
     },
     {
-      "id": "e53",
+      "id": "e49",
       "category": "finance",
       "tags": [
         "finance"
@@ -2318,7 +2152,7 @@
         "bustodd"
       ],
       "article_ids": [
-        34
+        32
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/america-declining-alcohol-consumption-could-prove-economic-boon-by-todd-g-buchholz-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2334,7 +2168,7 @@
       "importance": 0.273
     },
     {
-      "id": "e54",
+      "id": "e50",
       "category": "other",
       "tags": [],
       "score": 16.7,
@@ -2376,7 +2210,7 @@
       "importance": 0.219
     },
     {
-      "id": "e55",
+      "id": "e51",
       "category": "finance",
       "tags": [
         "finance"
@@ -2404,7 +2238,7 @@
         "组织的"
       ],
       "article_ids": [
-        61
+        57
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86232"
@@ -2417,7 +2251,7 @@
       "importance": 0.0
     },
     {
-      "id": "e56",
+      "id": "e52",
       "category": "other",
       "tags": [],
       "score": 15.66,
@@ -2459,7 +2293,7 @@
       "importance": 0.219
     },
     {
-      "id": "e57",
+      "id": "e53",
       "category": "finance",
       "tags": [
         "finance"
@@ -2487,7 +2321,7 @@
         "突破"
       ],
       "article_ids": [
-        20
+        19
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml"
@@ -2503,7 +2337,7 @@
       "importance": 0.273
     },
     {
-      "id": "e58",
+      "id": "e54",
       "category": "tech",
       "tags": [
         "tech",
@@ -2545,7 +2379,7 @@
       "importance": 0.0
     },
     {
-      "id": "e59",
+      "id": "e55",
       "category": "other",
       "tags": [],
       "score": 10.22,
