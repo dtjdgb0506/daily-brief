@@ -1,0 +1,2564 @@
+{
+  "generated_at": "2026-12-25T06:53:18",
+  "run_date": "2026-12-25",
+  "window_hours": 24,
+  "content_day": "2026-12-24",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-24 当天：67/82 篇）",
+  "article_total": 67,
+  "event_total": 58,
+  "selected": [
+    "e12",
+    "e13",
+    "e32",
+    "e42",
+    "e52"
+  ],
+  "followup": "e1",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 54.86,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 3,
+      "source_count": 3,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World",
+        "Straits Times",
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "keywords": [
+        "the",
+        "oforuling",
+        "glassesmart",
+        "tonetherlandsale",
+        "andutch",
+        "metare"
+      ],
+      "article_ids": [
+        4,
+        19,
+        44
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+        "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "https://www.straitstimes.com/world/europe/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands"
+      ],
+      "titles": [
+        "Dutch court bans sale of Meta 'pervert glasses,' citing public privacy risks",
+        "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+        "Meta ordered to halt sales of smart glasses in the Netherlands"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump aims to cement lax methane rules for oil and gas"
+      },
+      "importance": 0.575
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 35.93,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "keywords": [
+        "the",
+        "ofor",
+        "christmasaid",
+        "and",
+        "in",
+        "ton"
+      ],
+      "article_ids": [
+        42,
+        64
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+        "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+      ],
+      "titles": [
+        "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+        "Russia and Ukraine Christmas ceasefire"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 31.75,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNA"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Stronger safeguards, not bans: Experts urge better mental health checks for vocational drivers after CTE incident",
+      "keywords": [
+        "thexpertsaid",
+        "toforoad",
+        "and",
+        "mental",
+        "health",
+        "their"
+      ],
+      "article_ids": [
+        63
+      ],
+      "urls": [
+        "https://www.channelnewsasia.com/singapore/bus-cte-vocational-driver-stronger-safeguards-mental-health-6736241"
+      ],
+      "titles": [
+        "Stronger safeguards, not bans: Experts urge better mental health checks for vocational drivers after CTE incident"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 31.61,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "keywords": [
+        "themergency",
+        "in",
+        "aton",
+        "and",
+        "pakistan",
+        "ofuneralocal"
+      ],
+      "article_ids": [
+        31,
+        53
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+        "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+      ],
+      "titles": [
+        "At least 19 people killed in suicide bombing at Pakistan funeral",
+        "Suicide bomber kills 27 people at a funeral in Pakistan"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 29.54,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Up First briefing: Holiday travel; Economy; Ukraine-Russia ceasefires",
+      "keywords": [
+        "theducationewith",
+        "and",
+        "tofor",
+        "inpr",
+        "holiday",
+        "on"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+      ],
+      "titles": [
+        "Up First briefing: Holiday travel; Economy; Ukraine-Russia ceasefires"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e6",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Taliban ousts female polio vaccinators: 'I wept for days'",
+      "keywords": [
+        "the",
+        "inot",
+        "tofrom",
+        "thataliban",
+        "andays",
+        "polione"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
+      ],
+      "titles": [
+        "Taliban ousts female polio vaccinators: 'I wept for days'"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Brazil’s inequality paradox: A billionaire boom as poverty edges down"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e7",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.6,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNA"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Record-breaking Simeone marks 15 years at Atletico amid debate over future",
+      "keywords": [
+        "the",
+        "in",
+        "tofor",
+        "atleticon",
+        "simeone",
+        "andebate"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://www.channelnewsasia.com/sport/record-breaking-simeone-marks-15-years-atletico-amid-debate-over-future-6736261"
+      ],
+      "titles": [
+        "Record-breaking Simeone marks 15 years at Atletico amid debate over future"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e8",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.13,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 2,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Foreign Policy"
+      ],
+      "freshness": 0.25,
+      "representative_title": "In 2026, Israel's Ties With the United States Peaked—and PlummetedSearch IconShare iconCopy Link iconEmail iconFacebook",
+      "keywords": [
+        "the",
+        "in",
+        "ofor",
+        "and",
+        "ton",
+        "israel"
+      ],
+      "article_ids": [
+        26,
+        62
+      ],
+      "urls": [
+        "https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/",
+        "https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/"
+      ],
+      "titles": [
+        "In 2026, Israel's Ties With the United States Peaked—and PlummetedSearch IconShare iconCopy Link iconEmail iconFacebook",
+        "Cost-of-Living Crises Drove Protests in Europe and Beyond in 2026Search IconShare iconCopy Link iconEmail iconFacebook i"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "keywords": [
+        "the",
+        "ofor",
+        "tonewas",
+        "ithathis",
+        "and",
+        "in"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
+      ],
+      "titles": [
+        "The best tech of 2026 wasn't the stuff companies wanted me to buy"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 24.94,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny",
+      "keywords": [
+        "the",
+        "ofor",
+        "datand",
+        "inepal",
+        "centers",
+        "ton"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/"
+      ],
+      "titles": [
+        "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Cybersecurity leaders are not alright"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e11",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "keywords": [
+        "thel",
+        "tofloods",
+        "andays",
+        "ini",
+        "on",
+        "by"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+      ],
+      "titles": [
+        "26 Bolivian miners trapped by El Niño floods rescued after two days underground"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单",
+      "keywords": [
+        "oled",
+        "英寸",
+        "ipad",
+        "苹果",
+        "京东方据称拿",
+        "air"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.ithome.com/1/047/235.htm"
+      ],
+      "titles": [
+        "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
+      "keywords": [
+        "极氪",
+        "外观",
+        "六年",
+        "车型",
+        "车身",
+        "蝙蝠侠"
+      ],
+      "article_ids": [
+        56
+      ],
+      "urls": [
+        "https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 23.47,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "keywords": [
+        "the",
+        "in",
+        "tofor",
+        "andid",
+        "we",
+        "blue"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
+      ],
+      "titles": [
+        "We made some big predictions for 2026 in spaceflight. How did we do?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "keywords": [
+        "theve",
+        "of",
+        "and",
+        "image",
+        "christmastarstar",
+        "tree"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Nasa shares image of 'Christmas Tree' star cluster on holiday eve"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Astronauts Christmas Eve ISS spacewalk to replace pump",
+      "keywords": [
+        "theve",
+        "ton",
+        "andecooling",
+        "isspacewalkutryk",
+        "oforeplace",
+        "ispace"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump"
+      ],
+      "titles": [
+        "Astronauts Christmas Eve ISS spacewalk to replace pump"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "What Colossal didn't say about its dire wolves"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "TikTok, the new big brother: What children ask on social media and what they learn",
+      "keywords": [
+        "the",
+        "and",
+        "of",
+        "tonotheir",
+        "whathathey",
+        "isocial"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://english.elpais.com/technology/2026-12-24/tiktok-the-new-big-brother.html"
+      ],
+      "titles": [
+        "TikTok, the new big brother: What children ask on social media and what they learn"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNA"
+      ],
+      "freshness": 0.25,
+      "representative_title": "From chasing trophies to fearing the drop, Man Utd face mental battle",
+      "keywords": [
+        "the",
+        "tofor",
+        "and",
+        "league",
+        "united",
+        "as"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.channelnewsasia.com/sport/chasing-trophies-fearing-drop-man-utd-face-mental-battle-6736196"
+      ],
+      "titles": [
+        "From chasing trophies to fearing the drop, Man Utd face mental battle"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Brazil’s inequality paradox: A billionaire boom as poverty edges down"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e19",
+      "category": "other",
+      "tags": [],
+      "score": 22.38,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Women over 40 find liberation at raves: ‘It keeps me fresh’",
+      "keywords": [
+        "the",
+        "tof",
+        "and",
+        "thathey",
+        "she",
+        "ithem"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://english.elpais.com/lifestyle/2026-12-24/women-over-40-find-liberation-at-raves-it-keeps-me-fresh.html"
+      ],
+      "titles": [
+        "Women over 40 find liberation at raves: ‘It keeps me fresh’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e20",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.14,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power",
+      "keywords": [
+        "themployment",
+        "of",
+        "in",
+        "indiand",
+        "topposition",
+        "moditsabhan"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/india-in-2026-despite-sparks-of-popular-discontent-modis-bjp-expanded-power/"
+      ],
+      "titles": [
+        "India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.14,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Central Asian Diplomatic Style in 2026: As Many Vectors as Necessary",
+      "keywords": [
+        "the",
+        "in",
+        "oforegional",
+        "and",
+        "centraleaderstates",
+        "ton"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/central-asian-diplomatic-style-in-2026-as-many-vectors-as-necessary/"
+      ],
+      "titles": [
+        "Central Asian Diplomatic Style in 2026: As Many Vectors as Necessary"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e22",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.14,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "War on the Rocks"
+      ],
+      "freshness": 0.25,
+      "representative_title": "“NUTS!” — McAuliffe’s 1944 Christmas Letter",
+      "keywords": [
+        "the",
+        "andivisionuts",
+        "ofor",
+        "in",
+        "german",
+        "tour"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/"
+      ],
+      "titles": [
+        "“NUTS!” — McAuliffe’s 1944 Christmas Letter"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 22.14,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Atlantic Council"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Atlantic Council’s greatest hits of 2026",
+      "keywords": [
+        "the",
+        "and",
+        "of",
+        "tonewe",
+        "iran",
+        "atlanticouncil"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026/"
+      ],
+      "titles": [
+        "The Atlantic Council’s greatest hits of 2026"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 21.99,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "keywords": [
+        "tofromust",
+        "the",
+        "roblox",
+        "and",
+        "child",
+        "safety"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+      ],
+      "titles": [
+        "Roblox to pay $75M to settle Texas child safety lawsuit"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e25",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNA"
+      ],
+      "freshness": 0.25,
+      "representative_title": "South Africa seek test rebound against England at Centurion",
+      "keywords": [
+        "thengland",
+        "ton",
+        "africand",
+        "southere",
+        "atesthink",
+        "in"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.channelnewsasia.com/sport/south-africa-seek-test-rebound-against-england-centurion-6736231"
+      ],
+      "titles": [
+        "South Africa seek test rebound against England at Centurion"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "From paychecks to pop culture: How AI reshaped life in South Korea",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "and",
+        "south",
+        "on"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+      ],
+      "titles": [
+        "From paychecks to pop culture: How AI reshaped life in South Korea"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e27",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.53,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "荷兰禁售 Meta 智能眼镜",
+      "keywords": [
+        "meta",
+        "智能眼镜",
+        "荷兰禁",
+        "禁售",
+        "所有",
+        "隐私保护"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86250"
+      ],
+      "titles": [
+        "荷兰禁售 Meta 智能眼镜"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-22",
+        "title": "Meta 将监视 Muse 用户的会话"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e28",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI is giving people an extreme case of future shock",
+      "keywords": [
+        "the",
+        "and",
+        "tofor",
+        "aishock",
+        "that",
+        "in"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      ],
+      "titles": [
+        "AI is giving people an extreme case of future shock"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e29",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "keywords": [
+        "the",
+        "tofromore",
+        "and",
+        "in",
+        "was",
+        "contenthat"
+      ],
+      "article_ids": [
+        57
+      ],
+      "urls": [
+        "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+      ],
+      "titles": [
+        "The Year the Internet Learned to Stop Worrying and Love Fake Content"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e30",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "and",
+        "pope",
+        "ithathey"
+      ],
+      "article_ids": [
+        60
+      ],
+      "urls": [
+        "https://www.wired.com/story/expired-tired-wired-ai-religion/"
+      ],
+      "titles": [
+        "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e31",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "keywords": [
+        "the",
+        "and",
+        "tor",
+        "ainoworks",
+        "thingserver",
+        "apps"
+      ],
+      "article_ids": [
+        66
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      ],
+      "titles": [
+        "Popular to-do app Things now works with ChatGPT and Claude"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e32",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "数百篇论文包含随机生成的数据",
+      "keywords": [
+        "随机生",
+        "生成的数",
+        "论文包含随",
+        "数据",
+        "机数百篇论",
+        "种子"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86247"
+      ],
+      "titles": [
+        "数百篇论文包含随机生成的数据"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e33",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了-中新网",
+      "keywords": [
+        "中国际",
+        "吸引力版",
+        "世界的",
+        "全球",
+        "研究",
+        "版图"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml"
+      ],
+      "titles": [
+        "全球“吸引力版图”正在改写：Z世代眼中的中国，变了-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e34",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "时区如何影响漏洞响应速度",
+      "keywords": [
+        "漏洞响漏",
+        "时区如何影",
+        "响应速度",
+        "影响",
+        "安全漏",
+        "披露"
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86248"
+      ],
+      "titles": [
+        "时区如何影响漏洞响应速度"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e35",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Stop the AI Madness by Anne-Marie Slaughter",
+      "keywords": [
+        "the",
+        "ain",
+        "on",
+        "stop",
+        "madnesslaughteregister",
+        "by"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/concrete-steps-that-can-be-taken-to-mitigate-the-ai-threat-by-anne-marie-slaughter-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Stop the AI Madness by Anne-Marie Slaughter"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e36",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Peru landslide death toll jumps as rescue efforts continue",
+      "keywords": [
+        "thefforts",
+        "of",
+        "andeathave",
+        "ini",
+        "ton",
+        "landslide"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Peru landslide death toll jumps as rescue efforts continue"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e37",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Cuba on edge over US military action rumours",
+      "keywords": [
+        "thedge",
+        "usaid",
+        "ofor",
+        "and",
+        "military",
+        "on"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island"
+      ],
+      "titles": [
+        "Cuba on edge over US military action rumours"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Cybersecurity leaders are not alright"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e38",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Chad opposition exiles seek security guarantees in talks",
+      "keywords": [
+        "thexilesecurity",
+        "tofor",
+        "in",
+        "andeby",
+        "chadec",
+        "opposition"
+      ],
+      "article_ids": [
+        65
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/chads-exiled-opposition-figures-wary-of-congo-mediation-push"
+      ],
+      "titles": [
+        "Chad opposition exiles seek security guarantees in talks"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e39",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 20.0,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Defense One"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+      "keywords": [
+        "the",
+        "andefense",
+        "tofor",
+        "cyber",
+        "strategy",
+        "inew"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
+      ],
+      "titles": [
+        "Pentagon will hire firms to help execute cyber operations, new strategy says"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e40",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.0,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Where Will the Seized Billions from the Mekong Scam Compounds Go?",
+      "keywords": [
+        "the",
+        "and",
+        "tofromekong",
+        "in",
+        "iseized",
+        "by"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/where-will-the-seized-billions-from-the-mekong-scam-compounds-go/"
+      ],
+      "titles": [
+        "Where Will the Seized Billions from the Mekong Scam Compounds Go?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e41",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.99,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Tom Lee defends Bitmine pay package as shares, ether suffer lossesStock Chart IconStock Chart Icon",
+      "keywords": [
+        "thether",
+        "and",
+        "ishares",
+        "of",
+        "bitmine",
+        "on"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
+      ],
+      "titles": [
+        "Tom Lee defends Bitmine pay package as shares, ether suffer lossesStock Chart IconStock Chart Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e42",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.92,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
+      "keywords": [
+        "厄尔尼诺将于",
+        "所有",
+        "月前后达到峰值",
+        "全球",
+        "气温",
+        "超强厄"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86249"
+      ],
+      "titles": [
+        "超强厄尔尼诺将于 2027 年 1 月前后达到峰值"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e43",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.81,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 1
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能",
+      "keywords": [
+        "ai",
+        "可能是我",
+        "联想高管",
+        "最后的一",
+        "企业",
+        "时代"
+      ],
+      "article_ids": [
+        54
+      ],
+      "urls": [
+        "https://www.ithome.com/1/047/236.htm"
+      ],
+      "titles": [
+        "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-24",
+        "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e44",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "我不再养虾了，因为所有 AI 都越来越像龙虾了",
+      "keywords": [
+        "龙虾了",
+        "自己的",
+        "ai",
+        "电脑",
+        "时间",
+        "养虾"
+      ],
+      "article_ids": [
+        50
+      ],
+      "urls": [
+        "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "我不再养虾了，因为所有 AI 都越来越像龙虾了"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-24",
+        "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e45",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A bad week for Huang, Trump, Lutnick and the masters of the universe",
+      "keywords": [
+        "thepstein",
+        "ofor",
+        "and",
+        "his",
+        "ton",
+        "huang"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://english.elpais.com/usa/2026-12-24/a-bad-week-for-huang-trump-lutnick-and-the-masters-of-the-universe.html"
+      ],
+      "titles": [
+        "A bad week for Huang, Trump, Lutnick and the masters of the universe"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Cybersecurity leaders are not alright"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e46",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "keywords": [
+        "cardinalatin",
+        "peacevevejerusalem",
+        "on",
+        "christmas",
+        "jerusalemessage",
+        "delivers"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss"
+      ],
+      "titles": [
+        "Jerusalem Cardinal delivers peace message on Christmas Eve"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e47",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A walk along Thames, the Buenos Aires street that is conquering the world",
+      "keywords": [
+        "the",
+        "of",
+        "and",
+        "thathamestreeto",
+        "in",
+        "on"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://english.elpais.com/travel/2026-12-24/a-walk-along-thames-the-buenos-aires-street-that-is-conquering-the-world.html"
+      ],
+      "titles": [
+        "A walk along Thames, the Buenos Aires street that is conquering the world"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e48",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+      "keywords": [
+        "the",
+        "tofored",
+        "trumpresidentialibraryou",
+        "and",
+        "thathisaid",
+        "in"
+      ],
+      "article_ids": [
+        58
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami"
+      ],
+      "titles": [
+        "Judge tosses legal challenge to Trump’s planned Miami presidential library"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e49",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "War on the Rocks"
+      ],
+      "freshness": 0.25,
+      "representative_title": "All I Want for Christmas Is Fungible Counter Drone Systems",
+      "keywords": [
+        "the",
+        "tofor",
+        "andrones",
+        "isystems",
+        "that",
+        "in"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/"
+      ],
+      "titles": [
+        "All I Want for Christmas Is Fungible Counter Drone Systems"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "What Colossal didn't say about its dire wolves"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e50",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump’s Authoritarian Iconography by Vanessa Badré",
+      "keywords": [
+        "the",
+        "trump",
+        "authoritarian",
+        "of",
+        "iconography",
+        "vanessas"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/trump-uses-authoritarian-visual-language-to-manipulate-perceptions-by-vanessa-badre-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Trump’s Authoritarian Iconography by Vanessa Badré"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump aims to cement lax methane rules for oil and gas"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e51",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.08,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 1
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
+      "keywords": [
+        "训练",
+        "模型训",
+        "colossal-ai",
+        "昇腾",
+        "算力",
+        "潞晨科技"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.ithome.com/1/047/237.htm"
+      ],
+      "titles": [
+        "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e52",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "马来西亚最高元首要求正副部长留任 巫统重申退出团结政府立场-中新网",
+      "keywords": [
+        "部长",
+        "政府",
+        "马来西亚最",
+        "最高元首要",
+        "副部",
+        "巫统"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-24/10754436.shtml"
+      ],
+      "titles": [
+        "马来西亚最高元首要求正副部长留任 巫统重申退出团结政府立场-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e53",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.13,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白",
+      "keywords": [
+        "塑料废弃物转",
+        "蛋白棒",
+        "研究人",
+        "细菌",
+        "转化为",
+        "mit"
+      ],
+      "article_ids": [
+        61
+      ],
+      "urls": [
+        "https://www.ithome.com/1/047/234.htm"
+      ],
+      "titles": [
+        "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e54",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.04,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Atlantic Council"
+      ],
+      "freshness": 0.25,
+      "representative_title": "How long could Gulf currencies withstand a prolonged economic shock?",
+      "keywords": [
+        "the",
+        "tofiscal",
+        "in",
+        "and",
+        "could",
+        "reserves"
+      ],
+      "article_ids": [
+        55
+      ],
+      "urls": [
+        "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/"
+      ],
+      "titles": [
+        "How long could Gulf currencies withstand a prolonged economic shock?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e55",
+      "category": "other",
+      "tags": [],
+      "score": 15.75,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+      "keywords": [
+        "睡眠眼睛上装一",
+        "眼罩",
+        "智能睡",
+        "mynight",
+        "闹钟",
+        "呼吸"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e56",
+      "category": "other",
+      "tags": [],
+      "score": 15.75,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中柬考古团队首次携手探寻史前文明-中新网",
+      "keywords": [
+        "考古团",
+        "中柬埔寨",
+        "史前文",
+        "团队首",
+        "首次携",
+        "中国"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-24/10754467.shtml"
+      ],
+      "titles": [
+        "中柬考古团队首次携手探寻史前文明-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e57",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 15.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 2
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道-中新网",
+      "keywords": [
+        "传统制",
+        "广东",
+        "制造业",
+        "产业",
+        "按需生产",
+        "布匹花"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-24/10754462.shtml"
+      ],
+      "titles": [
+        "湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e58",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 10.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 4
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "把内需潜力变为发展势能 这些赛道增长可期-中新网",
+      "keywords": [
+        "消费",
+        "内需潜力变为发",
+        "发展势能",
+        "服务",
+        "这些赛",
+        "赛道增"
+      ],
+      "article_ids": [
+        52
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-24/10754460.shtml"
+      ],
+      "titles": [
+        "把内需潜力变为发展势能 这些赛道增长可期-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”-中新网"
+      },
+      "importance": 0.273
+    }
+  ]
+}
