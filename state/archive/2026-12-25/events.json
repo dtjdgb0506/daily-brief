@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-25T06:53:18",
+  "generated_at": "2026-12-25T10:49:40",
   "run_date": "2026-12-25",
   "window_hours": 24,
   "content_day": "2026-12-24",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-24 当天：67/82 篇）",
-  "article_total": 67,
-  "event_total": 58,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-24 当天：63/77 篇）",
+  "article_total": 63,
+  "event_total": 54,
   "selected": [
-    "e12",
+    "e10",
+    "e11",
     "e13",
-    "e32",
-    "e42",
-    "e52"
+    "e41",
+    "e49"
   ],
-  "followup": "e1",
+  "followup": "e12",
   "warnings": [
     "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
   ],
@@ -51,9 +51,9 @@
         "metare"
       ],
       "article_ids": [
-        4,
+        5,
         19,
-        44
+        42
       ],
       "urls": [
         "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
@@ -102,8 +102,8 @@
         "ton"
       ],
       "article_ids": [
-        42,
-        64
+        40,
+        60
       ],
       "urls": [
         "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
@@ -122,50 +122,6 @@
     },
     {
       "id": "e3",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 31.75,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Stronger safeguards, not bans: Experts urge better mental health checks for vocational drivers after CTE incident",
-      "keywords": [
-        "thexpertsaid",
-        "toforoad",
-        "and",
-        "mental",
-        "health",
-        "their"
-      ],
-      "article_ids": [
-        63
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/singapore/bus-cte-vocational-driver-stronger-safeguards-mental-health-6736241"
-      ],
-      "titles": [
-        "Stronger safeguards, not bans: Experts urge better mental health checks for vocational drivers after CTE incident"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e4",
       "category": "politics",
       "tags": [
         "politics"
@@ -194,8 +150,8 @@
         "ofuneralocal"
       ],
       "article_ids": [
-        31,
-        53
+        30,
+        52
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
@@ -213,7 +169,7 @@
       "importance": 0.402
     },
     {
-      "id": "e5",
+      "id": "e4",
       "category": "politics",
       "tags": [
         "politics",
@@ -242,7 +198,7 @@
         "on"
       ],
       "article_ids": [
-        9
+        11
       ],
       "urls": [
         "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
@@ -258,7 +214,7 @@
       "importance": 0.318
     },
     {
-      "id": "e6",
+      "id": "e5",
       "category": "politics",
       "tags": [
         "politics"
@@ -286,7 +242,7 @@
         "polione"
       ],
       "article_ids": [
-        12
+        13
       ],
       "urls": [
         "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
@@ -302,51 +258,7 @@
       "importance": 0.318
     },
     {
-      "id": "e7",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 26.6,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Record-breaking Simeone marks 15 years at Atletico amid debate over future",
-      "keywords": [
-        "the",
-        "in",
-        "tofor",
-        "atleticon",
-        "simeone",
-        "andebate"
-      ],
-      "article_ids": [
-        10
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/sport/record-breaking-simeone-marks-15-years-atletico-amid-debate-over-future-6736261"
-      ],
-      "titles": [
-        "Record-breaking Simeone marks 15 years at Atletico amid debate over future"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e8",
+      "id": "e6",
       "category": "politics",
       "tags": [
         "politics"
@@ -374,8 +286,8 @@
         "israel"
       ],
       "article_ids": [
-        26,
-        62
+        25,
+        59
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/",
@@ -393,7 +305,7 @@
       "importance": 0.402
     },
     {
-      "id": "e9",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech"
@@ -437,7 +349,7 @@
       "importance": 0.408
     },
     {
-      "id": "e10",
+      "id": "e8",
       "category": "tech",
       "tags": [
         "tech",
@@ -466,7 +378,7 @@
         "ton"
       ],
       "article_ids": [
-        41
+        39
       ],
       "urls": [
         "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/"
@@ -482,7 +394,7 @@
       "importance": 0.408
     },
     {
-      "id": "e11",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics",
@@ -511,7 +423,7 @@
         "by"
       ],
       "article_ids": [
-        3
+        4
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
@@ -525,6 +437,88 @@
         "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
       },
       "importance": 0.318
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "不依赖EUV 芯片研发卷到家了：DUV能打磨到1.4nm工艺--快科技--科技改变未来",
+      "keywords": [
+        "nm",
+        "工艺",
+        "科技",
+        "芯片研",
+        "euv",
+        "duv"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1175/1175921.htm"
+      ],
+      "titles": [
+        "不依赖EUV 芯片研发卷到家了：DUV能打磨到1.4nm工艺--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中国航天“老将”再立新功！44岁的长征二号丙成功发射一箭三星--快科技--科技改变未来",
+      "keywords": [
+        "发射",
+        "科技",
+        "卫星发",
+        "长征二号丙",
+        "火箭",
+        "成功发"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1175/1175922.htm"
+      ],
+      "titles": [
+        "中国航天“老将”再立新功！44岁的长征二号丙成功发射一箭三星--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
     },
     {
       "id": "e12",
@@ -542,30 +536,33 @@
         "jargon": 0
       },
       "source_names": [
-        "IT之家"
+        "快科技"
       ],
       "freshness": 0.25,
-      "representative_title": "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单",
+      "representative_title": "联想发布拯救者K7 98机械键盘：冰透键帽、带多功能3D旋钮--快科技--科技改变未来",
       "keywords": [
-        "oled",
-        "英寸",
-        "ipad",
-        "苹果",
-        "京东方据称拿",
-        "air"
+        "拯救者",
+        "键盘",
+        "联想拯",
+        "科技",
+        "快科",
+        "k7"
       ],
       "article_ids": [
-        8
+        48
       ],
       "urls": [
-        "https://www.ithome.com/1/047/235.htm"
+        "https://news.mydrivers.com/1/1175/1175923.htm"
       ],
       "titles": [
-        "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单"
+        "联想发布拯救者K7 98机械键盘：冰透键帽、带多功能3D旋钮--快科技--科技改变未来"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-22",
+        "title": "两个月卖不掉就亏几万！车商：卖二手车成了高危行业--快科技--科技改变未来"
+      },
+      "importance": 0.608
     },
     {
       "id": "e13",
@@ -596,7 +593,7 @@
         "蝙蝠侠"
       ],
       "article_ids": [
-        56
+        54
       ],
       "urls": [
         "https://www.ifanr.com/1704472?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -637,7 +634,7 @@
         "blue"
       ],
       "article_ids": [
-        29
+        28
       ],
       "urls": [
         "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
@@ -682,7 +679,7 @@
         "tree"
       ],
       "article_ids": [
-        13
+        14
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
@@ -726,7 +723,7 @@
         "ispace"
       ],
       "article_ids": [
-        23
+        22
       ],
       "urls": [
         "https://www.straitstimes.com/world/united-states/astronauts-make-christmas-eve-spacewalk-to-replace-iss-cooling-pump"
@@ -770,7 +767,7 @@
         "isocial"
       ],
       "article_ids": [
-        32
+        31
       ],
       "urls": [
         "https://english.elpais.com/technology/2026-12-24/tiktok-the-new-big-brother.html"
@@ -787,50 +784,6 @@
     },
     {
       "id": "e18",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "From chasing trophies to fearing the drop, Man Utd face mental battle",
-      "keywords": [
-        "the",
-        "tofor",
-        "and",
-        "league",
-        "united",
-        "as"
-      ],
-      "article_ids": [
-        33
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/sport/chasing-trophies-fearing-drop-man-utd-face-mental-battle-6736196"
-      ],
-      "titles": [
-        "From chasing trophies to fearing the drop, Man Utd face mental battle"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "Brazil’s inequality paradox: A billionaire boom as poverty edges down"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e19",
       "category": "other",
       "tags": [],
       "score": 22.38,
@@ -856,7 +809,7 @@
         "ithem"
       ],
       "article_ids": [
-        47
+        45
       ],
       "urls": [
         "https://english.elpais.com/lifestyle/2026-12-24/women-over-40-find-liberation-at-raves-it-keeps-me-fresh.html"
@@ -872,7 +825,7 @@
       "importance": 0.219
     },
     {
-      "id": "e20",
+      "id": "e19",
       "category": "politics",
       "tags": [
         "politics"
@@ -916,7 +869,7 @@
       "importance": 0.318
     },
     {
-      "id": "e21",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics"
@@ -944,7 +897,7 @@
         "ton"
       ],
       "article_ids": [
-        27
+        26
       ],
       "urls": [
         "https://thediplomat.com/2026/12/central-asian-diplomatic-style-in-2026-as-many-vectors-as-necessary/"
@@ -960,7 +913,7 @@
       "importance": 0.318
     },
     {
-      "id": "e22",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics"
@@ -988,7 +941,7 @@
         "tour"
       ],
       "article_ids": [
-        45
+        43
       ],
       "urls": [
         "https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/"
@@ -1004,7 +957,7 @@
       "importance": 0.318
     },
     {
-      "id": "e23",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics",
@@ -1033,7 +986,7 @@
         "atlanticouncil"
       ],
       "article_ids": [
-        48
+        46
       ],
       "urls": [
         "https://www.atlanticcouncil.org/dispatches/the-atlantic-councils-greatest-hits-of-2026/"
@@ -1049,7 +1002,7 @@
       "importance": 0.318
     },
     {
-      "id": "e24",
+      "id": "e23",
       "category": "finance",
       "tags": [
         "finance"
@@ -1093,51 +1046,7 @@
       "importance": 0.273
     },
     {
-      "id": "e25",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 21.84,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "South Africa seek test rebound against England at Centurion",
-      "keywords": [
-        "thengland",
-        "ton",
-        "africand",
-        "southere",
-        "atesthink",
-        "in"
-      ],
-      "article_ids": [
-        22
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/sport/south-africa-seek-test-rebound-against-england-centurion-6736231"
-      ],
-      "titles": [
-        "South Africa seek test rebound against England at Centurion"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e26",
+      "id": "e24",
       "category": "tech",
       "tags": [
         "tech"
@@ -1165,7 +1074,7 @@
         "on"
       ],
       "article_ids": [
-        28
+        27
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
@@ -1181,7 +1090,7 @@
       "importance": 0.408
     },
     {
-      "id": "e27",
+      "id": "e25",
       "category": "tech",
       "tags": [
         "tech"
@@ -1209,7 +1118,7 @@
         "隐私保护"
       ],
       "article_ids": [
-        5
+        6
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86250"
@@ -1225,7 +1134,51 @@
       "importance": 0.408
     },
     {
-      "id": "e28",
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.53,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "一觉醒来 具身智能的家被偷了--快科技--科技改变未来",
+      "keywords": [
+        "机器人",
+        "模型",
+        "具身智",
+        "大模",
+        "智能力",
+        "科技术"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1175/1175924.htm"
+      ],
+      "titles": [
+        "一觉醒来 具身智能的家被偷了--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "中外专家共议具身智能落地“最后一公里”-中新网"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e27",
       "category": "tech",
       "tags": [
         "tech"
@@ -1253,7 +1206,7 @@
         "in"
       ],
       "article_ids": [
-        6
+        7
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
@@ -1269,7 +1222,7 @@
       "importance": 0.408
     },
     {
-      "id": "e29",
+      "id": "e28",
       "category": "tech",
       "tags": [
         "tech",
@@ -1298,7 +1251,7 @@
         "contenthat"
       ],
       "article_ids": [
-        57
+        55
       ],
       "urls": [
         "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
@@ -1314,7 +1267,7 @@
       "importance": 0.408
     },
     {
-      "id": "e30",
+      "id": "e29",
       "category": "tech",
       "tags": [
         "tech",
@@ -1343,7 +1296,7 @@
         "ithathey"
       ],
       "article_ids": [
-        60
+        58
       ],
       "urls": [
         "https://www.wired.com/story/expired-tired-wired-ai-religion/"
@@ -1359,7 +1312,7 @@
       "importance": 0.408
     },
     {
-      "id": "e31",
+      "id": "e30",
       "category": "tech",
       "tags": [
         "tech"
@@ -1387,7 +1340,7 @@
         "apps"
       ],
       "article_ids": [
-        66
+        62
       ],
       "urls": [
         "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
@@ -1403,7 +1356,7 @@
       "importance": 0.408
     },
     {
-      "id": "e32",
+      "id": "e31",
       "category": "tech",
       "tags": [
         "tech"
@@ -1431,7 +1384,7 @@
         "种子"
       ],
       "article_ids": [
-        34
+        32
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86247"
@@ -1444,7 +1397,7 @@
       "importance": 0.0
     },
     {
-      "id": "e33",
+      "id": "e32",
       "category": "tech",
       "tags": [
         "tech",
@@ -1473,7 +1426,7 @@
         "版图"
       ],
       "article_ids": [
-        39
+        37
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml"
@@ -1486,7 +1439,7 @@
       "importance": 0.0
     },
     {
-      "id": "e34",
+      "id": "e33",
       "category": "tech",
       "tags": [
         "tech",
@@ -1515,7 +1468,7 @@
         "披露"
       ],
       "article_ids": [
-        51
+        50
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86248"
@@ -1528,7 +1481,7 @@
       "importance": 0.0
     },
     {
-      "id": "e35",
+      "id": "e34",
       "category": "tech",
       "tags": [
         "tech"
@@ -1556,7 +1509,7 @@
         "by"
       ],
       "article_ids": [
-        46
+        44
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/concrete-steps-that-can-be-taken-to-mitigate-the-ai-threat-by-anne-marie-slaughter-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1572,7 +1525,7 @@
       "importance": 0.408
     },
     {
-      "id": "e36",
+      "id": "e35",
       "category": "politics",
       "tags": [
         "politics"
@@ -1600,7 +1553,7 @@
         "landslide"
       ],
       "article_ids": [
-        37
+        35
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
@@ -1616,7 +1569,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e36",
       "category": "politics",
       "tags": [
         "politics"
@@ -1644,7 +1597,7 @@
         "on"
       ],
       "article_ids": [
-        38
+        36
       ],
       "urls": [
         "https://www.straitstimes.com/world/cuba-on-edge-as-rumors-of-potential-u-s-military-action-rattle-island"
@@ -1660,7 +1613,7 @@
       "importance": 0.318
     },
     {
-      "id": "e38",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics"
@@ -1688,7 +1641,7 @@
         "opposition"
       ],
       "article_ids": [
-        65
+        61
       ],
       "urls": [
         "https://www.straitstimes.com/world/chads-exiled-opposition-figures-wary-of-congo-mediation-push"
@@ -1704,7 +1657,7 @@
       "importance": 0.318
     },
     {
-      "id": "e39",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics",
@@ -1733,7 +1686,7 @@
         "inew"
       ],
       "article_ids": [
-        14
+        15
       ],
       "urls": [
         "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
@@ -1749,7 +1702,7 @@
       "importance": 0.318
     },
     {
-      "id": "e40",
+      "id": "e39",
       "category": "politics",
       "tags": [
         "politics"
@@ -1777,7 +1730,7 @@
         "by"
       ],
       "article_ids": [
-        24
+        23
       ],
       "urls": [
         "https://thediplomat.com/2026/12/where-will-the-seized-billions-from-the-mekong-scam-compounds-go/"
@@ -1793,7 +1746,7 @@
       "importance": 0.318
     },
     {
-      "id": "e41",
+      "id": "e40",
       "category": "finance",
       "tags": [
         "finance"
@@ -1821,7 +1774,7 @@
         "on"
       ],
       "article_ids": [
-        15
+        16
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
@@ -1837,7 +1790,7 @@
       "importance": 0.273
     },
     {
-      "id": "e42",
+      "id": "e41",
       "category": "finance",
       "tags": [
         "finance"
@@ -1865,7 +1818,7 @@
         "超强厄"
       ],
       "article_ids": [
-        36
+        34
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86249"
@@ -1878,51 +1831,7 @@
       "importance": 0.0
     },
     {
-      "id": "e43",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 19.81,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 1
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能",
-      "keywords": [
-        "ai",
-        "可能是我",
-        "联想高管",
-        "最后的一",
-        "企业",
-        "时代"
-      ],
-      "article_ids": [
-        54
-      ],
-      "urls": [
-        "https://www.ithome.com/1/047/236.htm"
-      ],
-      "titles": [
-        "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-24",
-        "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e44",
+      "id": "e42",
       "category": "tech",
       "tags": [
         "tech"
@@ -1950,7 +1859,7 @@
         "养虾"
       ],
       "article_ids": [
-        50
+        49
       ],
       "urls": [
         "https://www.ifanr.com/1704413?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1966,7 +1875,7 @@
       "importance": 0.408
     },
     {
-      "id": "e45",
+      "id": "e43",
       "category": "politics",
       "tags": [
         "politics"
@@ -1994,7 +1903,7 @@
         "huang"
       ],
       "article_ids": [
-        7
+        8
       ],
       "urls": [
         "https://english.elpais.com/usa/2026-12-24/a-bad-week-for-huang-trump-lutnick-and-the-masters-of-the-universe.html"
@@ -2010,51 +1919,7 @@
       "importance": 0.318
     },
     {
-      "id": "e46",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-      "keywords": [
-        "cardinalatin",
-        "peacevevejerusalem",
-        "on",
-        "christmas",
-        "jerusalemessage",
-        "delivers"
-      ],
-      "article_ids": [
-        16
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss"
-      ],
-      "titles": [
-        "Jerusalem Cardinal delivers peace message on Christmas Eve"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-23",
-        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e47",
+      "id": "e44",
       "category": "politics",
       "tags": [
         "politics"
@@ -2098,7 +1963,7 @@
       "importance": 0.318
     },
     {
-      "id": "e48",
+      "id": "e45",
       "category": "politics",
       "tags": [
         "politics"
@@ -2126,7 +1991,7 @@
         "in"
       ],
       "article_ids": [
-        58
+        56
       ],
       "urls": [
         "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami"
@@ -2142,7 +2007,7 @@
       "importance": 0.318
     },
     {
-      "id": "e49",
+      "id": "e46",
       "category": "politics",
       "tags": [
         "politics"
@@ -2170,7 +2035,7 @@
         "in"
       ],
       "article_ids": [
-        2
+        3
       ],
       "urls": [
         "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/"
@@ -2186,7 +2051,7 @@
       "importance": 0.318
     },
     {
-      "id": "e50",
+      "id": "e47",
       "category": "politics",
       "tags": [
         "politics"
@@ -2214,7 +2079,7 @@
         "vanessas"
       ],
       "article_ids": [
-        11
+        12
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/trump-uses-authoritarian-visual-language-to-manipulate-perceptions-by-vanessa-badre-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -2230,7 +2095,7 @@
       "importance": 0.318
     },
     {
-      "id": "e51",
+      "id": "e48",
       "category": "tech",
       "tags": [
         "tech"
@@ -2271,7 +2136,7 @@
       "importance": 0.0
     },
     {
-      "id": "e52",
+      "id": "e49",
       "category": "politics",
       "tags": [
         "politics"
@@ -2299,7 +2164,7 @@
         "巫统"
       ],
       "article_ids": [
-        49
+        47
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-24/10754436.shtml"
@@ -2312,48 +2177,7 @@
       "importance": 0.0
     },
     {
-      "id": "e53",
-      "category": "finance",
-      "tags": [
-        "finance"
-      ],
-      "score": 17.13,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白",
-      "keywords": [
-        "塑料废弃物转",
-        "蛋白棒",
-        "研究人",
-        "细菌",
-        "转化为",
-        "mit"
-      ],
-      "article_ids": [
-        61
-      ],
-      "urls": [
-        "https://www.ithome.com/1/047/234.htm"
-      ],
-      "titles": [
-        "用废塑料制作蛋白棒？MIT 用细菌将塑料废弃物转化为维生素和牛肉蛋白"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e54",
+      "id": "e50",
       "category": "finance",
       "tags": [
         "finance"
@@ -2381,7 +2205,7 @@
         "reserves"
       ],
       "article_ids": [
-        55
+        53
       ],
       "urls": [
         "https://www.atlanticcouncil.org/blogs/menasource/how-long-could-gulf-currencies-withstand-a-prolonged-economic-shock/"
@@ -2397,7 +2221,7 @@
       "importance": 0.273
     },
     {
-      "id": "e55",
+      "id": "e51",
       "category": "other",
       "tags": [],
       "score": 15.75,
@@ -2423,7 +2247,7 @@
         "呼吸"
       ],
       "article_ids": [
-        25
+        24
       ],
       "urls": [
         "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -2436,7 +2260,7 @@
       "importance": 0.0
     },
     {
-      "id": "e56",
+      "id": "e52",
       "category": "other",
       "tags": [],
       "score": 15.75,
@@ -2462,7 +2286,7 @@
         "中国"
       ],
       "article_ids": [
-        35
+        33
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-24/10754467.shtml"
@@ -2475,7 +2299,7 @@
       "importance": 0.0
     },
     {
-      "id": "e57",
+      "id": "e53",
       "category": "tech",
       "tags": [
         "tech",
@@ -2504,7 +2328,7 @@
         "布匹花"
       ],
       "article_ids": [
-        40
+        38
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-24/10754462.shtml"
@@ -2517,7 +2341,7 @@
       "importance": 0.0
     },
     {
-      "id": "e58",
+      "id": "e54",
       "category": "finance",
       "tags": [
         "finance"
@@ -2545,7 +2369,7 @@
         "赛道增"
       ],
       "article_ids": [
-        52
+        51
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-24/10754460.shtml"
