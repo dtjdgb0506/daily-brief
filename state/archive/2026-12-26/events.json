@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-26T07:33:12",
+  "generated_at": "2026-12-26T10:46:46",
   "run_date": "2026-12-26",
   "window_hours": 24,
   "content_day": "2026-12-25",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-25 当天：53/63 篇）",
-  "article_total": 53,
-  "event_total": 42,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-25 当天：50/60 篇）",
+  "article_total": 50,
+  "event_total": 40,
   "selected": [
-    "e4",
-    "e13",
+    "e3",
+    "e12",
     "e15",
     "e26",
-    "e40"
+    "e38"
   ],
   "followup": "e2",
   "warnings": [
@@ -48,7 +48,7 @@
         "our"
       ],
       "article_ids": [
-        51
+        48
       ],
       "urls": [
         "https://www.channelnewsasia.com/singapore/sia-flight-delhi-returns-singapore-due-landing-gear-door-issue-6736996"
@@ -65,55 +65,6 @@
     },
     {
       "id": "e2",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 30.62,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Supply chain ‘chaos’: China warns US against signing export bill",
-      "keywords": [
-        "thexport",
-        "tof",
-        "and",
-        "inew",
-        "usupply",
-        "chinare"
-      ],
-      "article_ids": [
-        15,
-        28
-      ],
-      "urls": [
-        "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-        "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-      ],
-      "titles": [
-        "Supply chain ‘chaos’: China warns US against signing export bill",
-        "China warns of global economic chaos over US chip law"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons"
-      },
-      "importance": 0.492
-    },
-    {
-      "id": "e3",
       "category": "tech",
       "tags": [
         "tech",
@@ -143,8 +94,8 @@
         "leo"
       ],
       "article_ids": [
-        19,
-        23
+        18,
+        22
       ],
       "urls": [
         "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
@@ -162,7 +113,7 @@
       "importance": 0.492
     },
     {
-      "id": "e4",
+      "id": "e3",
       "category": "tech",
       "tags": [
         "tech",
@@ -191,7 +142,7 @@
         "印西市"
       ],
       "article_ids": [
-        21
+        20
       ],
       "urls": [
         "https://www.ithome.com/1/047/762.htm"
@@ -204,7 +155,7 @@
       "importance": 0.0
     },
     {
-      "id": "e5",
+      "id": "e4",
       "category": "politics",
       "tags": [
         "politics"
@@ -248,7 +199,7 @@
       "importance": 0.318
     },
     {
-      "id": "e6",
+      "id": "e5",
       "category": "politics",
       "tags": [
         "politics"
@@ -292,7 +243,7 @@
       "importance": 0.318
     },
     {
-      "id": "e7",
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech"
@@ -320,7 +271,7 @@
         "school"
       ],
       "article_ids": [
-        39
+        38
       ],
       "urls": [
         "https://www.channelnewsasia.com/cna-insider/voices/primary-1-preparation-school-readiness-parenting-6728811"
@@ -336,7 +287,7 @@
       "importance": 0.408
     },
     {
-      "id": "e8",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech",
@@ -365,7 +316,7 @@
         "漫威"
       ],
       "article_ids": [
-        24
+        23
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176194.htm"
@@ -381,7 +332,7 @@
       "importance": 0.408
     },
     {
-      "id": "e9",
+      "id": "e8",
       "category": "tech",
       "tags": [
         "tech",
@@ -410,7 +361,7 @@
         "日本"
       ],
       "article_ids": [
-        37
+        36
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176193.htm"
@@ -426,7 +377,7 @@
       "importance": 0.408
     },
     {
-      "id": "e10",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics",
@@ -455,7 +406,7 @@
         "andemand"
       ],
       "article_ids": [
-        17
+        16
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
@@ -471,7 +422,7 @@
       "importance": 0.318
     },
     {
-      "id": "e11",
+      "id": "e10",
       "category": "politics",
       "tags": [
         "politics"
@@ -499,7 +450,7 @@
         "inews"
       ],
       "article_ids": [
-        30
+        29
       ],
       "urls": [
         "https://www.channelnewsasia.com/east-asia/japan-cyberattack-data-exposed-government-6737026"
@@ -515,7 +466,7 @@
       "importance": 0.318
     },
     {
-      "id": "e12",
+      "id": "e11",
       "category": "politics",
       "tags": [
         "politics",
@@ -544,7 +495,7 @@
         "on"
       ],
       "article_ids": [
-        40
+        39
       ],
       "urls": [
         "https://www.straitstimes.com/world/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout"
@@ -560,7 +511,7 @@
       "importance": 0.318
     },
     {
-      "id": "e13",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech",
@@ -602,6 +553,51 @@
       "importance": 0.0
     },
     {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 24.02,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China warns of global economic chaos over US chip law",
+      "keywords": [
+        "theconomicontrols",
+        "tofrom",
+        "and",
+        "inew",
+        "that",
+        "chinai"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "China warns of global economic chaos over US chip law"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-20",
+        "title": "What Colossal didn't say about its dire wolves"
+      },
+      "importance": 0.408
+    },
+    {
       "id": "e14",
       "category": "tech",
       "tags": [
@@ -630,7 +626,7 @@
         "christmasaid"
       ],
       "article_ids": [
-        52
+        49
       ],
       "urls": [
         "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
@@ -674,7 +670,7 @@
         "将成为甲"
       ],
       "article_ids": [
-        20
+        19
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86257"
@@ -749,14 +745,14 @@
         "CNA"
       ],
       "freshness": 0.25,
-      "representative_title": "He came home broke after his Game of Thrones venture failed. Now he's bringing fictional worlds to life in Singapore",
+      "representative_title": "He lost his savings on a Game of Thrones attraction. Now he's working to be 'Singapore's Walt Disney'",
       "keywords": [
         "the",
-        "tofictional",
+        "tofrom",
         "he",
         "his",
-        "inow",
-        "and"
+        "and",
+        "inoworking"
       ],
       "article_ids": [
         2
@@ -765,7 +761,7 @@
         "https://www.channelnewsasia.com/cna-insider/up-close/game-thrones-venture-failed-immersive-gaming-experiences-6714116"
       ],
       "titles": [
-        "He came home broke after his Game of Thrones venture failed. Now he's bringing fictional worlds to life in Singapore"
+        "He lost his savings on a Game of Thrones attraction. Now he's working to be 'Singapore's Walt Disney'"
       ],
       "is_followup": true,
       "followup_of": {
@@ -849,7 +845,7 @@
         "in"
       ],
       "article_ids": [
-        22
+        21
       ],
       "urls": [
         "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
@@ -935,7 +931,7 @@
         "货轮幸"
       ],
       "article_ids": [
-        50
+        47
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176195.htm"
@@ -1068,7 +1064,7 @@
         "itruce"
       ],
       "article_ids": [
-        18
+        17
       ],
       "urls": [
         "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/"
@@ -1113,7 +1109,7 @@
         "aspain"
       ],
       "article_ids": [
-        31
+        30
       ],
       "urls": [
         "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss"
@@ -1157,7 +1153,7 @@
         "扩军"
       ],
       "article_ids": [
-        32
+        31
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml"
@@ -1244,7 +1240,7 @@
         "withave"
       ],
       "article_ids": [
-        48
+        45
       ],
       "urls": [
         "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
@@ -1289,7 +1285,7 @@
         "实施临"
       ],
       "article_ids": [
-        16
+        15
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml"
@@ -1362,50 +1358,6 @@
         "jargon": 0
       },
       "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Finland says it likely shot down an armed Russian cruise missile",
-      "keywords": [
-        "the",
-        "ofinlandown",
-        "in",
-        "on",
-        "russian",
-        "and"
-      ],
-      "article_ids": [
-        45
-      ],
-      "urls": [
-        "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
-      ],
-      "titles": [
-        "Finland says it likely shot down an armed Russian cruise missile"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-20",
-        "title": "Sydney to host William's environmental Earthshot Prize in 2027"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e32",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
         "Straits Times"
       ],
       "freshness": 0.25,
@@ -1419,7 +1371,7 @@
         "yemen"
       ],
       "article_ids": [
-        47
+        44
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/vessel-struck-at-yemens-ras-isa-port-military-sources-say"
@@ -1435,51 +1387,7 @@
       "importance": 0.318
     },
     {
-      "id": "e33",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 19.66,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "全球每两副AI眼镜有一副产自东莞",
-      "keywords": [
-        "眼镜有",
-        "ai",
-        "东莞",
-        "全球每两副产自东",
-        "有一副",
-        "今年"
-      ],
-      "article_ids": [
-        44
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15490956.html"
-      ],
-      "titles": [
-        "全球每两副AI眼镜有一副产自东莞"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-24",
-        "title": "让 ChatGPT 给你写一封年终信，可能是今年最流行的赛博算命"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e34",
+      "id": "e32",
       "category": "politics",
       "tags": [
         "politics"
@@ -1507,7 +1415,7 @@
         "buthat"
       ],
       "article_ids": [
-        38
+        37
       ],
       "urls": [
         "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
@@ -1523,7 +1431,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e33",
       "category": "other",
       "tags": [],
       "score": 19.21,
@@ -1565,7 +1473,7 @@
       "importance": 0.219
     },
     {
-      "id": "e36",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics",
@@ -1594,7 +1502,7 @@
         "in"
       ],
       "article_ids": [
-        25
+        24
       ],
       "urls": [
         "https://thediplomat.com/2026/12/kazakhstans-critical-raw-materials-kazakh-owned-chinese-built-but-where-is-the-eu/"
@@ -1610,7 +1518,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e35",
       "category": "tech",
       "tags": [
         "tech"
@@ -1638,7 +1546,7 @@
         "机器人"
       ],
       "article_ids": [
-        29
+        28
       ],
       "urls": [
         "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1651,7 +1559,7 @@
       "importance": 0.0
     },
     {
-      "id": "e38",
+      "id": "e36",
       "category": "other",
       "tags": [],
       "score": 16.7,
@@ -1677,7 +1585,7 @@
         "she"
       ],
       "article_ids": [
-        27
+        26
       ],
       "urls": [
         "https://english.elpais.com/health/2026-12-25/children-who-cant-sleep-without-their-parents-help-experts-explain-the-phenomenon.html"
@@ -1693,7 +1601,7 @@
       "importance": 0.219
     },
     {
-      "id": "e39",
+      "id": "e37",
       "category": "other",
       "tags": [],
       "score": 16.7,
@@ -1719,7 +1627,7 @@
         "song"
       ],
       "article_ids": [
-        43
+        42
       ],
       "urls": [
         "https://english.elpais.com/culture/2026-12-25/our-bums-are-covered-in-pimples-the-classic-camp-song-that-france-tried-to-censor.html"
@@ -1735,7 +1643,7 @@
       "importance": 0.219
     },
     {
-      "id": "e40",
+      "id": "e38",
       "category": "finance",
       "tags": [
         "finance"
@@ -1763,7 +1671,7 @@
         "支持"
       ],
       "article_ids": [
-        34
+        33
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml"
@@ -1776,7 +1684,7 @@
       "importance": 0.0
     },
     {
-      "id": "e41",
+      "id": "e39",
       "category": "finance",
       "tags": [
         "finance"
@@ -1820,7 +1728,7 @@
       "importance": 0.273
     },
     {
-      "id": "e42",
+      "id": "e40",
       "category": "other",
       "tags": [],
       "score": 13.17,
@@ -1846,7 +1754,7 @@
         "能否"
       ],
       "article_ids": [
-        33
+        32
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-25/10755088.shtml"
