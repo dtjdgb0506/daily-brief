@@ -1,0 +1,1816 @@
+{
+  "generated_at": "2026-12-27T06:53:03",
+  "run_date": "2026-12-27",
+  "window_hours": 24,
+  "content_day": "2026-12-26",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-26 当天：48/53 篇）",
+  "article_total": 48,
+  "event_total": 42,
+  "selected": [
+    "e1",
+    "e2",
+    "e6",
+    "e7",
+    "e8"
+  ],
+  "followup": "e12",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "keywords": [
+        "thelderly",
+        "inearby",
+        "fire",
+        "of",
+        "ato",
+        "people"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "At least 14 elderly people killed in retirement home fire in Brazil"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 27.19,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "keywords": [
+        "the",
+        "iniger",
+        "andozens",
+        "chad",
+        "haramilitary",
+        "bokofor"
+      ],
+      "article_ids": [
+        2,
+        16
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+        "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Boko Haram attack kills dozens of Chadian soldiers",
+        "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 27.19,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World",
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "keywords": [
+        "thendsaid",
+        "on",
+        "of",
+        "in",
+        "and",
+        "kyiv"
+      ],
+      "article_ids": [
+        26,
+        30
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+        "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+      ],
+      "titles": [
+        "Russia hits Kyiv with missiles after Christmas truce ends",
+        "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.402
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ukrainian war widow joins border guards after husband’s death",
+      "keywords": [
+        "the",
+        "in",
+        "andeath",
+        "ofor",
+        "to",
+        "washe"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss"
+      ],
+      "titles": [
+        "Ukrainian war widow joins border guards after husband’s death"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 26.42,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "UBS in Miami? One bank’s 10 wild predictions for 2027Stock Chart IconStock Chart Icon",
+      "keywords": [
+        "the",
+        "and",
+        "in",
+        "bank",
+        "for",
+        "ton"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+      ],
+      "titles": [
+        "UBS in Miami? One bank’s 10 wild predictions for 2027Stock Chart IconStock Chart Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e6",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.24,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 2,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家",
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "科学家发现幽门螺杆菌天然抗体",
+      "keywords": [
+        "抗体",
+        "幽门螺杆菌的",
+        "研究",
+        "胃癌",
+        "疫苗",
+        "发现"
+      ],
+      "article_ids": [
+        6,
+        43
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86263",
+        "https://www.ithome.com/1/047/991.htm"
+      ],
+      "titles": [
+        "科学家发现幽门螺杆菌天然抗体",
+        "科学家发现幽门螺杆菌天然抗体，在小鼠实验中成功预防胃癌"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e7",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.92,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元",
+      "keywords": [
+        "mate",
+        "版本",
+        "官方翻新机上市",
+        "pro",
+        "gb+512gb",
+        "华为"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.ithome.com/1/047/990.htm"
+      ],
+      "titles": [
+        "4199 元起华为 Mate 80/Pro 系列官方翻新机上市：非凡大师最高 9999 元，较新机低 1200~2300 元"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e8",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "keywords": [
+        "ithenergy",
+        "andoestartup",
+        "tofoodesigned",
+        "whathatop",
+        "why",
+        "noteworthy"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
+      ],
+      "titles": [
+        "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "比亚迪第3000座闪充高速站正式落成",
+      "keywords": [
+        "高速站正",
+        "比亚迪第",
+        "闪充高",
+        "座闪",
+        "正式落成",
+        "覆盖"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15491938.html"
+      ],
+      "titles": [
+        "比亚迪第3000座闪充高速站正式落成"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e10",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Houthi missile attack on Riyadh: 2 women killed",
+      "keywords": [
+        "the",
+        "on",
+        "riyadhouthin",
+        "andec",
+        "fromissile",
+        "women"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say"
+      ],
+      "titles": [
+        "Houthi missile attack on Riyadh: 2 women killed"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e11",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Houthi drone strike kills 7 civilians in Taiz, Yemen",
+      "keywords": [
+        "the",
+        "in",
+        "taiz",
+        "androne",
+        "on",
+        "yemen"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says"
+      ],
+      "titles": [
+        "Houthi drone strike kills 7 civilians in Taiz, Yemen"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭-中新网",
+      "keywords": [
+        "国防部",
+        "俄罗斯国新闻网",
+        "发射",
+        "火箭",
+        "联盟",
+        "运载火"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml"
+      ],
+      "titles": [
+        "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "中国航天“老将”再立新功！44岁的长征二号丙成功发射一箭三星--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+      "keywords": [
+        "铜陵市义",
+        "检修时转",
+        "转炉喷",
+        "喷爆致人员死",
+        "死亡",
+        "事故系检"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15491930.html"
+      ],
+      "titles": [
+        "铜陵“12·25”事故系检修时转炉喷爆致人员死亡"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "不用高端主板、不用液氮！玩家用普通B450主板将锐龙5 3500X超频至4.825GHz--快科技--科技改变未来",
+      "keywords": [
+        "科技",
+        "主板将",
+        "锐龙",
+        "快科",
+        "b450",
+        "不用高端主"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1176/1176293.htm"
+      ],
+      "titles": [
+        "不用高端主板、不用液氮！玩家用普通B450主板将锐龙5 3500X超频至4.825GHz--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-22",
+        "title": "两个月卖不掉就亏几万！车商：卖二手车成了高危行业--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.24,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "多家中国公司出手抵制Anthropic：从屏蔽爬虫到拒绝授权！--快科技--科技改变未来",
+      "keywords": [
+        "anthropiclaude",
+        "科技",
+        "相关",
+        "模型",
+        "快科",
+        "中国公"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1176/1176295.htm"
+      ],
+      "titles": [
+        "多家中国公司出手抵制Anthropic：从屏蔽爬虫到拒绝授权！--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-22",
+        "title": "两个月卖不掉就亏几万！车商：卖二手车成了高危行业--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ukraine soldiers use ground robot to evacuate civilians",
+      "keywords": [
+        "thevacuees",
+        "tofrom",
+        "and",
+        "robothat",
+        "soldiers",
+        "on"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/ukraine-soldiers-use-ground-robot-to-evacuate-four-civilians-from-a-front-line-village"
+      ],
+      "titles": [
+        "Ukraine soldiers use ground robot to evacuate civilians"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Mexico City’s last living river",
+      "keywords": [
+        "the",
+        "martoneariver.patricio",
+        "river",
+        "ineza",
+        "ofor",
+        "and"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://english.elpais.com/climate/2026-12-26/mexico-citys-last-living-river.html"
+      ],
+      "titles": [
+        "Mexico City’s last living river"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e18",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Gaza strikes kill eight Palestinians, including a child",
+      "keywords": [
+        "theisenkot",
+        "in",
+        "gazandechild",
+        "israelincluding",
+        "hamastrikesaid",
+        "ton"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/israeli-strikes-in-gaza-kill-eight-people-palestinian-officials-say"
+      ],
+      "titles": [
+        "Gaza strikes kill eight Palestinians, including a child"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e19",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.07,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 2
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%-中新网",
+      "keywords": [
+        "智能穿戴产业",
+        "中国智",
+        "眼镜",
+        "南昌",
+        "消费",
+        "售额同比增长"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml"
+      ],
+      "titles": [
+        "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-26",
+        "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e20",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "蔡磊发文称不愿被当成励志符号：靠同情和情怀的热度一定会散--快科技--科技改变未来",
+      "keywords": [
+        "科技",
+        "蔡磊发",
+        "快科",
+        "渐冻症",
+        "发文",
+        "qq"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1176/1176294.htm"
+      ],
+      "titles": [
+        "蔡磊发文称不愿被当成励志符号：靠同情和情怀的热度一定会散--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-22",
+        "title": "两个月卖不掉就亏几万！车商：卖二手车成了高危行业--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Timothy Garton Ash, historian: ‘The challenge for Europe is threefold: China, economically; Russia, militarily; and the",
+      "keywords": [
+        "theuropean",
+        "ofor",
+        "and",
+        "to",
+        "in",
+        "thathis"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://english.elpais.com/eps/2026-12-26/timothy-garton-ash-historian-the-challenge-for-europe-is-threefold-china-economically-russia-militarily-and-the-us-politically.html"
+      ],
+      "titles": [
+        "Timothy Garton Ash, historian: ‘The challenge for Europe is threefold: China, economically; Russia, militarily; and the"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e22",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.75,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "马斯克再次警告日本“正在走向衰亡”：除非情况有所改变 否则日本最终将不复存在--快科技--科技改变未来",
+      "keywords": [
+        "日本最终将不复存在",
+        "科技",
+        "马斯克",
+        "快科",
+        "改变",
+        "人口"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1176/1176292.htm"
+      ],
+      "titles": [
+        "马斯克再次警告日本“正在走向衰亡”：除非情况有所改变 否则日本最终将不复存在--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-22",
+        "title": "两个月卖不掉就亏几万！车商：卖二手车成了高危行业--快科技--科技改变未来"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e23",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+      "keywords": [
+        "卡普空社长辻",
+        "辻本春弘",
+        "ai",
+        "环节",
+        "由人类",
+        "完成"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.ithome.com/1/047/989.htm"
+      ],
+      "titles": [
+        "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+      "keywords": [
+        "al",
+        "jazeera",
+        "respondshuterminology",
+        "tof",
+        "islamabadec",
+        "pakistanetwork"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss"
+      ],
+      "titles": [
+        "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e25",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Hezbollah supporters block Beirut airport road as protests resume",
+      "keywords": [
+        "hezbollahauluggage",
+        "supporters",
+        "beiruton",
+        "as",
+        "protests",
+        "block"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
+      ],
+      "titles": [
+        "Hezbollah supporters block Beirut airport road as protests resume"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e26",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+      "keywords": [
+        "the",
+        "ofor",
+        "ito",
+        "bread",
+        "and",
+        "jerusalemusleheritage"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
+      ],
+      "titles": [
+        "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e27",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Should we leave NYC and raise our kids in the countryside?",
+      "keywords": [
+        "tofor",
+        "the",
+        "inew",
+        "andour",
+        "we",
+        "you"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html"
+      ],
+      "titles": [
+        "Should we leave NYC and raise our kids in the countryside?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e28",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.12,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本舆论反对防卫预算增加 担忧影响经济民生-中新网",
+      "keywords": [
+        "预算案",
+        "日本舆",
+        "防卫预",
+        "增加",
+        "舆论反",
+        "担忧影"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml"
+      ],
+      "titles": [
+        "日本舆论反对防卫预算增加 担忧影响经济民生-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.12,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
+      "keywords": [
+        "伊拉克与伊",
+        "局势升",
+        "避免局",
+        "升级",
+        "伊朗两国外",
+        "强调避"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15491922.html"
+      ],
+      "titles": [
+        "伊拉克与伊朗两国外长通话，强调避免局势升级"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e30",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 19.08,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Buffett's children remain in control at Berkshire... for nowZoom In IconZoom In IconZoom In IconZoom In Icon",
+      "keywords": [
+        "thestate",
+        "ofor",
+        "buffetto",
+        "in",
+        "and",
+        "shares"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html"
+      ],
+      "titles": [
+        "Buffett's children remain in control at Berkshire... for nowZoom In IconZoom In IconZoom In IconZoom In Icon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e31",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "众智园在北京启动 将建设国家众智人工智能产业园-中新网",
+      "keywords": [
+        "众智能产",
+        "人工智园在北",
+        "北京启",
+        "产业园",
+        "创新网",
+        "国家众"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml"
+      ],
+      "titles": [
+        "众智园在北京启动 将建设国家众智人工智能产业园-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e32",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 18.35,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "keywords": [
+        "the",
+        "tofor",
+        "in",
+        "thatobacco",
+        "and",
+        "social"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/"
+      ],
+      "titles": [
+        "Social Media Is Experiencing Its Big Tobacco Moment"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e33",
+      "category": "other",
+      "tags": [],
+      "score": 18.31,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Freenet 1.0 释出",
+      "keywords": [
+        "freenet",
+        "中心化",
+        "所有",
+        "释出",
+        "共享硬盘",
+        "举报"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86260"
+      ],
+      "titles": [
+        "Freenet 1.0 释出"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e34",
+      "category": "other",
+      "tags": [],
+      "score": 18.31,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+      "keywords": [
+        "中文电",
+        "仓颉输入法发表",
+        "发明人朱邦复去",
+        "e6",
+        "去世",
+        "享年"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86264"
+      ],
+      "titles": [
+        "仓颉输入法发明人朱邦复去世，享年 89 岁"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-24",
+        "title": "Clint Eastwood 去世，享年 96 岁"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e35",
+      "category": "other",
+      "tags": [],
+      "score": 18.31,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "孟加拉国麻疹疫情致 1468 人死亡",
+      "keywords": [
+        "孟加拉国麻",
+        "麻疹疫情致",
+        "死亡",
+        "疫苗接",
+        "所有",
+        "人死"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86261"
+      ],
+      "titles": [
+        "孟加拉国麻疹疫情致 1468 人死亡"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e36",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "What Did Thailand’s War on Cambodian Scams Achieve?",
+      "keywords": [
+        "the",
+        "andid",
+        "ofrom",
+        "scam",
+        "on",
+        "to"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/"
+      ],
+      "titles": [
+        "What Did Thailand’s War on Cambodian Scams Achieve?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e37",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "世界发展越快，越需长远眼光-中新网",
+      "keywords": [
+        "发展越快",
+        "中国家",
+        "长远眼光",
+        "规划",
+        "世界发",
+        "越需长"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml"
+      ],
+      "titles": [
+        "世界发展越快，越需长远眼光-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e38",
+      "category": "other",
+      "tags": [],
+      "score": 16.7,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Latin America: A continent in constant construction",
+      "keywords": [
+        "the",
+        "ofor",
+        "and",
+        "in",
+        "itor",
+        "is"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://english.elpais.com/culture/2026-12-26/latin-america-a-continent-in-constant-construction.html"
+      ],
+      "titles": [
+        "Latin America: A continent in constant construction"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e39",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 15.76,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读-中新网",
+      "keywords": [
+        "住房地产",
+        "好房子",
+        "建设",
+        "市场",
+        "库存",
+        "项目"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml"
+      ],
+      "titles": [
+        "支持好地配好房 明年房地产市场有哪些新趋势？最新解读-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-26",
+        "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e40",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 15.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "英媒：全球舆论朝对中国有利方向转变-中新网",
+      "keywords": [
+        "中国的",
+        "全球舆论朝对",
+        "对中新网",
+        "国有利方",
+        "转变",
+        "方向转"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml"
+      ],
+      "titles": [
+        "英媒：全球舆论朝对中国有利方向转变-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e41",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 14.83,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 4
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "前三季度广东完成城市更新项目投资3256亿元-中新网",
+      "keywords": [
+        "更新项",
+        "城市更",
+        "项目投",
+        "广东完",
+        "广州",
+        "改造"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-26/10755380.shtml"
+      ],
+      "titles": [
+        "前三季度广东完成城市更新项目投资3256亿元-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e42",
+      "category": "other",
+      "tags": [],
+      "score": 14.32,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+      "keywords": [
+        "唱片机",
+        "黑胶唱",
+        "设计",
+        "音响系统",
+        "磁带",
+        "tttrettitre"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "这套挂在墙上的音响，装下了半个世纪的听歌史"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
