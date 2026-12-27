@@ -1,0 +1,1768 @@
+{
+  "generated_at": "2026-12-28T06:53:11",
+  "run_date": "2026-12-28",
+  "window_hours": 24,
+  "content_day": "2026-12-27",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-27 当天：44/50 篇）",
+  "article_total": 44,
+  "event_total": 41,
+  "selected": [
+    "e3",
+    "e5",
+    "e8",
+    "e9",
+    "e32"
+  ],
+  "followup": "e6",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "keywords": [
+        "the",
+        "in",
+        "hezbollahasaturday",
+        "ofor",
+        "ton",
+        "and"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+      ],
+      "titles": [
+        "Israel kills Hezbollah military chief in major attack in Lebanon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "keywords": [
+        "thelection",
+        "in",
+        "ofactoryears",
+        "andeadly",
+        "serbiastudenthat",
+        "presidential"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+      ],
+      "titles": [
+        "Serbia votes in presidential election in the wake of deadly factory blasts"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 26.6,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Quiz: Can you ace our exam on 2026 global health good news?",
+      "keywords": [
+        "global",
+        "health",
+        "quiz",
+        "our",
+        "goodoes",
+        "news"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
+      ],
+      "titles": [
+        "Quiz: Can you ace our exam on 2026 global health good news?"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.98,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "keywords": [
+        "thel",
+        "ini",
+        "tof",
+        "and",
+        "bolivia",
+        "have"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "El Niño-linked heatwave in Bolivia kills 13, president says"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.32,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨-中新网",
+      "keywords": [
+        "黎巴嫩真",
+        "真主党武装总参谋长阿",
+        "阿布",
+        "伊萨",
+        "以色列",
+        "打死黎"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml"
+      ],
+      "titles": [
+        "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e6",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "keywords": [
+        "ithe",
+        "andoestartup",
+        "tofor",
+        "istartups",
+        "whathatop",
+        "why"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
+      ],
+      "titles": [
+        "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e7",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AMD速龙单核CPU还能战：搭配AGP显卡跑Windows 11！还是27H2--快科技--科技改变未来",
+      "keywords": [
+        "科技",
+        "windows",
+        "cpu",
+        "快科",
+        "指令",
+        "速龙单"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1176/1176376.htm"
+      ],
+      "titles": [
+        "AMD速龙单核CPU还能战：搭配AGP显卡跑Windows 11！还是27H2--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-22",
+        "title": "两个月卖不掉就亏几万！车商：卖二手车成了高危行业--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e8",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+      "keywords": [
+        "攻击",
+        "迭代可实",
+        "碰撞攻",
+        "轮迭",
+        "实现碰",
+        "sha-512"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86270"
+      ],
+      "titles": [
+        "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "鸿蒙的第一个 1 亿，属于谁？",
+      "keywords": [
+        "鸿蒙生",
+        "开发者",
+        "系统",
+        "操作系",
+        "生态",
+        "设备"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "鸿蒙的第一个 1 亿，属于谁？"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
+      "keywords": [
+        "tonorthernew",
+        "and",
+        "thengland",
+        "rail",
+        "avoid",
+        "with"
+      ],
+      "article_ids": [
+        12
+      ],
+      "urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland"
+      ],
+      "titles": [
+        "Rail passengers urged to avoid Sunday travel across northern England and to Scotland"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e11",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 22.13,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+      "keywords": [
+        "theconomyearecession",
+        "tofor",
+        "is",
+        "in",
+        "andark",
+        "will"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook"
+      ],
+      "titles": [
+        "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 21.7,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "keywords": [
+        "the",
+        "ofusion",
+        "ton",
+        "in",
+        "ithathiso",
+        "and"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/"
+      ],
+      "titles": [
+        "The Dream of Cold Fusion Is Trying to Rise From the Dead"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e13",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Charles de Gaulle's home named historic monument",
+      "keywords": [
+        "the",
+        "ande",
+        "inamedec",
+        "ofrance",
+        "gaulle",
+        "charles"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/france-designates-wartime-leader-charles-de-gaulles-home-a-historic-monument"
+      ],
+      "titles": [
+        "Charles de Gaulle's home named historic monument"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e14",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Iran's nuclear activities 'stronger than before': atomic energy chief",
+      "keywords": [
+        "thenergy",
+        "nuclear",
+        "and",
+        "of",
+        "ton",
+        "iran"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
+      ],
+      "titles": [
+        "Iran's nuclear activities 'stronger than before': atomic energy chief"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e15",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "China's lookalike cars force Western rivals into a fight on two fronts",
+      "keywords": [
+        "the",
+        "tofor",
+        "andesign",
+        "in",
+        "on",
+        "cars"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+      ],
+      "titles": [
+        "China's lookalike cars force Western rivals into a fight on two fronts"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数",
+      "keywords": [
+        "王腾预告枕",
+        "今日宜休王",
+        "枕头产",
+        "产品下月登场",
+        "成本就不",
+        "不止两位数"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://www.ithome.com/1/048/261.htm"
+      ],
+      "titles": [
+        "今日宜休王腾预告枕头产品下月登场：光成本就不止两位数"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e17",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃-中新网",
+      "keywords": [
+        "图书",
+        "扫描后丢弃",
+        "企业",
+        "训练",
+        "美国",
+        "模型"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml"
+      ],
+      "titles": [
+        "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "丰田主动找日产谈合作！发动机和混动技术都要共享--快科技--科技改变未来",
+      "keywords": [
+        "日产谈合",
+        "丰田主",
+        "科技术",
+        "合作",
+        "混动机和混",
+        "快科"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1176/1176378.htm"
+      ],
+      "titles": [
+        "丰田主动找日产谈合作！发动机和混动技术都要共享--快科技--科技改变未来"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e19",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 20.59,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "贵州茅台：酱香酒明年投放量将与今年持平，对经销商实行分档准入制",
+      "keywords": [
+        "茅台",
+        "贵州茅",
+        "酱香酒明",
+        "投放量将与今年持",
+        "准入",
+        "明年投"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15492878.html"
+      ],
+      "titles": [
+        "贵州茅台：酱香酒明年投放量将与今年持平，对经销商实行分档准入制"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e20",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "keywords": [
+        "the",
+        "in",
+        "saudinterceptedebrisay",
+        "on",
+        "and",
+        "twof"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ukraine strikes Russian missile plant with domestic missiles",
+      "keywords": [
+        "the",
+        "ukraine",
+        "missilesaid",
+        "on",
+        "andomestic",
+        "russian"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says"
+      ],
+      "titles": [
+        "Ukraine strikes Russian missile plant with domestic missiles"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e22",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Robert Fico's Moscow trip to meet Vladimir Putin",
+      "keywords": [
+        "tof",
+        "the",
+        "ficon",
+        "moscowithaslovak",
+        "putin",
+        "and"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says"
+      ],
+      "titles": [
+        "Robert Fico's Moscow trip to meet Vladimir Putin"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Iraq raises security amid Kataib Hezbollah tensions",
+      "keywords": [
+        "the",
+        "toforcestate",
+        "and",
+        "iraq",
+        "security",
+        "in"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia"
+      ],
+      "titles": [
+        "Iraq raises security amid Kataib Hezbollah tensions"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "keywords": [
+        "the",
+        "tofor",
+        "inorthernothat",
+        "ireland",
+        "government",
+        "ono"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+      ],
+      "titles": [
+        "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e25",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
+      "keywords": [
+        "内蒙古自治区党",
+        "干部局原局长辛",
+        "辛晓瑞被",
+        "党委老干",
+        "收受",
+        "职务"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15492874.html"
+      ],
+      "titles": [
+        "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+      "keywords": [
+        "机构银",
+        "攻击",
+        "支付机",
+        "ai",
+        "多家支",
+        "银企直联端"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.ithome.com/1/048/264.htm"
+      ],
+      "titles": [
+        "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e27",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "界面新闻"
+      ],
+      "freshness": 0.25,
+      "representative_title": "上海警方通报女生索要动漫周边未果伤人",
+      "keywords": [
+        "上海警方通",
+        "通报女生索",
+        "索要动漫周边未",
+        "未果伤人",
+        "中国",
+        "青浦"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://www.jiemian.com/article/15492866.html"
+      ],
+      "titles": [
+        "上海警方通报女生索要动漫周边未果伤人"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e28",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "三省堂年度词是被 AI 超越的 Gyurareru",
+      "keywords": [
+        "ai",
+        "年度词",
+        "词是被",
+        "三省堂年",
+        "超越的",
+        "gyurareru"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86269"
+      ],
+      "titles": [
+        "三省堂年度词是被 AI 超越的 Gyurareru"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘US pressure on Cuba is causing enormous mental health crisis’",
+      "keywords": [
+        "us",
+        "on",
+        "pressurenormous",
+        "is",
+        "cubare",
+        "causing"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss"
+      ],
+      "titles": [
+        "‘US pressure on Cuba is causing enormous mental health crisis’"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e30",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Dagoberto Mata, the voice of wounded Colombian soldiers who will not be silenced",
+      "keywords": [
+        "the",
+        "ofor",
+        "inothose",
+        "he",
+        "ton",
+        "and"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-12-27/dagoberto-mata-the-voice-of-wounded-colombian-soldiers-who-will-not-be-silenced.html"
+      ],
+      "titles": [
+        "Dagoberto Mata, the voice of wounded Colombian soldiers who will not be silenced"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e31",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A blue tsunami thanks to Latino voters",
+      "keywords": [
+        "the",
+        "andemocrats",
+        "tofor",
+        "latinonothis",
+        "voters",
+        "in"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://english.elpais.com/usa/2026-12-27/a-blue-tsunami-thanks-to-latino-voters.html"
+      ],
+      "titles": [
+        "A blue tsunami thanks to Latino voters"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e32",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "keywords": [
+        "killedec",
+        "and",
+        "oileast",
+        "spillsailorseafarersince",
+        "as",
+        "iran"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+      ],
+      "titles": [
+        "Sailors killed and oil spills mount as Iran war engulfs Hormuz"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e33",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.91,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
+      "keywords": [
+        "股价上",
+        "施乐打",
+        "打印机被认",
+        "网络攻击而",
+        "上涨",
+        "而股"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86267"
+      ],
+      "titles": [
+        "施乐打印机被认为能帮助抵御网络攻击而股价上涨"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e34",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 17.45,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言-中新网",
+      "keywords": [
+        "贸易",
+        "自由贸",
+        "中国汽",
+        "汽车戳",
+        "进口中",
+        "美国"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml"
+      ],
+      "titles": [
+        "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "英教授：“封杀”中国汽车只能拖慢美国产业升级-中新网"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e35",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "尼泊尔一直升机坠毁 机上4人全部遇难-中新网",
+      "keywords": [
+        "尼泊尔一直",
+        "直升机上",
+        "遇难",
+        "坠毁",
+        "人全部遇",
+        "机坠"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-27/10755620.shtml"
+      ],
+      "titles": [
+        "尼泊尔一直升机坠毁 机上4人全部遇难-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e36",
+      "category": "other",
+      "tags": [],
+      "score": 16.7,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+      "keywords": [
+        "andestruction",
+        "el",
+        "paraguay",
+        "brazil",
+        "ninofamiliesevere",
+        "floods"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
+      ],
+      "titles": [
+        "El Nino floods cause destruction across Paraguay, Brazil and Ecuador"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e37",
+      "category": "other",
+      "tags": [],
+      "score": 16.46,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
+      "keywords": [
+        "文件被",
+        "恶意程",
+        "程序",
+        "eztv",
+        "所有",
+        "windows"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86266"
+      ],
+      "titles": [
+        "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e38",
+      "category": "other",
+      "tags": [],
+      "score": 16.04,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 1
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "九号电动 N3 90 闪骑发布：2.3kW 高性能电机 + 最高车速 65km/h，首发 4299 元起",
+      "keywords": [
+        "九号电动",
+        "闪骑发布",
+        "元起",
+        "高性能电机",
+        "最高车速",
+        "首发"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.ithome.com/1/048/265.htm"
+      ],
+      "titles": [
+        "九号电动 N3 90 闪骑发布：2.3kW 高性能电机 + 最高车速 65km/h，首发 4299 元起"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e39",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 15.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 2
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI跑得快，影视业不必慌-中新网",
+      "keywords": [
+        "ai",
+        "跑得快",
+        "影视业不必慌",
+        "作者",
+        "创作",
+        "视频"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml"
+      ],
+      "titles": [
+        "AI跑得快，影视业不必慌-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e40",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "今冬中国北方首船智利进口车厘子抵达天津港-中新网",
+      "keywords": [
+        "智利进口车",
+        "天津港",
+        "车厘子抵达天",
+        "北方首船智",
+        "中国北",
+        "今冬中新网"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml"
+      ],
+      "titles": [
+        "今冬中国北方首船智利进口车厘子抵达天津港-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e41",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 12.43,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 3
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行-中新网",
+      "keywords": [
+        "中国经",
+        "投资中新",
+        "发展",
+        "市场",
+        "经济",
+        "侨商"
+      ],
+      "article_ids": [
+        10
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml"
+      ],
+      "titles": [
+        "（年终特稿）投资中国共享机遇 侨界与中国经济同行-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-24",
+        "title": "二点六亿里，藏着超大规模市场潜力（经济时评）-中新网"
+      },
+      "importance": 0.273
+    }
+  ]
+}
