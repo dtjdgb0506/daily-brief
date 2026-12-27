@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-27T06:53:03",
+  "generated_at": "2026-12-27T10:04:03",
   "run_date": "2026-12-27",
   "window_hours": 24,
   "content_day": "2026-12-26",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-26 当天：48/53 篇）",
-  "article_total": 48,
-  "event_total": 42,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-26 当天：45/50 篇）",
+  "article_total": 45,
+  "event_total": 39,
   "selected": [
     "e1",
     "e2",
+    "e5",
     "e6",
-    "e7",
-    "e8"
+    "e7"
   ],
-  "followup": "e12",
+  "followup": "e11",
   "warnings": [],
   "events": [
     {
@@ -46,7 +46,7 @@
         "people"
       ],
       "article_ids": [
-        46
+        43
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
@@ -84,12 +84,12 @@
         "iniger",
         "andozens",
         "chad",
-        "haramilitary",
-        "bokofor"
+        "bokofor",
+        "haramilitary"
       ],
       "article_ids": [
         2,
-        16
+        15
       ],
       "urls": [
         "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
@@ -133,8 +133,8 @@
         "kyiv"
       ],
       "article_ids": [
-        26,
-        30
+        25,
+        29
       ],
       "urls": [
         "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
@@ -153,50 +153,6 @@
     },
     {
       "id": "e4",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 26.85,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Ukrainian war widow joins border guards after husband’s death",
-      "keywords": [
-        "the",
-        "in",
-        "andeath",
-        "ofor",
-        "to",
-        "washe"
-      ],
-      "article_ids": [
-        42
-      ],
-      "urls": [
-        "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss"
-      ],
-      "titles": [
-        "Ukrainian war widow joins border guards after husband’s death"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-23",
-        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e5",
       "category": "finance",
       "tags": [
         "finance"
@@ -224,7 +180,7 @@
         "ton"
       ],
       "article_ids": [
-        45
+        42
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
@@ -240,7 +196,7 @@
       "importance": 0.273
     },
     {
-      "id": "e6",
+      "id": "e5",
       "category": "tech",
       "tags": [
         "tech"
@@ -270,7 +226,7 @@
       ],
       "article_ids": [
         6,
-        43
+        40
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86263",
@@ -285,7 +241,7 @@
       "importance": 0.0
     },
     {
-      "id": "e7",
+      "id": "e6",
       "category": "tech",
       "tags": [
         "tech",
@@ -314,7 +270,7 @@
         "华为"
       ],
       "article_ids": [
-        28
+        27
       ],
       "urls": [
         "https://www.ithome.com/1/047/990.htm"
@@ -327,7 +283,7 @@
       "importance": 0.0
     },
     {
-      "id": "e8",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech"
@@ -355,7 +311,7 @@
         "noteworthy"
       ],
       "article_ids": [
-        11
+        10
       ],
       "urls": [
         "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
@@ -368,7 +324,7 @@
       "importance": 0.0
     },
     {
-      "id": "e9",
+      "id": "e8",
       "category": "tech",
       "tags": [
         "tech",
@@ -397,7 +353,7 @@
         "覆盖"
       ],
       "article_ids": [
-        21
+        20
       ],
       "urls": [
         "https://www.jiemian.com/article/15491938.html"
@@ -410,7 +366,7 @@
       "importance": 0.0
     },
     {
-      "id": "e10",
+      "id": "e9",
       "category": "politics",
       "tags": [
         "politics"
@@ -438,7 +394,7 @@
         "women"
       ],
       "article_ids": [
-        17
+        16
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say"
@@ -454,7 +410,7 @@
       "importance": 0.318
     },
     {
-      "id": "e11",
+      "id": "e10",
       "category": "politics",
       "tags": [
         "politics"
@@ -482,7 +438,7 @@
         "yemen"
       ],
       "article_ids": [
-        40
+        38
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says"
@@ -498,7 +454,7 @@
       "importance": 0.318
     },
     {
-      "id": "e12",
+      "id": "e11",
       "category": "tech",
       "tags": [
         "tech"
@@ -542,7 +498,7 @@
       "importance": 0.408
     },
     {
-      "id": "e13",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech",
@@ -584,7 +540,7 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
+      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -612,7 +568,7 @@
         "不用高端主"
       ],
       "article_ids": [
-        41
+        39
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176293.htm"
@@ -628,7 +584,7 @@
       "importance": 0.408
     },
     {
-      "id": "e15",
+      "id": "e14",
       "category": "tech",
       "tags": [
         "tech"
@@ -656,7 +612,7 @@
         "中国公"
       ],
       "article_ids": [
-        33
+        32
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176295.htm"
@@ -672,7 +628,7 @@
       "importance": 0.408
     },
     {
-      "id": "e16",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech",
@@ -701,7 +657,7 @@
         "on"
       ],
       "article_ids": [
-        44
+        41
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/ukraine-soldiers-use-ground-robot-to-evacuate-four-civilians-from-a-front-line-village"
@@ -714,7 +670,7 @@
       "importance": 0.0
     },
     {
-      "id": "e17",
+      "id": "e16",
       "category": "tech",
       "tags": [
         "tech"
@@ -742,7 +698,7 @@
         "and"
       ],
       "article_ids": [
-        47
+        44
       ],
       "urls": [
         "https://english.elpais.com/climate/2026-12-26/mexico-citys-last-living-river.html"
@@ -758,7 +714,7 @@
       "importance": 0.408
     },
     {
-      "id": "e18",
+      "id": "e17",
       "category": "politics",
       "tags": [
         "politics"
@@ -778,12 +734,12 @@
       "freshness": 0.25,
       "representative_title": "Gaza strikes kill eight Palestinians, including a child",
       "keywords": [
-        "theisenkot",
+        "the",
         "in",
-        "gazandechild",
-        "israelincluding",
-        "hamastrikesaid",
-        "ton"
+        "ofrom",
+        "gazandec",
+        "ton",
+        "israelincluding"
       ],
       "article_ids": [
         9
@@ -794,12 +750,15 @@
       "titles": [
         "Gaza strikes kill eight Palestinians, including a child"
       ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
+      },
+      "importance": 0.318
     },
     {
-      "id": "e19",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -827,7 +786,7 @@
         "售额同比增长"
       ],
       "article_ids": [
-        39
+        37
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml"
@@ -843,7 +802,7 @@
       "importance": 0.408
     },
     {
-      "id": "e20",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech",
@@ -872,7 +831,7 @@
         "qq"
       ],
       "article_ids": [
-        24
+        23
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176294.htm"
@@ -888,7 +847,7 @@
       "importance": 0.408
     },
     {
-      "id": "e21",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics",
@@ -917,7 +876,7 @@
         "thathis"
       ],
       "article_ids": [
-        13
+        12
       ],
       "urls": [
         "https://english.elpais.com/eps/2026-12-26/timothy-garton-ash-historian-the-challenge-for-europe-is-threefold-china-economically-russia-militarily-and-the-us-politically.html"
@@ -933,7 +892,7 @@
       "importance": 0.318
     },
     {
-      "id": "e22",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics"
@@ -961,7 +920,7 @@
         "人口"
       ],
       "article_ids": [
-        34
+        33
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176292.htm"
@@ -977,7 +936,7 @@
       "importance": 0.318
     },
     {
-      "id": "e23",
+      "id": "e22",
       "category": "tech",
       "tags": [
         "tech"
@@ -1005,7 +964,7 @@
         "完成"
       ],
       "article_ids": [
-        32
+        31
       ],
       "urls": [
         "https://www.ithome.com/1/047/989.htm"
@@ -1018,7 +977,7 @@
       "importance": 0.0
     },
     {
-      "id": "e24",
+      "id": "e23",
       "category": "politics",
       "tags": [
         "politics"
@@ -1059,48 +1018,7 @@
       "importance": 0.0
     },
     {
-      "id": "e25",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Hezbollah supporters block Beirut airport road as protests resume",
-      "keywords": [
-        "hezbollahauluggage",
-        "supporters",
-        "beiruton",
-        "as",
-        "protests",
-        "block"
-      ],
-      "article_ids": [
-        10
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
-      ],
-      "titles": [
-        "Hezbollah supporters block Beirut airport road as protests resume"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e26",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics",
@@ -1129,7 +1047,7 @@
         "jerusalemusleheritage"
       ],
       "article_ids": [
-        25
+        24
       ],
       "urls": [
         "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
@@ -1142,7 +1060,7 @@
       "importance": 0.0
     },
     {
-      "id": "e27",
+      "id": "e25",
       "category": "politics",
       "tags": [
         "politics"
@@ -1170,7 +1088,7 @@
         "you"
       ],
       "article_ids": [
-        27
+        26
       ],
       "urls": [
         "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html"
@@ -1186,7 +1104,7 @@
       "importance": 0.318
     },
     {
-      "id": "e28",
+      "id": "e26",
       "category": "politics",
       "tags": [
         "politics",
@@ -1215,7 +1133,7 @@
         "担忧影"
       ],
       "article_ids": [
-        15
+        14
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml"
@@ -1228,48 +1146,7 @@
       "importance": 0.0
     },
     {
-      "id": "e29",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 19.12,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
-      "keywords": [
-        "伊拉克与伊",
-        "局势升",
-        "避免局",
-        "升级",
-        "伊朗两国外",
-        "强调避"
-      ],
-      "article_ids": [
-        38
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15491922.html"
-      ],
-      "titles": [
-        "伊拉克与伊朗两国外长通话，强调避免局势升级"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e30",
+      "id": "e27",
       "category": "finance",
       "tags": [
         "finance",
@@ -1314,7 +1191,7 @@
       "importance": 0.273
     },
     {
-      "id": "e31",
+      "id": "e28",
       "category": "tech",
       "tags": [
         "tech"
@@ -1342,7 +1219,7 @@
         "国家众"
       ],
       "article_ids": [
-        19
+        18
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-26/10755396.shtml"
@@ -1355,7 +1232,7 @@
       "importance": 0.0
     },
     {
-      "id": "e32",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics",
@@ -1384,7 +1261,7 @@
         "social"
       ],
       "article_ids": [
-        29
+        28
       ],
       "urls": [
         "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/"
@@ -1400,7 +1277,7 @@
       "importance": 0.318
     },
     {
-      "id": "e33",
+      "id": "e30",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -1419,14 +1296,14 @@
       "representative_title": "Freenet 1.0 释出",
       "keywords": [
         "freenet",
-        "中心化",
         "所有",
+        "中心化",
         "释出",
         "共享硬盘",
         "举报"
       ],
       "article_ids": [
-        18
+        17
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86260"
@@ -1439,7 +1316,7 @@
       "importance": 0.0
     },
     {
-      "id": "e34",
+      "id": "e31",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -1465,7 +1342,7 @@
         "享年"
       ],
       "article_ids": [
-        23
+        22
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86264"
@@ -1481,7 +1358,7 @@
       "importance": 0.219
     },
     {
-      "id": "e35",
+      "id": "e32",
       "category": "other",
       "tags": [],
       "score": 18.31,
@@ -1507,7 +1384,7 @@
         "人死"
       ],
       "article_ids": [
-        37
+        36
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86261"
@@ -1520,7 +1397,7 @@
       "importance": 0.0
     },
     {
-      "id": "e36",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1548,7 +1425,7 @@
         "to"
       ],
       "article_ids": [
-        12
+        11
       ],
       "urls": [
         "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/"
@@ -1564,7 +1441,7 @@
       "importance": 0.318
     },
     {
-      "id": "e37",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics"
@@ -1592,7 +1469,7 @@
         "越需长"
       ],
       "article_ids": [
-        22
+        21
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml"
@@ -1605,7 +1482,7 @@
       "importance": 0.0
     },
     {
-      "id": "e38",
+      "id": "e35",
       "category": "other",
       "tags": [],
       "score": 16.7,
@@ -1631,7 +1508,7 @@
         "is"
       ],
       "article_ids": [
-        36
+        35
       ],
       "urls": [
         "https://english.elpais.com/culture/2026-12-26/latin-america-a-continent-in-constant-construction.html"
@@ -1647,7 +1524,7 @@
       "importance": 0.219
     },
     {
-      "id": "e39",
+      "id": "e36",
       "category": "finance",
       "tags": [
         "finance"
@@ -1691,7 +1568,7 @@
       "importance": 0.273
     },
     {
-      "id": "e40",
+      "id": "e37",
       "category": "politics",
       "tags": [
         "politics",
@@ -1733,7 +1610,7 @@
       "importance": 0.0
     },
     {
-      "id": "e41",
+      "id": "e38",
       "category": "finance",
       "tags": [
         "finance"
@@ -1761,7 +1638,7 @@
         "改造"
       ],
       "article_ids": [
-        31
+        30
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-26/10755380.shtml"
@@ -1774,7 +1651,7 @@
       "importance": 0.0
     },
     {
-      "id": "e42",
+      "id": "e39",
       "category": "other",
       "tags": [],
       "score": 14.32,
