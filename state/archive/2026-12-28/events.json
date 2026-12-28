@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-28T06:53:11",
+  "generated_at": "2026-12-28T10:28:11",
   "run_date": "2026-12-28",
   "window_hours": 24,
   "content_day": "2026-12-27",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-27 当天：44/50 篇）",
-  "article_total": 44,
-  "event_total": 41,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-27 当天：39/45 篇）",
+  "article_total": 39,
+  "event_total": 36,
   "selected": [
-    "e3",
-    "e5",
-    "e8",
+    "e4",
+    "e6",
     "e9",
-    "e32"
+    "e10",
+    "e29"
   ],
-  "followup": "e6",
+  "followup": "e7",
   "warnings": [],
   "events": [
     {
@@ -46,7 +46,7 @@
         "and"
       ],
       "article_ids": [
-        28
+        24
       ],
       "urls": [
         "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
@@ -63,6 +63,51 @@
     },
     {
       "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "keywords": [
+        "theconomic",
+        "ofor",
+        "inigeria",
+        "and",
+        "ton",
+        "hisunday"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+      ],
+      "titles": [
+        "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -90,7 +135,7 @@
         "presidential"
       ],
       "article_ids": [
-        23
+        20
       ],
       "urls": [
         "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
@@ -106,7 +151,7 @@
       "importance": 0.318
     },
     {
-      "id": "e3",
+      "id": "e4",
       "category": "tech",
       "tags": [
         "tech"
@@ -134,7 +179,7 @@
         "news"
       ],
       "article_ids": [
-        6
+        5
       ],
       "urls": [
         "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
@@ -147,7 +192,7 @@
       "importance": 0.0
     },
     {
-      "id": "e4",
+      "id": "e5",
       "category": "politics",
       "tags": [
         "politics"
@@ -175,7 +220,7 @@
         "have"
       ],
       "article_ids": [
-        19
+        16
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
@@ -191,7 +236,7 @@
       "importance": 0.318
     },
     {
-      "id": "e5",
+      "id": "e6",
       "category": "politics",
       "tags": [
         "politics"
@@ -219,7 +264,7 @@
         "打死黎"
       ],
       "article_ids": [
-        30
+        26
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml"
@@ -232,7 +277,7 @@
       "importance": 0.0
     },
     {
-      "id": "e6",
+      "id": "e7",
       "category": "tech",
       "tags": [
         "tech"
@@ -260,7 +305,7 @@
         "why"
       ],
       "article_ids": [
-        31
+        27
       ],
       "urls": [
         "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
@@ -276,7 +321,7 @@
       "importance": 0.408
     },
     {
-      "id": "e7",
+      "id": "e8",
       "category": "tech",
       "tags": [
         "tech"
@@ -304,7 +349,7 @@
         "速龙单"
       ],
       "article_ids": [
-        15
+        12
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176376.htm"
@@ -320,7 +365,7 @@
       "importance": 0.408
     },
     {
-      "id": "e8",
+      "id": "e9",
       "category": "tech",
       "tags": [
         "tech"
@@ -348,7 +393,7 @@
         "sha-512"
       ],
       "article_ids": [
-        41
+        36
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86270"
@@ -361,7 +406,7 @@
       "importance": 0.0
     },
     {
-      "id": "e9",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech"
@@ -389,7 +434,7 @@
         "设备"
       ],
       "article_ids": [
-        42
+        37
       ],
       "urls": [
         "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -400,50 +445,6 @@
       "is_followup": false,
       "followup_of": null,
       "importance": 0.0
-    },
-    {
-      "id": "e10",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-      "keywords": [
-        "tonorthernew",
-        "and",
-        "thengland",
-        "rail",
-        "avoid",
-        "with"
-      ],
-      "article_ids": [
-        12
-      ],
-      "urls": [
-        "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland"
-      ],
-      "titles": [
-        "Rail passengers urged to avoid Sunday travel across northern England and to Scotland"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
-      },
-      "importance": 0.408
     },
     {
       "id": "e11",
@@ -474,7 +475,7 @@
         "will"
       ],
       "article_ids": [
-        35
+        30
       ],
       "urls": [
         "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook"
@@ -519,7 +520,7 @@
         "and"
       ],
       "article_ids": [
-        38
+        32
       ],
       "urls": [
         "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/"
@@ -563,7 +564,7 @@
         "charles"
       ],
       "article_ids": [
-        7
+        6
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/france-designates-wartime-leader-charles-de-gaulles-home-a-historic-monument"
@@ -607,7 +608,7 @@
         "iran"
       ],
       "article_ids": [
-        18
+        15
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
@@ -651,7 +652,7 @@
         "cars"
       ],
       "article_ids": [
-        34
+        29
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
@@ -695,7 +696,7 @@
         "不止两位数"
       ],
       "article_ids": [
-        21
+        18
       ],
       "urls": [
         "https://www.ithome.com/1/048/261.htm"
@@ -736,7 +737,7 @@
         "模型"
       ],
       "article_ids": [
-        22
+        19
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml"
@@ -781,7 +782,7 @@
         "快科"
       ],
       "article_ids": [
-        29
+        25
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176378.htm"
@@ -795,48 +796,6 @@
     },
     {
       "id": "e19",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 20.59,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "贵州茅台：酱香酒明年投放量将与今年持平，对经销商实行分档准入制",
-      "keywords": [
-        "茅台",
-        "贵州茅",
-        "酱香酒明",
-        "投放量将与今年持",
-        "准入",
-        "明年投"
-      ],
-      "article_ids": [
-        33
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15492878.html"
-      ],
-      "titles": [
-        "贵州茅台：酱香酒明年投放量将与今年持平，对经销商实行分档准入制"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e20",
       "category": "politics",
       "tags": [
         "politics"
@@ -864,7 +823,7 @@
         "twof"
       ],
       "article_ids": [
-        3
+        2
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
@@ -880,7 +839,7 @@
       "importance": 0.318
     },
     {
-      "id": "e21",
+      "id": "e20",
       "category": "politics",
       "tags": [
         "politics"
@@ -908,7 +867,7 @@
         "russian"
       ],
       "article_ids": [
-        4
+        3
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says"
@@ -924,7 +883,7 @@
       "importance": 0.318
     },
     {
-      "id": "e22",
+      "id": "e21",
       "category": "politics",
       "tags": [
         "politics"
@@ -952,7 +911,7 @@
         "and"
       ],
       "article_ids": [
-        5
+        4
       ],
       "urls": [
         "https://www.straitstimes.com/world/europe/slovak-pm-fico-heads-to-moscow-for-talks-with-putin-opposition-leader-says"
@@ -968,7 +927,7 @@
       "importance": 0.318
     },
     {
-      "id": "e23",
+      "id": "e22",
       "category": "politics",
       "tags": [
         "politics",
@@ -997,13 +956,57 @@
         "in"
       ],
       "article_ids": [
-        16
+        13
       ],
       "urls": [
         "https://www.straitstimes.com/world/middle-east/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia"
       ],
       "titles": [
         "Iraq raises security amid Kataib Hezbollah tensions"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e23",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "keywords": [
+        "ton",
+        "thefforts",
+        "ofor",
+        "russian",
+        "ukraine",
+        "in"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+      ],
+      "titles": [
+        "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv"
       ],
       "is_followup": true,
       "followup_of": {
@@ -1041,7 +1044,7 @@
         "ono"
       ],
       "article_ids": [
-        26
+        22
       ],
       "urls": [
         "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
@@ -1058,48 +1061,6 @@
     },
     {
       "id": "e25",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 19.66,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
-      "keywords": [
-        "内蒙古自治区党",
-        "干部局原局长辛",
-        "辛晓瑞被",
-        "党委老干",
-        "收受",
-        "职务"
-      ],
-      "article_ids": [
-        2
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15492874.html"
-      ],
-      "titles": [
-        "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1127,7 +1088,7 @@
         "银企直联端"
       ],
       "article_ids": [
-        13
+        10
       ],
       "urls": [
         "https://www.ithome.com/1/048/264.htm"
@@ -1140,49 +1101,7 @@
       "importance": 0.0
     },
     {
-      "id": "e27",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "finance"
-      ],
-      "score": 19.66,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "上海警方通报女生索要动漫周边未果伤人",
-      "keywords": [
-        "上海警方通",
-        "通报女生索",
-        "索要动漫周边未",
-        "未果伤人",
-        "中国",
-        "青浦"
-      ],
-      "article_ids": [
-        36
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15492866.html"
-      ],
-      "titles": [
-        "上海警方通报女生索要动漫周边未果伤人"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e28",
+      "id": "e26",
       "category": "tech",
       "tags": [
         "tech"
@@ -1210,7 +1129,7 @@
         "gyurareru"
       ],
       "article_ids": [
-        40
+        35
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86269"
@@ -1223,51 +1142,7 @@
       "importance": 0.0
     },
     {
-      "id": "e29",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-      "keywords": [
-        "us",
-        "on",
-        "pressurenormous",
-        "is",
-        "cubare",
-        "causing"
-      ],
-      "article_ids": [
-        8
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss"
-      ],
-      "titles": [
-        "‘US pressure on Cuba is causing enormous mental health crisis’"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e30",
+      "id": "e27",
       "category": "politics",
       "tags": [
         "politics"
@@ -1295,7 +1170,7 @@
         "and"
       ],
       "article_ids": [
-        9
+        7
       ],
       "urls": [
         "https://english.elpais.com/international/2026-12-27/dagoberto-mata-the-voice-of-wounded-colombian-soldiers-who-will-not-be-silenced.html"
@@ -1311,7 +1186,7 @@
       "importance": 0.318
     },
     {
-      "id": "e31",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics"
@@ -1339,7 +1214,7 @@
         "in"
       ],
       "article_ids": [
-        17
+        14
       ],
       "urls": [
         "https://english.elpais.com/usa/2026-12-27/a-blue-tsunami-thanks-to-latino-voters.html"
@@ -1355,49 +1230,7 @@
       "importance": 0.318
     },
     {
-      "id": "e32",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "keywords": [
-        "killedec",
-        "and",
-        "oileast",
-        "spillsailorseafarersince",
-        "as",
-        "iran"
-      ],
-      "article_ids": [
-        25
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
-      ],
-      "titles": [
-        "Sailors killed and oil spills mount as Iran war engulfs Hormuz"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e33",
+      "id": "e29",
       "category": "finance",
       "tags": [
         "finance"
@@ -1425,7 +1258,7 @@
         "而股"
       ],
       "article_ids": [
-        37
+        31
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86267"
@@ -1438,7 +1271,7 @@
       "importance": 0.0
     },
     {
-      "id": "e34",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -1466,7 +1299,7 @@
         "美国"
       ],
       "article_ids": [
-        43
+        38
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml"
@@ -1482,7 +1315,7 @@
       "importance": 0.318
     },
     {
-      "id": "e35",
+      "id": "e31",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1508,7 +1341,7 @@
         "机坠"
       ],
       "article_ids": [
-        11
+        9
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-27/10755620.shtml"
@@ -1521,49 +1354,7 @@
       "importance": 0.0
     },
     {
-      "id": "e36",
-      "category": "other",
-      "tags": [],
-      "score": 16.7,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-      "keywords": [
-        "andestruction",
-        "el",
-        "paraguay",
-        "brazil",
-        "ninofamiliesevere",
-        "floods"
-      ],
-      "article_ids": [
-        24
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss"
-      ],
-      "titles": [
-        "El Nino floods cause destruction across Paraguay, Brazil and Ecuador"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
-      },
-      "importance": 0.219
-    },
-    {
-      "id": "e37",
+      "id": "e32",
       "category": "other",
       "tags": [],
       "score": 16.46,
@@ -1585,8 +1376,8 @@
         "恶意程",
         "程序",
         "eztv",
-        "所有",
-        "windows"
+        "windows",
+        "所有"
       ],
       "article_ids": [
         0
@@ -1602,7 +1393,7 @@
       "importance": 0.0
     },
     {
-      "id": "e38",
+      "id": "e33",
       "category": "other",
       "tags": [],
       "score": 16.04,
@@ -1628,7 +1419,7 @@
         "首发"
       ],
       "article_ids": [
-        39
+        33
       ],
       "urls": [
         "https://www.ithome.com/1/048/265.htm"
@@ -1641,7 +1432,7 @@
       "importance": 0.0
     },
     {
-      "id": "e39",
+      "id": "e34",
       "category": "tech",
       "tags": [
         "tech"
@@ -1669,7 +1460,7 @@
         "视频"
       ],
       "article_ids": [
-        32
+        28
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml"
@@ -1682,7 +1473,7 @@
       "importance": 0.0
     },
     {
-      "id": "e40",
+      "id": "e35",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -1721,7 +1512,7 @@
       "importance": 0.0
     },
     {
-      "id": "e41",
+      "id": "e36",
       "category": "finance",
       "tags": [
         "finance"
@@ -1749,7 +1540,7 @@
         "侨商"
       ],
       "article_ids": [
-        10
+        8
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml"
