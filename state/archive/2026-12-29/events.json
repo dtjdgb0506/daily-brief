@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T06:53:06",
+  "generated_at": "2026-12-29T12:28:49",
   "run_date": "2026-12-29",
   "window_hours": 24,
   "content_day": "2026-12-28",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-28 当天：63/68 篇）",
-  "article_total": 63,
-  "event_total": 47,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-28 当天：56/62 篇）",
+  "article_total": 56,
+  "event_total": 41,
   "selected": [
     "e13",
-    "e17",
-    "e20",
-    "e31",
-    "e33"
+    "e15",
+    "e18",
+    "e29",
+    "e30"
   ],
   "followup": "e1",
   "warnings": [],
@@ -28,14 +28,13 @@
       "source_tier": "core",
       "hard_news": 0.78,
       "article_count": 12,
-      "source_count": 7,
+      "source_count": 6,
       "readability": {
         "opinion": 3,
         "jargon": 0
       },
       "source_names": [
         "BBC World",
-        "CNA",
         "CNBC Top News",
         "El Pais EN",
         "Foreign Policy",
@@ -43,28 +42,28 @@
         "Straits Times"
       ],
       "freshness": 0.25,
-      "representative_title": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana",
+      "representative_title": "U.S. Strike on Cuba: What Trump Really WantsSearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX icon",
       "keywords": [
         "the",
-        "tofor",
         "and",
+        "tofor",
         "in",
         "on",
-        "trumpresident"
+        "cubat"
       ],
       "article_ids": [
         1,
         6,
+        10,
         11,
-        12,
-        16,
-        19,
-        27,
-        38,
-        42,
-        51,
-        52,
-        62
+        15,
+        17,
+        23,
+        25,
+        33,
+        37,
+        46,
+        47
       ],
       "urls": [
         "https://foreignpolicy.com/2026/12/28/trump-corruption-foreign-policy-qatar-saudi-arabia-nvidia/",
@@ -73,12 +72,12 @@
         "https://www.straitstimes.com/world/united-states/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-de-escalation",
         "https://www.straitstimes.com/world/cuba-orders-us-diplomats-out-of-havana-after-early-morning-attack",
         "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+        "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
         "https://english.elpais.com/international/2026-12-28/how-trumps-precision-strike-on-cuba-unfolded-f-35-fighter-jets-and-32-bombs-dropped-on-havana-port.html",
         "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
         "https://foreignpolicy.com/2026/12/28/united-states-trump-cuba-military-strike-protectorate-drones-havana/",
         "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-        "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-        "https://www.channelnewsasia.com/world/us-trump-cuba-direct-threat-overnight-attack-havana-6739996"
+        "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
       ],
       "titles": [
         "How Trump Engaged in Foreign Corruption in 2026Search IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX i",
@@ -87,12 +86,12 @@
         "Guterres condemns US strikes on Cuba",
         "Cuba orders US diplomats out after Havana airstrikes",
         "The Federal Reserve is the 'most dangerous enemy' of the U.S.: Trump",
+        "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
         "How Trump’s ‘precision strike’ on Cuba unfolded: F-35 fighter jets and 32 bombs dropped on Havana port",
         "Cuba: Frank Gardner on what comes next after US strikes Havana",
         "U.S. Strike on Cuba: What Trump Really WantsSearch IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX icon",
         "Cuba strike: Havana witnesses on drones and explosions",
-        "Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu",
-        "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana"
+        "Up First briefing: U.S. strikes Cuba; Megaspeed; Eisenkot; Netanyahu"
       ],
       "is_followup": true,
       "followup_of": {
@@ -103,54 +102,6 @@
     },
     {
       "id": "e2",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 35.93,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "BBC World",
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Sheikh Hasina vows to try again after failed return to Bangladesh",
-      "keywords": [
-        "tof",
-        "the",
-        "and",
-        "hasinafter",
-        "in",
-        "hereturn"
-      ],
-      "article_ids": [
-        18,
-        54
-      ],
-      "urls": [
-        "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-        "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
-      ],
-      "titles": [
-        "Sheikh Hasina vows to try again after failed return to Bangladesh",
-        "Ousted prime minister Sheikh Hasina denied entry into Bangladesh"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-23",
-        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
-      },
-      "importance": 0.402
-    },
-    {
-      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -181,8 +132,8 @@
       ],
       "article_ids": [
         8,
-        30,
-        44
+        27,
+        39
       ],
       "urls": [
         "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
@@ -202,7 +153,7 @@
       "importance": 0.485
     },
     {
-      "id": "e4",
+      "id": "e3",
       "category": "politics",
       "tags": [
         "politics"
@@ -230,7 +181,7 @@
         "pictures"
       ],
       "article_ids": [
-        41
+        36
       ],
       "urls": [
         "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
@@ -242,6 +193,50 @@
       "followup_of": {
         "date": "2026-12-27",
         "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "keywords": [
+        "thentry",
+        "tof",
+        "in",
+        "andenied",
+        "hasinaftereturn",
+        "bangladesher"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+      ],
+      "titles": [
+        "Ousted prime minister Sheikh Hasina denied entry into Bangladesh"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-23",
+        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
       },
       "importance": 0.318
     },
@@ -319,7 +314,7 @@
         "thathey"
       ],
       "article_ids": [
-        13
+        12
       ],
       "urls": [
         "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
@@ -363,7 +358,7 @@
         "bug"
       ],
       "article_ids": [
-        31
+        28
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86280"
@@ -408,7 +403,7 @@
         "谷歌"
       ],
       "article_ids": [
-        45
+        40
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176610.htm"
@@ -453,7 +448,7 @@
         "mayour"
       ],
       "article_ids": [
-        43
+        38
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html"
@@ -498,7 +493,7 @@
         "noteworthy"
       ],
       "article_ids": [
-        21
+        19
       ],
       "urls": [
         "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"
@@ -542,7 +537,7 @@
         "thishowshe"
       ],
       "article_ids": [
-        23
+        21
       ],
       "urls": [
         "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/"
@@ -586,7 +581,7 @@
         "wasecurity"
       ],
       "article_ids": [
-        26
+        24
       ],
       "urls": [
         "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
@@ -630,7 +625,7 @@
         "两款"
       ],
       "article_ids": [
-        17
+        16
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176608.htm"
@@ -644,50 +639,6 @@
     },
     {
       "id": "e14",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 24.8,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Snap Insight: From Venezuela to Cuba, 2026 ends as it began – with US missiles",
-      "keywords": [
-        "tofor",
-        "the",
-        "in",
-        "ustrike",
-        "thathisnap",
-        "cubas"
-      ],
-      "article_ids": [
-        10
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/commentary/us-cuba-strike-attack-cold-war-snap-insight-6739816"
-      ],
-      "titles": [
-        "Snap Insight: From Venezuela to Cuba, 2026 ends as it began – with US missiles"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-23",
-        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e15",
       "category": "tech",
       "tags": [
         "tech"
@@ -715,7 +666,7 @@
         "调休"
       ],
       "article_ids": [
-        55
+        50
       ],
       "urls": [
         "https://news.mydrivers.com/1/1176/1176609.htm"
@@ -731,51 +682,7 @@
       "importance": 0.408
     },
     {
-      "id": "e16",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Alpine skiing-Ljutic wins maiden giant slalom title in Gosau, Odermatt triumphs in Bormio",
-      "keywords": [
-        "the",
-        "in",
-        "tofast",
-        "slalomaiden",
-        "giant",
-        "alpine"
-      ],
-      "article_ids": [
-        25
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/sport/alpine-skiing-ljutic-wins-maiden-giant-slalom-title-in-gosau-odermatt-triumphs-in-bormio-6739881"
-      ],
-      "titles": [
-        "Alpine skiing-Ljutic wins maiden giant slalom title in Gosau, Odermatt triumphs in Bormio"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-23",
-        "title": "Spain’s Christmas lottery showers winners with millions in prizes"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e17",
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech"
@@ -803,7 +710,7 @@
         "赛道"
       ],
       "article_ids": [
-        39
+        34
       ],
       "urls": [
         "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -816,7 +723,7 @@
       "importance": 0.0
     },
     {
-      "id": "e18",
+      "id": "e16",
       "category": "tech",
       "tags": [
         "tech"
@@ -844,7 +751,7 @@
         "代码"
       ],
       "article_ids": [
-        48
+        43
       ],
       "urls": [
         "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -860,7 +767,7 @@
       "importance": 0.408
     },
     {
-      "id": "e19",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech",
@@ -905,7 +812,7 @@
       "importance": 0.408
     },
     {
-      "id": "e20",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -933,7 +840,7 @@
         "vibephotos"
       ],
       "article_ids": [
-        58
+        52
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86278"
@@ -946,7 +853,7 @@
       "importance": 0.0
     },
     {
-      "id": "e21",
+      "id": "e19",
       "category": "tech",
       "tags": [
         "tech",
@@ -975,7 +882,7 @@
         "light"
       ],
       "article_ids": [
-        49
+        44
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
@@ -991,7 +898,7 @@
       "importance": 0.408
     },
     {
-      "id": "e22",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -1019,7 +926,7 @@
         "ain"
       ],
       "article_ids": [
-        56
+        51
       ],
       "urls": [
         "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
@@ -1035,7 +942,7 @@
       "importance": 0.408
     },
     {
-      "id": "e23",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech",
@@ -1080,52 +987,7 @@
       "importance": 0.408
     },
     {
-      "id": "e24",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 20.48,
-      "source_tier": "analysis",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "The Diplomat"
-      ],
-      "freshness": 0.25,
-      "representative_title": "China’s AI Rollout: Transformation or Bubble?",
-      "keywords": [
-        "thenergy",
-        "tofor",
-        "andatas",
-        "ain",
-        "chinare",
-        "centers"
-      ],
-      "article_ids": [
-        28
-      ],
-      "urls": [
-        "https://thediplomat.com/2026/12/chinas-ai-rollout-transformation-or-bubble/"
-      ],
-      "titles": [
-        "China’s AI Rollout: Transformation or Bubble?"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e25",
+      "id": "e22",
       "category": "tech",
       "tags": [
         "tech",
@@ -1154,7 +1016,7 @@
         "infrastructure"
       ],
       "article_ids": [
-        60
+        54
       ],
       "urls": [
         "https://thediplomat.com/2026/12/china-mobilizes-national-data-infrastructure-to-power-its-ai-economy/"
@@ -1170,7 +1032,7 @@
       "importance": 0.408
     },
     {
-      "id": "e26",
+      "id": "e23",
       "category": "politics",
       "tags": [
         "politics"
@@ -1198,7 +1060,7 @@
         "tounsisraelisrael"
       ],
       "article_ids": [
-        36
+        31
       ],
       "urls": [
         "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi"
@@ -1214,7 +1076,7 @@
       "importance": 0.318
     },
     {
-      "id": "e27",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics"
@@ -1242,7 +1104,7 @@
         "on"
       ],
       "article_ids": [
-        59
+        53
       ],
       "urls": [
         "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
@@ -1258,7 +1120,96 @@
       "importance": 0.318
     },
     {
-      "id": "e28",
+      "id": "e25",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 19.99,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "keywords": [
+        "thended",
+        "oformer",
+        "andebt",
+        "to",
+        "that",
+        "inever"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism"
+      ],
+      "titles": [
+        "‘It never ended’: former imperial powers accused of perpetuating colonialism"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 19.66,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "科学家识别蜜蜂食物中缺少的营养",
+      "keywords": [
+        "蜜蜂食",
+        "食物中缺少的营",
+        "营养",
+        "所有",
+        "科学家识别蜜",
+        "举报"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86279"
+      ],
+      "titles": [
+        "科学家识别蜜蜂食物中缺少的营养"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Freenet 1.0 释出"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e27",
       "category": "tech",
       "tags": [
         "tech",
@@ -1287,7 +1238,7 @@
         "了一"
       ],
       "article_ids": [
-        46
+        41
       ],
       "urls": [
         "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1303,7 +1254,7 @@
       "importance": 0.408
     },
     {
-      "id": "e29",
+      "id": "e28",
       "category": "politics",
       "tags": [
         "politics"
@@ -1347,51 +1298,7 @@
       "importance": 0.318
     },
     {
-      "id": "e30",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
-      "keywords": [
-        "thelection",
-        "tofresh",
-        "for",
-        "labor",
-        "and",
-        "asaid"
-      ],
-      "article_ids": [
-        15
-      ],
-      "urls": [
-        "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles"
-      ],
-      "titles": [
-        "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "Boko Haram attack kills dozens of Chadian soldiers"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e31",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -1419,7 +1326,7 @@
         "waregional"
       ],
       "article_ids": [
-        24
+        22
       ],
       "urls": [
         "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
@@ -1432,52 +1339,7 @@
       "importance": 0.0
     },
     {
-      "id": "e32",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 19.39,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Rosstat delays key economic data publication again after October cyberattack",
-      "keywords": [
-        "theconomic",
-        "tofor",
-        "as",
-        "datandelays",
-        "inews",
-        "rosstat"
-      ],
-      "article_ids": [
-        57
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/business/rosstat-delays-key-economic-data-publication-again-after-october-cyberattack-6739876"
-      ],
-      "titles": [
-        "Rosstat delays key economic data publication again after October cyberattack"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e33",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -1518,7 +1380,7 @@
       "importance": 0.0
     },
     {
-      "id": "e34",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics",
@@ -1547,7 +1409,7 @@
         "所有"
       ],
       "article_ids": [
-        47
+        42
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86276"
@@ -1560,7 +1422,7 @@
       "importance": 0.0
     },
     {
-      "id": "e35",
+      "id": "e32",
       "category": "politics",
       "tags": [
         "politics",
@@ -1589,7 +1451,7 @@
         "that"
       ],
       "article_ids": [
-        53
+        48
       ],
       "urls": [
         "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
@@ -1605,7 +1467,7 @@
       "importance": 0.318
     },
     {
-      "id": "e36",
+      "id": "e33",
       "category": "politics",
       "tags": [
         "politics"
@@ -1633,7 +1495,7 @@
         "改组内"
       ],
       "article_ids": [
-        34
+        29
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-28/10756275.shtml"
@@ -1646,7 +1508,7 @@
       "importance": 0.0
     },
     {
-      "id": "e37",
+      "id": "e34",
       "category": "politics",
       "tags": [
         "politics"
@@ -1690,7 +1552,7 @@
       "importance": 0.318
     },
     {
-      "id": "e38",
+      "id": "e35",
       "category": "politics",
       "tags": [
         "politics"
@@ -1718,7 +1580,7 @@
         "chinasialso"
       ],
       "article_ids": [
-        22
+        20
       ],
       "urls": [
         "https://thediplomat.com/2026/12/china-and-central-asia-discuss-afghanistan/"
@@ -1734,7 +1596,7 @@
       "importance": 0.318
     },
     {
-      "id": "e39",
+      "id": "e36",
       "category": "finance",
       "tags": [
         "finance"
@@ -1778,46 +1640,7 @@
       "importance": 0.273
     },
     {
-      "id": "e40",
-      "category": "other",
-      "tags": [],
-      "score": 17.44,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "IT之家"
-      ],
-      "freshness": 0.25,
-      "representative_title": "东风风行小菱智 / 菱智大 V 开启预售，权益后 7.99 万元起",
-      "keywords": [
-        "菱智大",
-        "万元起",
-        "预售指导价",
-        "小菱",
-        "权益后",
-        "kmm"
-      ],
-      "article_ids": [
-        32
-      ],
-      "urls": [
-        "https://www.ithome.com/1/048/788.htm"
-      ],
-      "titles": [
-        "东风风行小菱智 / 菱智大 V 开启预售，权益后 7.99 万元起"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e41",
+      "id": "e37",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1843,7 +1666,7 @@
         "水灾灾情加剧"
       ],
       "article_ids": [
-        61
+        55
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-28/10756267.shtml"
@@ -1856,7 +1679,7 @@
       "importance": 0.0
     },
     {
-      "id": "e42",
+      "id": "e38",
       "category": "finance",
       "tags": [
         "finance"
@@ -1884,7 +1707,7 @@
         "acthat"
       ],
       "article_ids": [
-        50
+        45
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/made-in-europe-rules-and-protectionist-policies-are-hampering-eu-ability-to-act-strategically-by-daniel-gros-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1900,7 +1723,7 @@
       "importance": 0.273
     },
     {
-      "id": "e43",
+      "id": "e39",
       "category": "other",
       "tags": [],
       "score": 15.81,
@@ -1926,7 +1749,7 @@
         "publisher"
       ],
       "article_ids": [
-        20
+        18
       ],
       "urls": [
         "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
@@ -1942,90 +1765,7 @@
       "importance": 0.219
     },
     {
-      "id": "e44",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 15.36,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 2
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "驻伊朗大使丛培武会见伊朗议会伊中友好小组主席内贾巴特",
-      "keywords": [
-        "伊朗议会见伊",
-        "古巴特",
-        "主席",
-        "中国",
-        "大使丛培武会伊",
-        "伊中友好小"
-      ],
-      "article_ids": [
-        33
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15497576.html"
-      ],
-      "titles": [
-        "驻伊朗大使丛培武会见伊朗议会伊中友好小组主席内贾巴特"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e45",
-      "category": "other",
-      "tags": [],
-      "score": 15.03,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Solidot"
-      ],
-      "freshness": 0.25,
-      "representative_title": "科学家识别蜜蜂食物中缺少的营养",
-      "keywords": [
-        "蜜蜂食",
-        "食物中缺少的营",
-        "营养",
-        "所有",
-        "科学家识别蜜",
-        "举报"
-      ],
-      "article_ids": [
-        37
-      ],
-      "urls": [
-        "https://www.solidot.org/story?sid=86279"
-      ],
-      "titles": [
-        "科学家识别蜜蜂食物中缺少的营养"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "Freenet 1.0 释出"
-      },
-      "importance": 0.219
-    },
-    {
-      "id": "e46",
+      "id": "e40",
       "category": "finance",
       "tags": [
         "finance"
@@ -2053,7 +1793,7 @@
         "创新能"
       ],
       "article_ids": [
-        40
+        35
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml"
@@ -2066,7 +1806,7 @@
       "importance": 0.0
     },
     {
-      "id": "e47",
+      "id": "e41",
       "category": "finance",
       "tags": [
         "finance"
