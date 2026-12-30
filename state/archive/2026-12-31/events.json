@@ -1,0 +1,2488 @@
+{
+  "generated_at": "2026-12-31T06:53:16",
+  "run_date": "2026-12-31",
+  "window_hours": 24,
+  "content_day": "2026-12-30",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-30 当天：66/74 篇）",
+  "article_total": 66,
+  "event_total": 56,
+  "selected": [
+    "e16",
+    "e26",
+    "e28",
+    "e32",
+    "e34"
+  ],
+  "followup": "e6",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 40.74,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 7,
+      "source_count": 4,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News",
+        "El Pais EN",
+        "NPR World",
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "keywords": [
+        "the",
+        "toforubio",
+        "and",
+        "inot",
+        "trumpresident",
+        "on"
+      ],
+      "article_ids": [
+        10,
+        11,
+        12,
+        32,
+        36,
+        56,
+        62
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-12-30/trump-needs-a-victory-the-cuban-regime-needs-to-survive.html",
+        "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+        "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+        "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+        "https://english.elpais.com/usa/2026-12-30/an-attack-aimed-at-washington-trump-asserts-his-authority-and-uses-cuba-to-challenge-democrats.html",
+        "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+        "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+      ],
+      "titles": [
+        "Trump needs a victory; the Cuban regime needs to survive",
+        "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+        "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+        "GOP donors see Trump's Cuba strikes boosting Rubio's 2028 bid",
+        "‘An attack aimed at Washington’: Trump asserts his authority and uses Cuba to challenge Democrats",
+        "Up First briefing: Cuba's drone threat; TPS; Trump's D.C. projects",
+        "Trump promises a 'free Cuba' at meeting of Latin American allies"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Ukraine soldiers use ground robot to evacuate civilians"
+      },
+      "importance": 0.485
+    },
+    {
+      "id": "e2",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 33.04,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Oracle lines up to $15.7 billion to buy OpenAI chips, report says",
+      "keywords": [
+        "the",
+        "topenaithat",
+        "in",
+        "oforeportedatat",
+        "and",
+        "chips"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+      ],
+      "titles": [
+        "Oracle lines up to $15.7 billion to buy OpenAI chips, report says"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 31.75,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Some rare disease patients got first approved treatments this year.",
+      "keywords": [
+        "the",
+        "tofirst",
+        "andrug",
+        "forare",
+        "her",
+        "disease"
+      ],
+      "article_ids": [
+        18
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html"
+      ],
+      "titles": [
+        "Some rare disease patients got first approved treatments this year."
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 31.62,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 3,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Foreign Policy"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Foreign Policy's Most Read Stories in 2026Search IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX iconLi",
+      "keywords": [
+        "the",
+        "oforeign",
+        "ton",
+        "in",
+        "and",
+        "u.s."
+      ],
+      "article_ids": [
+        4,
+        58,
+        59
+      ],
+      "urls": [
+        "https://foreignpolicy.com/2026/12/30/us-midterm-elections-blue-wave-what-comes-next-trump-middle-east-trade/",
+        "https://foreignpolicy.com/2026/12/30/middle-powers-moment-davos-carney-speech-world-order-iran-war/",
+        "https://foreignpolicy.com/2026/12/30/us-trump-foreign-policy-iran-war-diplomacy-news-top-stories/"
+      ],
+      "titles": [
+        "U.S. Midterm Elections: What Comes Next in 2027?Search IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX",
+        "The Middle Power Moment Began With Mark Carney's Davos SpeechSearch IconShare iconCopy Link iconEmail iconFacebook iconB",
+        "Foreign Policy's Most Read Stories in 2026Search IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX iconLi"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.485
+    },
+    {
+      "id": "e5",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 29.81,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "vivo X500 Pro Max DXO影像成绩公布：170分！并列全球第五--快科技--科技改变未来",
+      "keywords": [
+        "vivo",
+        "pro",
+        "科技",
+        "max500",
+        "影像",
+        "快科"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1177/1177151.htm"
+      ],
+      "titles": [
+        "vivo X500 Pro Max DXO影像成绩公布：170分！并列全球第五--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "不依赖EUV 芯片研发卷到家了：DUV能打磨到1.4nm工艺--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e6",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 28.51,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "雷军宣布小米近期开源Xiaomi-Robotics-2模型：推动机器人从演示走向干活--快科技--科技改变未来",
+      "keywords": [
+        "机器人从",
+        "小米",
+        "科技",
+        "模型",
+        "xiaomi-robotics-2",
+        "快科"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1177/1177153.htm"
+      ],
+      "titles": [
+        "雷军宣布小米近期开源Xiaomi-Robotics-2模型：推动机器人从演示走向干活--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "不依赖EUV 芯片研发卷到家了：DUV能打磨到1.4nm工艺--快科技--科技改变未来"
+      },
+      "importance": 0.608
+    },
+    {
+      "id": "e7",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+      "keywords": [
+        "strikes",
+        "kyiv",
+        "kindergartenewhile",
+        "of",
+        "russiaheadeceasefirerussian",
+        "damaging"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+      ],
+      "titles": [
+        "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e8",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.43,
+      "source_tier": "analysis",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Kazakhstan’s Ruling Party Suggests Snap Presidential Election",
+      "keywords": [
+        "thelection",
+        "inew",
+        "oforeferendum",
+        "ton",
+        "kazakhstan",
+        "thatokayev"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/kazakhstans-ruling-party-suggests-snap-presidential-election/"
+      ],
+      "titles": [
+        "Kazakhstan’s Ruling Party Suggests Snap Presidential Election"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e9",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.98,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland",
+      "keywords": [
+        "the",
+        "tofor",
+        "wasettlementasered",
+        "and",
+        "police",
+        "wither"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb"
+      ],
+      "titles": [
+        "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e10",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.17,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 4,
+        "jargon": 1
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+      "keywords": [
+        "模型的",
+        "谷歌的",
+        "安全",
+        "ai",
+        "gemini",
+        "代码"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "keywords": [
+        "ithe",
+        "andoestartupstartuproptech",
+        "tofrom",
+        "whatop",
+        "why",
+        "noteworthy"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
+      ],
+      "titles": [
+        "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e12",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "keywords": [
+        "the",
+        "tofor",
+        "thathese",
+        "andevicesome",
+        "in",
+        "customersmartheir"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+      ],
+      "titles": [
+        "Customers paid the price for smart gadget companies’ growing pains in 2026"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Here are the climate highs and lows of 2026",
+      "keywords": [
+        "themissions",
+        "and",
+        "tofor",
+        "climatenergyear",
+        "inews",
+        "is"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
+      ],
+      "titles": [
+        "Here are the climate highs and lows of 2026"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "keywords": [
+        "the",
+        "and",
+        "ouras",
+        "tof",
+        "ringconn",
+        "ringen"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/"
+      ],
+      "titles": [
+        "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.17,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "keywords": [
+        "theditoreview",
+        "oforoundtables",
+        "and",
+        "is",
+        "breakthroughow",
+        "technologies"
+      ],
+      "article_ids": [
+        65
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+      ],
+      "titles": [
+        "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e16",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 25.08,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
+      "keywords": [
+        "索尼",
+        "芯片疑遭曝光",
+        "ps6",
+        "b0",
+        "修订",
+        "amd"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.ithome.com/1/050/060.htm"
+      ],
+      "titles": [
+        "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e17",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "When Samoa skipped December 30 to move straight to New Year’s Eve, and other year-end paradoxes",
+      "keywords": [
+        "the",
+        "tofor",
+        "andecember",
+        "thatheyear",
+        "onone",
+        "it"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://english.elpais.com/eps/2026-12-30/when-samoa-skipped-december-30-to-move-straight-to-new-years-eve-and-other-year-end-paradoxes.html"
+      ],
+      "titles": [
+        "When Samoa skipped December 30 to move straight to New Year’s Eve, and other year-end paradoxes"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e18",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
+      "keywords": [
+        "the",
+        "ofromore",
+        "and",
+        "ton",
+        "in",
+        "hasaid"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e19",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "keywords": [
+        "her",
+        "and",
+        "tofilm",
+        "for",
+        "the",
+        "in"
+      ],
+      "article_ids": [
+        54
+      ],
+      "urls": [
+        "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93"
+      ],
+      "titles": [
+        "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e20",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.36,
+      "source_tier": "analysis",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Recapping India-Pakistan Bilateral Ties in 2026",
+      "keywords": [
+        "the",
+        "ofor",
+        "andelhits",
+        "inewith",
+        "pakistanot",
+        "ton"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://thediplomat.com/2026/12/recapping-india-pakistan-bilateral-ties-in-2026/"
+      ],
+      "titles": [
+        "Recapping India-Pakistan Bilateral Ties in 2026"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e21",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "96GB大显存：摩尔线程S180跑分首秀！距RTX 5060仅差2%--快科技--科技改变未来",
+      "keywords": [
+        "s180",
+        "科技",
+        "摩尔线程",
+        "rtx",
+        "快科",
+        "gb"
+      ],
+      "article_ids": [
+        42
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1177/1177150.htm"
+      ],
+      "titles": [
+        "96GB大显存：摩尔线程S180跑分首秀！距RTX 5060仅差2%--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "不依赖EUV 芯片研发卷到家了：DUV能打磨到1.4nm工艺--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e22",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.77,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "keywords": [
+        "the",
+        "ain",
+        "and",
+        "thaton",
+        "ofor",
+        "haselling"
+      ],
+      "article_ids": [
+        64
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      ],
+      "titles": [
+        "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e23",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 23.07,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "抗争渐冻症进入第7年！蔡磊用眼控仪写下心愿：希望每个等药的人都能重获希望--快科技--科技改变未来",
+      "keywords": [
+        "渐冻症进",
+        "蔡磊用眼",
+        "科技",
+        "希望",
+        "快科",
+        "抗争渐"
+      ],
+      "article_ids": [
+        50
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1177/1177152.htm"
+      ],
+      "titles": [
+        "抗争渐冻症进入第7年！蔡磊用眼控仪写下心愿：希望每个等药的人都能重获希望--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "不依赖EUV 芯片研发卷到家了：DUV能打磨到1.4nm工艺--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e24",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "keywords": [
+        "the",
+        "toforowland",
+        "and",
+        "ainot",
+        "copyright",
+        "on"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+      ],
+      "titles": [
+        "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Ukraine soldiers use ground robot to evacuate civilians"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e25",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "keywords": [
+        "the",
+        "ain",
+        "and",
+        "metaudion",
+        "ofor",
+        "tofficer"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 22.8,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级",
+      "keywords": [
+        "阿维塔",
+        "t09",
+        "电机",
+        "旗舰",
+        "华为乾",
+        "纯电池"
+      ],
+      "article_ids": [
+        52
+      ],
+      "urls": [
+        "https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e27",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "IT之家"
+      ],
+      "freshness": 0.25,
+      "representative_title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+      "keywords": [
+        "anthropic",
+        "spacex",
+        "模型训",
+        "训练",
+        "员工被永久切",
+        "权限"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.ithome.com/1/050/061.htm"
+      ],
+      "titles": [
+        "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e28",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 21.53,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "SpaceX 计划建造月球通信网络",
+      "keywords": [
+        "月球通",
+        "spacex",
+        "通信网络",
+        "卫星座",
+        "所有",
+        "lunarlink"
+      ],
+      "article_ids": [
+        29
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86300"
+      ],
+      "titles": [
+        "SpaceX 计划建造月球通信网络"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.53,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+      "keywords": [
+        "ai",
+        "人类相对",
+        "meta",
+        "汪滔在闭",
+        "社会议称人",
+        "闭门会"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86297"
+      ],
+      "titles": [
+        "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e30",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "keywords": [
+        "the",
+        "tofor",
+        "and",
+        "that",
+        "inot",
+        "its"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss"
+      ],
+      "titles": [
+        "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e31",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "keywords": [
+        "thexchange",
+        "ofutures",
+        "tone",
+        "in",
+        "andown",
+        "as"
+      ],
+      "article_ids": [
+        7
+      ],
+      "urls": [
+        "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+      ],
+      "titles": [
+        "Bombshell court ruling takes down one of crypto’s hottest trades"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e32",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.26,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "乌官员称乌俄预计1月7日再交换被俘人员-中新网",
+      "keywords": [
+        "交换被",
+        "被俘人员称乌",
+        "乌俄预计",
+        "乌官员",
+        "日再交",
+        "中新网"
+      ],
+      "article_ids": [
+        30
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml"
+      ],
+      "titles": [
+        "乌官员称乌俄预计1月7日再交换被俘人员-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e33",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 20.95,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "keywords": [
+        "the",
+        "kalshin",
+        "and",
+        "thaton",
+        "ofor",
+        "sportstates"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/"
+      ],
+      "titles": [
+        "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do."
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e34",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 20.87,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "厄尔尼诺致菲律宾农业损失逾110亿比索-中新网",
+      "keywords": [
+        "菲律宾农",
+        "农业损",
+        "比索",
+        "厄尔尼诺现象",
+        "亿比",
+        "损失逾"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml"
+      ],
+      "titles": [
+        "厄尔尼诺致菲律宾农业损失逾110亿比索-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e35",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Wired"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "keywords": [
+        "andata",
+        "the",
+        "tofor",
+        "you",
+        "are",
+        "ain"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+      ],
+      "titles": [
+        "AI Agents Are Destroying Online Privacy in Entirely New Ways"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Ukraine soldiers use ground robot to evacuate civilians"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e36",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "MIT Tech Review"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Job titles of the future: Neural implant trainer",
+      "keywords": [
+        "the",
+        "ofor",
+        "and",
+        "ton",
+        "is",
+        "ineuralike"
+      ],
+      "article_ids": [
+        20
+      ],
+      "urls": [
+        "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+      ],
+      "titles": [
+        "Job titles of the future: Neural implant trainer"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e37",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.49,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "2026中国热词刷屏海外社媒 外国人从“走近中国”到“带走中国”-中新网",
+      "keywords": [
+        "中国人从",
+        "外国游",
+        "海外社媒",
+        "购物",
+        "旅游客",
+        "体验"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-30/10757611.shtml"
+      ],
+      "titles": [
+        "2026中国热词刷屏海外社媒 外国人从“走近中国”到“带走中国”-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e38",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Giving Savers a Voice in Corporate Accountability by Catherine Howarth",
+      "keywords": [
+        "the",
+        "tofunds",
+        "in",
+        "and",
+        "corporate",
+        "pension"
+      ],
+      "article_ids": [
+        60
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/making-pension-funds-more-democratic-could-strengthen-corporate-oversight-by-catherine-howarth-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Giving Savers a Voice in Corporate Accountability by Catherine Howarth"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e39",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 20.48,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Rot at the Top Must Stop by William R. Rhodes & Stuart P.M. Mackintosh",
+      "keywords": [
+        "the",
+        "top.m.",
+        "roto",
+        "athat",
+        "must",
+        "stop"
+      ],
+      "article_ids": [
+        63
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/ai-and-financial-risks-demand-post-2008-style-leadership-by-william-r-rhodes-and-stuart-p-m-mackintosh-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "The Rot at the Top Must Stop by William R. Rhodes & Stuart P.M. Mackintosh"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e40",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Roberto Veiga on a proposed transition after US attack: ‘Cuba has enough potential within society to undertake reconstru",
+      "keywords": [
+        "the",
+        "toforoberto",
+        "in",
+        "and",
+        "on",
+        "cubare"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2026-12-30/roberto-veiga-on-a-proposed-transition-after-us-attack-cuba-has-enough-potential-within-society-to-undertake-reconstruction.html"
+      ],
+      "titles": [
+        "Roberto Veiga on a proposed transition after US attack: ‘Cuba has enough potential within society to undertake reconstru"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e41",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Dune: Part Three film to be released in China despite cancellation of premiere",
+      "keywords": [
+        "the",
+        "ofilm",
+        "in",
+        "ton",
+        "dune",
+        "parthree"
+      ],
+      "article_ids": [
+        45
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Dune: Part Three film to be released in China despite cancellation of premiere"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e42",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Five moments that defined the U.S.-Cuba relationship",
+      "keywords": [
+        "the",
+        "ofive",
+        "in",
+        "andefined",
+        "cubap",
+        "ton"
+      ],
+      "article_ids": [
+        46
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
+      ],
+      "titles": [
+        "Five moments that defined the U.S.-Cuba relationship"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e43",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "keywords": [
+        "the",
+        "ofifagainsteddy",
+        "andisplay",
+        "ton",
+        "at",
+        "beitaracist"
+      ],
+      "article_ids": [
+        53
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint"
+      ],
+      "titles": [
+        "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e44",
+      "category": "other",
+      "tags": [],
+      "score": 19.82,
+      "source_tier": "cn",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "新年将至 多地年宵花热销 监管护航安心购-中新网",
+      "keywords": [
+        "年宵花卉市",
+        "市场",
+        "新年将至",
+        "监管护航安心购",
+        "商户",
+        "热销售"
+      ],
+      "article_ids": [
+        61
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml"
+      ],
+      "titles": [
+        "新年将至 多地年宵花热销 监管护航安心购-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e45",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A Ukrainian's double life as a stage director and air defence volunteer",
+      "keywords": [
+        "the",
+        "astage",
+        "andouble",
+        "ukrainian",
+        "directorussian",
+        "air"
+      ],
+      "article_ids": [
+        49
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "A Ukrainian's double life as a stage director and air defence volunteer"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e46",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.09,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Defense One"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Launch and funding uncertainty loom over new White House space security strategy",
+      "keywords": [
+        "the",
+        "andefense",
+        "space",
+        "tofor",
+        "launchouse",
+        "in"
+      ],
+      "article_ids": [
+        16
+      ],
+      "urls": [
+        "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/"
+      ],
+      "titles": [
+        "Launch and funding uncertainty loom over new White House space security strategy"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e47",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "电往东送，厂往西来：内蒙古想把绿电变成产业-中新网",
+      "keywords": [
+        "内蒙古想把绿",
+        "产业",
+        "绿电往东送",
+        "会议",
+        "中新网",
+        "厂往西来"
+      ],
+      "article_ids": [
+        9
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-30/10757606.shtml"
+      ],
+      "titles": [
+        "电往东送，厂往西来：内蒙古想把绿电变成产业-中新网"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道-中新网"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e48",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "生活没有那么多大事，但每一件小事都值得好好拍",
+      "keywords": [
+        "生活",
+        "小事",
+        "手机",
+        "照片",
+        "件小",
+        "影像"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "生活没有那么多大事，但每一件小事都值得好好拍"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e49",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 18.72,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法",
+      "keywords": [
+        "ai",
+        "智能力",
+        "minicpm-o",
+        "模型",
+        "交互",
+        "工具调"
+      ],
+      "article_ids": [
+        51
+      ],
+      "urls": [
+        "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-25",
+        "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e50",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "监控视频拍到熊本地震断层破裂瞬间",
+      "keywords": [
+        "地震断",
+        "破裂瞬间",
+        "断层破",
+        "视频拍",
+        "监控视",
+        "拍到熊"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86299"
+      ],
+      "titles": [
+        "监控视频拍到熊本地震断层破裂瞬间"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e51",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.29,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "日本有识之士：必须正视侵略历史 警惕重蹈战争覆辙-中新网",
+      "keywords": [
+        "日本有识之士",
+        "战争覆辙",
+        "侵略历",
+        "历史",
+        "政府",
+        "必须正视侵"
+      ],
+      "article_ids": [
+        41
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2026/12-30/10757612.shtml"
+      ],
+      "titles": [
+        "日本有识之士：必须正视侵略历史 警惕重蹈战争覆辙-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e52",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 18.18,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Raid on Havana Will Haunt Kyiv and Taipei by Robert Muggah",
+      "keywords": [
+        "the",
+        "on",
+        "and",
+        "tof",
+        "havanattack",
+        "in"
+      ],
+      "article_ids": [
+        57
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/trump-cuba-raid-implications-for-ukraine-taiwan-by-robert-muggah-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "The Raid on Havana Will Haunt Kyiv and Taipei by Robert Muggah"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e53",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 17.04,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Project Syndicate"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Will Poland Tear Up the Road to Prosperity? by Sławomir Sierakowski",
+      "keywords": [
+        "theuropeconomic",
+        "ton",
+        "poland",
+        "will",
+        "tearoad",
+        "uprosperity"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.project-syndicate.org/commentary/poland-roadway-buildout-emblematic-of-successful-development-model-by-slawomir-sierakowski-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
+      ],
+      "titles": [
+        "Will Poland Tear Up the Road to Prosperity? by Sławomir Sierakowski"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e54",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 16.48,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 1
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "应对气候变化 中国以务实行动引领全球绿色转型发展-中新网",
+      "keywords": [
+        "全球绿",
+        "气候变化",
+        "电池",
+        "发展",
+        "平均",
+        "绿色转"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-30/10757614.shtml"
+      ],
+      "titles": [
+        "应对气候变化 中国以务实行动引领全球绿色转型发展-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e55",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 15.58,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼-中新网",
+      "keywords": [
+        "增加值占",
+        "业增",
+        "产业",
+        "比重数",
+        "经济",
+        "gdp"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml"
+      ],
+      "titles": [
+        "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e56",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "自然网站恢复上线",
+      "keywords": [
+        "恢复上",
+        "自然网络安",
+        "网站恢",
+        "上线",
+        "所有",
+        "举报"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86298"
+      ],
+      "titles": [
+        "自然网站恢复上线"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Freenet 1.0 释出"
+      },
+      "importance": 0.219
+    }
+  ]
+}
