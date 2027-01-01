@@ -1,0 +1,1768 @@
+{
+  "generated_at": "2027-01-02T06:53:08",
+  "run_date": "2027-01-02",
+  "window_hours": 24,
+  "content_day": "2027-01-01",
+  "history_days": 7,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2027-01-01 当天：51/66 篇）",
+  "article_total": 51,
+  "event_total": 40,
+  "selected": [
+    "e13",
+    "e15",
+    "e21",
+    "e28",
+    "e30"
+  ],
+  "followup": "e14",
+  "warnings": [],
+  "events": [
+    {
+      "id": "e1",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 44.66,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 4,
+      "source_count": 2,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera",
+        "Foreign Policy"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The Monroe Doctrine and the Other Deeper Roots of Trump’s Cuban FollySearch IconShare iconCopy Link iconEmail iconFacebo",
+      "keywords": [
+        "the",
+        "tofor",
+        "inew",
+        "and",
+        "thatrump",
+        "on"
+      ],
+      "article_ids": [
+        7,
+        20,
+        29,
+        31
+      ],
+      "urls": [
+        "https://foreignpolicy.com/2027/01/01/books-new-releases-2027-foreign-policy-international-relations-global-affairs-history/",
+        "https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine/",
+        "https://foreignpolicy.com/2027/01/01/ai-regulation-cyber-encryption-nsa-congress-china/",
+        "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss"
+      ],
+      "titles": [
+        "The Biggest Foreign-Policy Book Releases of 2027Search IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX",
+        "The Monroe Doctrine and the Other Deeper Roots of Trump’s Cuban FollySearch IconShare iconCopy Link iconEmail iconFacebo",
+        "AI Cyberattack and Encryption Fears Drive Technology Safety DebateSearch IconShare iconCopy Link iconEmail iconFacebook",
+        "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Ukraine soldiers use ground robot to evacuate civilians"
+      },
+      "importance": 0.485
+    },
+    {
+      "id": "e2",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 33.66,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 3,
+      "source_count": 3,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica",
+        "BBC World",
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "keywords": [
+        "the",
+        "inewith",
+        "ofireworks",
+        "and",
+        "ton",
+        "asource"
+      ],
+      "article_ids": [
+        9,
+        12,
+        41
+      ],
+      "urls": [
+        "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+        "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+        "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "Disney rings in the new year with full trailer for Ahsoka S2",
+        "London offers ‘message of togetherness’ as world welcomes in new year",
+        "In pictures: World rings in 2027 with new year celebrations"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.485
+    },
+    {
+      "id": "e3",
+      "category": "other",
+      "tags": [],
+      "score": 28.66,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 2,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "keywords": [
+        "thevery",
+        "ofrom",
+        "andeadly",
+        "in",
+        "yearesort",
+        "fire"
+      ],
+      "article_ids": [
+        16,
+        46
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+        "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+        "'A flood of emotions' - One year on from deadly Crans-Montana ski resort fire"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil"
+      },
+      "importance": 0.303
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "keywords": [
+        "thebolan",
+        "inorthas",
+        "of",
+        "andr",
+        "ton",
+        "congone-month"
+      ],
+      "article_ids": [
+        1
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+      ],
+      "titles": [
+        "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+      "keywords": [
+        "the",
+        "ofire",
+        "and",
+        "ton",
+        "have",
+        "ceremony"
+      ],
+      "article_ids": [
+        3
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland"
+      ],
+      "titles": [
+        "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e6",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Up First briefing: Trump on Iran; East Potomac Park; Canada tariffs",
+      "keywords": [
+        "theastariffs",
+        "ofor",
+        "tonewith",
+        "inpr",
+        "and",
+        "trumpotomac"
+      ],
+      "article_ids": [
+        19
+      ],
+      "urls": [
+        "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+      ],
+      "titles": [
+        "Up First briefing: Trump on Iran; East Potomac Park; Canada tariffs"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e7",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 27.93,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNA"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+      "keywords": [
+        "the",
+        "inewsaid",
+        "toureturn",
+        "andatai-assisted",
+        "here",
+        "a2a"
+      ],
+      "article_ids": [
+        32
+      ],
+      "urls": [
+        "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
+      ],
+      "titles": [
+        "Italian utility A2A says customer data stolen in AI-assisted cyberattack"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e8",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 27.69,
+      "source_tier": "tech",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "TechCrunch"
+      ],
+      "freshness": 0.25,
+      "representative_title": "The government squeezes in one more startup stake before 2027",
+      "keywords": [
+        "the",
+        "tof",
+        "and",
+        "in",
+        "governmenthat",
+        "it"
+      ],
+      "article_ids": [
+        4
+      ],
+      "urls": [
+        "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+      ],
+      "titles": [
+        "The government squeezes in one more startup stake before 2027"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e9",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 27.09,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "微软着手改造Win11近30年老界面！竟还不如老古董：光好看还真不行--快科技--科技改变未来",
+      "keywords": [
+        "微软着手改造",
+        "科技",
+        "管理",
+        "快科",
+        "win11",
+        "界面"
+      ],
+      "article_ids": [
+        47
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1177/1177523.htm"
+      ],
+      "titles": [
+        "微软着手改造Win11近30年老界面！竟还不如老古董：光好看还真不行--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-28",
+        "title": "丰田主动找日产谈合作！发动机和混动技术都要共享--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e10",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 26.85,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "2027 world outlook: Elections, conflicts, politics and global events",
+      "keywords": [
+        "thevents",
+        "in",
+        "and",
+        "tofor",
+        "world",
+        "with"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
+      ],
+      "titles": [
+        "2027 world outlook: Elections, conflicts, politics and global events"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e11",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "finance"
+      ],
+      "score": 26.22,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "超人的故乡还真有坐标 天文学家为氪星选址：距地球27.1光年--快科技--科技改变未来",
+      "keywords": [
+        "超人的",
+        "科技",
+        "氪星",
+        "快科",
+        "漫画",
+        "故乡还"
+      ],
+      "article_ids": [
+        5
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1177/1177525.htm"
+      ],
+      "titles": [
+        "超人的故乡还真有坐标 天文学家为氪星选址：距地球27.1光年--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-28",
+        "title": "丰田主动找日产谈合作！发动机和混动技术都要共享--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e12",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 25.98,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+      "keywords": [
+        "the",
+        "in",
+        "gazand",
+        "ofromilitary",
+        "ton",
+        "athat"
+      ],
+      "article_ids": [
+        22
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+      ],
+      "titles": [
+        "Israeli strikes in Gaza kill at least 20 Palestinians"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e13",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 24.62,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "keywords": [
+        "grok",
+        "模型的",
+        "训练",
+        "工程",
+        "spacex",
+        "马斯克"
+      ],
+      "article_ids": [
+        26
+      ],
+      "urls": [
+        "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e14",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "keywords": [
+        "权重基础模",
+        "模型",
+        "的开放权",
+        "参数的",
+        "ai",
+        "美国"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86315"
+      ],
+      "titles": [
+        "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2027-01-01",
+        "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制-中新网"
+      },
+      "importance": 0.608
+    },
+    {
+      "id": "e15",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.94,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "2026 年可能是程序员停止手写代码的第一年",
+      "keywords": [
+        "代码的第一",
+        "写代",
+        "程序员停止手写",
+        "一年可能是",
+        "是程",
+        "智能体"
+      ],
+      "article_ids": [
+        44
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86317"
+      ],
+      "titles": [
+        "2026 年可能是程序员停止手写代码的第一年"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e16",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 23.62,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "BBC World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "keywords": [
+        "andragsince",
+        "warussians",
+        "onew",
+        "hopes",
+        "fears",
+        "forussia"
+      ],
+      "article_ids": [
+        0
+      ],
+      "urls": [
+        "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss"
+      ],
+      "titles": [
+        "As war drags on, what are Russians' hopes and fears for 2027?"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-29",
+        "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e17",
+      "category": "other",
+      "tags": [],
+      "score": 23.4,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNBC Top News"
+      ],
+      "freshness": 0.25,
+      "representative_title": "El Niño could raise shipping costs and food prices in 2027",
+      "keywords": [
+        "thel",
+        "tofood",
+        "inithat",
+        "and",
+        "could",
+        "with"
+      ],
+      "article_ids": [
+        25
+      ],
+      "urls": [
+        "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+      ],
+      "titles": [
+        "El Niño could raise shipping costs and food prices in 2027"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e18",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 23.25,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "快科技"
+      ],
+      "freshness": 0.25,
+      "representative_title": "AI一瞬间干完两个月的活！微软资深开发者感慨：学一辈子的本事没用了--快科技--科技改变未来",
+      "keywords": [
+        "ai",
+        "开发者",
+        "科技",
+        "快科",
+        "软件",
+        "工具"
+      ],
+      "article_ids": [
+        48
+      ],
+      "urls": [
+        "https://news.mydrivers.com/1/1177/1177524.htm"
+      ],
+      "titles": [
+        "AI一瞬间干完两个月的活！微软资深开发者感慨：学一辈子的本事没用了--快科技--科技改变未来"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-28",
+        "title": "丰田主动找日产谈合作！发动机和混动技术都要共享--快科技--科技改变未来"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e19",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Pope in New Year's message urges peace and salvation",
+      "keywords": [
+        "the",
+        "ofor",
+        "and",
+        "ineworld",
+        "pope",
+        "peace"
+      ],
+      "article_ids": [
+        39
+      ],
+      "urls": [
+        "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+      ],
+      "titles": [
+        "Pope in New Year's message urges peace and salvation"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e20",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 22.93,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNA"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Barcelona's Lamine Yamal available for Espanyol derby after month out",
+      "keywords": [
+        "touread",
+        "barcelonafter",
+        "for",
+        "thespanyoleague",
+        "here",
+        "lamine"
+      ],
+      "article_ids": [
+        43
+      ],
+      "urls": [
+        "https://www.channelnewsasia.com/sport/barcelonas-lamine-yamal-available-espanyol-derby-after-month-out-6745886"
+      ],
+      "titles": [
+        "Barcelona's Lamine Yamal available for Espanyol derby after month out"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e21",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 22.24,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 2,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队-中新网",
+      "keywords": [
+        "古巴的美",
+        "美国公民离",
+        "特朗普",
+        "在古",
+        "离开",
+        "选项"
+      ],
+      "article_ids": [
+        42,
+        45
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
+        "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml"
+      ],
+      "titles": [
+        "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队-中新网",
+        "特朗普：正努力帮助滞留在古巴的美国公民离开-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e22",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.84,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "CNA"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Al-Hilal coach Inzaghi returns after emergency surgery ahead of Riyadh derby",
+      "keywords": [
+        "tofast",
+        "themergency",
+        "al-hilal",
+        "inzaghin",
+        "coachere",
+        "afteriyadh"
+      ],
+      "article_ids": [
+        24
+      ],
+      "urls": [
+        "https://www.channelnewsasia.com/sport/al-hilal-coach-inzaghi-returns-after-emergency-surgery-ahead-riyadh-derby-6745941"
+      ],
+      "titles": [
+        "Al-Hilal coach Inzaghi returns after emergency surgery ahead of Riyadh derby"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e23",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.53,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用",
+      "keywords": [
+        "数据分",
+        "用户",
+        "codex",
+        "代码",
+        "openai",
+        "文件"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "回旋镖来了！Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了，但没用"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2027-01-01",
+        "title": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e24",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 21.5,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "War on the Rocks"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Old Advice on Technology for a New Year",
+      "keywords": [
+        "the",
+        "ofor",
+        "andefense",
+        "is",
+        "tonothat",
+        "technologyear"
+      ],
+      "article_ids": [
+        21
+      ],
+      "urls": [
+        "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/"
+      ],
+      "titles": [
+        "Old Advice on Technology for a New Year"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e25",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Maduro was set to remove Delcy Rodríguez two days after the attack that ousted him",
+      "keywords": [
+        "the",
+        "tofor",
+        "maduronot",
+        "andelcy",
+        "rodr",
+        "guez"
+      ],
+      "article_ids": [
+        40
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2027-01-01/maduro-was-set-to-remove-delcy-rodriguez-two-days-after-the-attack-that-ousted-him.html"
+      ],
+      "titles": [
+        "Maduro was set to remove Delcy Rodríguez two days after the attack that ousted him"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e26",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 20.67,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "keywords": [
+        "andrones",
+        "the",
+        "oforoboticompany",
+        "robots",
+        "in",
+        "ton"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+      ],
+      "titles": [
+        "Physical AI’s big year came with warning signs of a possible slowdown"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e27",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "finance"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Tens of thousands rally in Istanbul in support of Palestine",
+      "keywords": [
+        "the",
+        "oforallyear",
+        "inothousands",
+        "and",
+        "ton",
+        "palestinian"
+      ],
+      "article_ids": [
+        14
+      ],
+      "urls": [
+        "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss"
+      ],
+      "titles": [
+        "Tens of thousands rally in Istanbul in support of Palestine"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e28",
+      "category": "other",
+      "tags": [],
+      "score": 20.34,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "Al Jazeera"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Kashmiri man mourns 28 family members killed in avalanche",
+      "keywords": [
+        "members",
+        "kashmirin",
+        "man",
+        "mourns",
+        "family",
+        "killedead"
+      ],
+      "article_ids": [
+        28
+      ],
+      "urls": [
+        "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss"
+      ],
+      "titles": [
+        "Kashmiri man mourns 28 family members killed in avalanche"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e29",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.0,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Don’t Be Fooled by Political Gridlock – Taiwanese Will Fight for Taiwan",
+      "keywords": [
+        "the",
+        "tofor",
+        "percentaiwan",
+        "in",
+        "are",
+        "andefendefense"
+      ],
+      "article_ids": [
+        11
+      ],
+      "urls": [
+        "https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/"
+      ],
+      "titles": [
+        "Don’t Be Fooled by Political Gridlock – Taiwanese Will Fight for Taiwan"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "António Guterres’s Disappointing Legacy by Adekeye Adebajo"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e30",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "tech"
+      ],
+      "score": 19.92,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "最大回撤约39%！2027年金价怎么走？最新研判→-中新网",
+      "keywords": [
+        "金价怎",
+        "黄金协会",
+        "国际金",
+        "最大回撤约",
+        "美元",
+        "市场"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml"
+      ],
+      "titles": [
+        "最大回撤约39%！2027年金价怎么走？最新研判→-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e31",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Rügen, the German island where myth and history meet",
+      "keywords": [
+        "the",
+        "ofriedrichis",
+        "and",
+        "ton",
+        "in",
+        "is"
+      ],
+      "article_ids": [
+        27
+      ],
+      "urls": [
+        "https://english.elpais.com/travel/2027-01-01/rugen-the-german-island-where-myth-and-history-meet.html"
+      ],
+      "titles": [
+        "Rügen, the German island where myth and history meet"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e32",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.39,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "El Pais EN"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Ten stories of hope in a world in crisis",
+      "keywords": [
+        "the",
+        "ofromilk",
+        "and",
+        "in",
+        "ton",
+        "that"
+      ],
+      "article_ids": [
+        36
+      ],
+      "urls": [
+        "https://english.elpais.com/international/2027-01-01/ten-stories-of-hope-in-a-world-in-crisis.html"
+      ],
+      "titles": [
+        "Ten stories of hope in a world in crisis"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e33",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 19.27,
+      "source_tier": "tech",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Ars Technica"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Strange prehistoric squid was the chunkiest of its kind",
+      "keywords": [
+        "the",
+        "of",
+        "tonly",
+        "thathispecies",
+        "it",
+        "in"
+      ],
+      "article_ids": [
+        34
+      ],
+      "urls": [
+        "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
+      ],
+      "titles": [
+        "Strange prehistoric squid was the chunkiest of its kind"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e34",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 17.89,
+      "source_tier": "analysis",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "The Diplomat"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Deadly Avalanche Swallows an Entire Village in Indian Kashmir",
+      "keywords": [
+        "thentire",
+        "and",
+        "in",
+        "oforce",
+        "kashmir",
+        "an"
+      ],
+      "article_ids": [
+        33
+      ],
+      "urls": [
+        "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/"
+      ],
+      "titles": [
+        "Deadly Avalanche Swallows an Entire Village in Indian Kashmir"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e35",
+      "category": "other",
+      "tags": [],
+      "score": 17.44,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "实测微信云备份：128GB iPhone 有救了？",
+      "keywords": [
+        "微信",
+        "备份",
+        "聊天记录",
+        "功能",
+        "文件",
+        "gb"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "实测微信云备份：128GB iPhone 有救了？"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e36",
+      "category": "other",
+      "tags": [],
+      "score": 16.46,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 3,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "英国对未成年人的终身禁烟令正式生效",
+      "keywords": [
+        "英国对未",
+        "未成年人的终身禁烟令正",
+        "正式生效",
+        "所有",
+        "举报",
+        "属于"
+      ],
+      "article_ids": [
+        50
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86316"
+      ],
+      "titles": [
+        "英国对未成年人的终身禁烟令正式生效"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Freenet 1.0 释出"
+      },
+      "importance": 0.219
+    },
+    {
+      "id": "e37",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 16.35,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关-中新网",
+      "keywords": [
+        "平潭税",
+        "退税收新",
+        "货物",
+        "入区退",
+        "实施",
+        "首票入"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml"
+      ],
+      "titles": [
+        "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e38",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "中新网-国际"
+      ],
+      "freshness": 0.25,
+      "representative_title": "纽约时报广场百万人迎新年 中国元素增添文化韵味-中新网",
+      "keywords": [
+        "纽约时",
+        "时报广场",
+        "新年",
+        "中国元素",
+        "文化韵味",
+        "水晶球"
+      ],
+      "article_ids": [
+        2
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/gj/2027/01-01/10758630.shtml"
+      ],
+      "titles": [
+        "纽约时报广场百万人迎新年 中国元素增添文化韵味-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e39",
+      "category": "other",
+      "tags": [],
+      "score": 15.03,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Solidot"
+      ],
+      "freshness": 0.25,
+      "representative_title": "新疆 MERS 一患者家属抗体呈阳性",
+      "keywords": [
+        "患者家属抗",
+        "抗体呈阳性",
+        "mers",
+        "新疆",
+        "所有",
+        "一患"
+      ],
+      "article_ids": [
+        13
+      ],
+      "urls": [
+        "https://www.solidot.org/story?sid=86314"
+      ],
+      "titles": [
+        "新疆 MERS 一患者家属抗体呈阳性"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e40",
+      "category": "tech",
+      "tags": [
+        "tech"
+      ],
+      "score": 14.94,
+      "source_tier": "cn",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 3
+      },
+      "source_names": [
+        "中新网-财经"
+      ],
+      "freshness": 0.25,
+      "representative_title": "云南算力聚合平台上线 助力AI产业发展-中新网",
+      "keywords": [
+        "算力聚合平",
+        "云南亚",
+        "平台上",
+        "模型",
+        "五华区",
+        "上线"
+      ],
+      "article_ids": [
+        8
+      ],
+      "urls": [
+        "https://www.chinanews.com.cn/cj/2027/01-01/10758766.shtml"
+      ],
+      "titles": [
+        "云南算力聚合平台上线 助力AI产业发展-中新网"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    }
+  ]
+}
