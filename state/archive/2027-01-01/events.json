@@ -1,18 +1,18 @@
 {
-  "generated_at": "2027-01-01T06:53:07",
+  "generated_at": "2027-01-01T11:20:43",
   "run_date": "2027-01-01",
   "window_hours": 24,
   "content_day": "2026-12-31",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-31 当天：52/73 篇）",
-  "article_total": 52,
-  "event_total": 41,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2026-12-31 当天：49/69 篇）",
+  "article_total": 49,
+  "event_total": 39,
   "selected": [
     "e5",
     "e7",
-    "e13",
-    "e15",
-    "e16"
+    "e12",
+    "e14",
+    "e19"
   ],
   "followup": "e1",
   "warnings": [
@@ -51,13 +51,13 @@
         "trumpresident"
       ],
       "article_ids": [
-        4,
-        11,
+        3,
+        10,
         25,
         30,
-        40,
-        50,
-        51
+        38,
+        47,
+        48
       ],
       "urls": [
         "https://thediplomat.com/2026/12/trumps-china-friendly-remarks-may-be-less-than-meets-the-eye/",
@@ -88,54 +88,6 @@
       "id": "e2",
       "category": "politics",
       "tags": [
-        "politics"
-      ],
-      "score": 35.93,
-      "source_tier": "core",
-      "hard_news": 1.08,
-      "article_count": 2,
-      "source_count": 2,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World",
-        "NPR World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "keywords": [
-        "thenter",
-        "ofor",
-        "and",
-        "tonewith",
-        "in",
-        "ceasefire"
-      ],
-      "article_ids": [
-        24,
-        31
-      ],
-      "urls": [
-        "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-        "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
-      ],
-      "titles": [
-        "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-        "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "Boko Haram attack kills dozens of Chadian soldiers"
-      },
-      "importance": 0.402
-    },
-    {
-      "id": "e3",
-      "category": "politics",
-      "tags": [
         "politics",
         "finance"
       ],
@@ -162,7 +114,7 @@
         "usaid"
       ],
       "article_ids": [
-        6
+        5
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
@@ -174,6 +126,50 @@
       "followup_of": {
         "date": "2026-12-27",
         "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e3",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 28.2,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "NPR World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "keywords": [
+        "anday",
+        "tofrom",
+        "thenter",
+        "ukraine",
+        "ceasefire",
+        "russian"
+      ],
+      "article_ids": [
+        31
+      ],
+      "urls": [
+        "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+      ],
+      "titles": [
+        "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil"
       },
       "importance": 0.318
     },
@@ -206,7 +202,7 @@
         "people"
       ],
       "article_ids": [
-        20
+        21
       ],
       "urls": [
         "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
@@ -250,7 +246,7 @@
         "跨区域业务合"
       ],
       "article_ids": [
-        47
+        44
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-31/10758241.shtml"
@@ -291,7 +287,7 @@
         "with"
       ],
       "article_ids": [
-        33
+        32
       ],
       "urls": [
         "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/"
@@ -336,7 +332,7 @@
         "上映"
       ],
       "article_ids": [
-        34
+        33
       ],
       "urls": [
         "https://news.mydrivers.com/1/1177/1177437.htm"
@@ -422,7 +418,7 @@
         "andebtax"
       ],
       "article_ids": [
-        49
+        46
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html"
@@ -467,7 +463,7 @@
         "cancer"
       ],
       "article_ids": [
-        17
+        18
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html"
@@ -511,7 +507,7 @@
         "wastorm"
       ],
       "article_ids": [
-        15
+        14
       ],
       "urls": [
         "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
@@ -528,50 +524,6 @@
     },
     {
       "id": "e12",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 24.02,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 2,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "France suspends ID agency's online services until Monday after data breach",
-      "keywords": [
-        "the",
-        "tofast",
-        "agency",
-        "datand",
-        "inews",
-        "breachere"
-      ],
-      "article_ids": [
-        43
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/business/france-suspends-id-agencys-online-services-until-monday-after-data-breach-6745061"
-      ],
-      "titles": [
-        "France suspends ID agency's online services until Monday after data breach"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -599,7 +551,7 @@
         "专家"
       ],
       "article_ids": [
-        41
+        39
       ],
       "urls": [
         "https://www.ithome.com/1/050/668.htm"
@@ -612,7 +564,7 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
+      "id": "e13",
       "category": "tech",
       "tags": [
         "tech"
@@ -640,7 +592,7 @@
         "技术"
       ],
       "article_ids": [
-        44
+        41
       ],
       "urls": [
         "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -653,7 +605,7 @@
       "importance": 0.0
     },
     {
-      "id": "e15",
+      "id": "e14",
       "category": "finance",
       "tags": [
         "finance",
@@ -682,7 +634,7 @@
         "法律获"
       ],
       "article_ids": [
-        21
+        22
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86310"
@@ -695,49 +647,7 @@
       "importance": 0.0
     },
     {
-      "id": "e16",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 23.28,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 3,
-        "jargon": 0
-      },
-      "source_names": [
-        "界面新闻"
-      ],
-      "freshness": 0.25,
-      "representative_title": "2026年最后一天，美国正式退出教科文组织",
-      "keywords": [
-        "美国正",
-        "组织",
-        "退出",
-        "教科文组",
-        "资金",
-        "联合国"
-      ],
-      "article_ids": [
-        32
-      ],
-      "urls": [
-        "https://www.jiemian.com/article/15512674.html"
-      ],
-      "titles": [
-        "2026年最后一天，美国正式退出教科文组织"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e17",
+      "id": "e15",
       "category": "finance",
       "tags": [
         "finance"
@@ -765,7 +675,7 @@
         "in"
       ],
       "article_ids": [
-        18
+        19
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
@@ -781,51 +691,7 @@
       "importance": 0.273
     },
     {
-      "id": "e18",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "keywords": [
-        "tofasthat",
-        "the",
-        "andiscovered",
-        "hackersay",
-        "researchers",
-        "in"
-      ],
-      "article_ids": [
-        37
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016"
-      ],
-      "titles": [
-        "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "At least 14 elderly people killed in retirement home fire in Brazil"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e19",
+      "id": "e16",
       "category": "politics",
       "tags": [
         "politics"
@@ -853,7 +719,7 @@
         "share"
       ],
       "article_ids": [
-        2
+        1
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/us-midterm-elections-were-the-most-important-event-of-2026-by-jeffrey-frankel-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -869,7 +735,7 @@
       "importance": 0.318
     },
     {
-      "id": "e20",
+      "id": "e17",
       "category": "politics",
       "tags": [
         "politics"
@@ -897,7 +763,7 @@
         "sudan"
       ],
       "article_ids": [
-        5
+        4
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
@@ -913,7 +779,7 @@
       "importance": 0.318
     },
     {
-      "id": "e21",
+      "id": "e18",
       "category": "tech",
       "tags": [
         "tech"
@@ -941,7 +807,7 @@
         "运营"
       ],
       "article_ids": [
-        35
+        34
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml"
@@ -954,7 +820,7 @@
       "importance": 0.0
     },
     {
-      "id": "e22",
+      "id": "e19",
       "category": "finance",
       "tags": [
         "finance"
@@ -982,7 +848,7 @@
         "年以来最大年度跌幅"
       ],
       "article_ids": [
-        14
+        13
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml"
@@ -995,7 +861,7 @@
       "importance": 0.0
     },
     {
-      "id": "e23",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -1023,7 +889,7 @@
         "shipping"
       ],
       "article_ids": [
-        38
+        36
       ],
       "urls": [
         "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
@@ -1039,7 +905,7 @@
       "importance": 0.408
     },
     {
-      "id": "e24",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech"
@@ -1067,7 +933,7 @@
         "开源"
       ],
       "article_ids": [
-        8
+        7
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml"
@@ -1080,7 +946,7 @@
       "importance": 0.0
     },
     {
-      "id": "e25",
+      "id": "e22",
       "category": "tech",
       "tags": [
         "tech"
@@ -1108,7 +974,7 @@
         "荷兰"
       ],
       "article_ids": [
-        12
+        11
       ],
       "urls": [
         "https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1121,7 +987,7 @@
       "importance": 0.0
     },
     {
-      "id": "e26",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech"
@@ -1149,7 +1015,7 @@
         "举报"
       ],
       "article_ids": [
-        42
+        40
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86308"
@@ -1162,7 +1028,51 @@
       "importance": 0.0
     },
     {
-      "id": "e27",
+      "id": "e24",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 20.36,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+      "keywords": [
+        "the",
+        "in",
+        "tofeared",
+        "and",
+        "avalanche",
+        "kashmir"
+      ],
+      "article_ids": [
+        15
+      ],
+      "urls": [
+        "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+      ],
+      "titles": [
+        "Dozens feared dead after avalanche ‘buries’ Kashmir village"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e25",
       "category": "politics",
       "tags": [
         "politics",
@@ -1191,7 +1101,7 @@
         "aspain"
       ],
       "article_ids": [
-        45
+        42
       ],
       "urls": [
         "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low"
@@ -1207,7 +1117,7 @@
       "importance": 0.318
     },
     {
-      "id": "e28",
+      "id": "e26",
       "category": "politics",
       "tags": [
         "politics"
@@ -1235,7 +1145,7 @@
         "in"
       ],
       "article_ids": [
-        3
+        2
       ],
       "urls": [
         "https://english.elpais.com/lifestyle/2026-12-31/how-champagne-went-from-being-a-drink-of-the-people-to-a-luxury-icon.html"
@@ -1251,7 +1161,7 @@
       "importance": 0.318
     },
     {
-      "id": "e29",
+      "id": "e27",
       "category": "other",
       "tags": [],
       "score": 19.18,
@@ -1284,6 +1194,92 @@
       ],
       "titles": [
         "4chan 全站限制色情内容"
+      ],
+      "is_followup": false,
+      "followup_of": null,
+      "importance": 0.0
+    },
+    {
+      "id": "e28",
+      "category": "finance",
+      "tags": [
+        "finance"
+      ],
+      "score": 19.08,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Guardian World"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "keywords": [
+        "the",
+        "ofloridand",
+        "to",
+        "in",
+        "fore",
+        "thathey"
+      ],
+      "article_ids": [
+        37
+      ],
+      "urls": [
+        "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding"
+      ],
+      "titles": [
+        "Conservationists optimistic Florida flamingos can flourish after long absence"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil"
+      },
+      "importance": 0.273
+    },
+    {
+      "id": "e29",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "politics"
+      ],
+      "score": 18.97,
+      "source_tier": "cn",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 0,
+        "jargon": 0
+      },
+      "source_names": [
+        "爱范儿"
+      ],
+      "freshness": 0.25,
+      "representative_title": "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万",
+      "keywords": [
+        "舒马赫",
+        "布加迪",
+        "eb110",
+        "super",
+        "sport",
+        "这台车的"
+      ],
+      "article_ids": [
+        17
+      ],
+      "urls": [
+        "https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign"
+      ],
+      "titles": [
+        "天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万"
       ],
       "is_followup": false,
       "followup_of": null,
@@ -1379,50 +1375,6 @@
       "id": "e32",
       "category": "finance",
       "tags": [
-        "finance"
-      ],
-      "score": 18.17,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Guardian World"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-      "keywords": [
-        "thevery",
-        "in",
-        "and",
-        "tof",
-        "london",
-        "growth"
-      ],
-      "article_ids": [
-        0
-      ],
-      "urls": [
-        "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report"
-      ],
-      "titles": [
-        "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "Ukraine soldiers use ground robot to evacuate civilians"
-      },
-      "importance": 0.273
-    },
-    {
-      "id": "e33",
-      "category": "finance",
-      "tags": [
         "finance",
         "politics"
       ],
@@ -1449,7 +1401,7 @@
         "on"
       ],
       "article_ids": [
-        9
+        8
       ],
       "urls": [
         "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html"
@@ -1465,7 +1417,7 @@
       "importance": 0.273
     },
     {
-      "id": "e34",
+      "id": "e33",
       "category": "other",
       "tags": [],
       "score": 17.54,
@@ -1491,7 +1443,7 @@
         "for"
       ],
       "article_ids": [
-        22
+        23
       ],
       "urls": [
         "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops"
@@ -1507,7 +1459,7 @@
       "importance": 0.219
     },
     {
-      "id": "e35",
+      "id": "e34",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1533,7 +1485,7 @@
         "来源"
       ],
       "article_ids": [
-        36
+        35
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2026/12-31/10758134.shtml"
@@ -1549,46 +1501,7 @@
       "importance": 0.219
     },
     {
-      "id": "e36",
-      "category": "other",
-      "tags": [],
-      "score": 17.44,
-      "source_tier": "cn",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "爱范儿"
-      ],
-      "freshness": 0.25,
-      "representative_title": "实测微信云备份：128GB iPhone 有救了？",
-      "keywords": [
-        "微信",
-        "备份",
-        "聊天记录",
-        "功能",
-        "文件",
-        "云备"
-      ],
-      "article_ids": [
-        39
-      ],
-      "urls": [
-        "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign"
-      ],
-      "titles": [
-        "实测微信云备份：128GB iPhone 有救了？"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e37",
+      "id": "e35",
       "category": "finance",
       "tags": [
         "finance"
@@ -1616,7 +1529,7 @@
         "所有"
       ],
       "article_ids": [
-        19
+        20
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86311"
@@ -1629,7 +1542,7 @@
       "importance": 0.0
     },
     {
-      "id": "e38",
+      "id": "e36",
       "category": "finance",
       "tags": [
         "finance",
@@ -1674,7 +1587,7 @@
       "importance": 0.273
     },
     {
-      "id": "e39",
+      "id": "e37",
       "category": "finance",
       "tags": [
         "finance"
@@ -1702,7 +1615,7 @@
         "inform"
       ],
       "article_ids": [
-        48
+        45
       ],
       "urls": [
         "https://www.project-syndicate.org/commentary/prediction-markets-in-economic-policymaking-by-yasuto-watanabe-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en"
@@ -1718,7 +1631,7 @@
       "importance": 0.273
     },
     {
-      "id": "e40",
+      "id": "e38",
       "category": "politics",
       "tags": [
         "politics"
@@ -1746,7 +1659,7 @@
         "习近平二"
       ],
       "article_ids": [
-        7
+        6
       ],
       "urls": [
         "https://www.chinanews.com.cn/gj/2026/12-31/10758245.shtml"
@@ -1759,7 +1672,7 @@
       "importance": 0.0
     },
     {
-      "id": "e41",
+      "id": "e39",
       "category": "other",
       "tags": [],
       "score": 16.6,
@@ -1785,7 +1698,7 @@
         "were"
       ],
       "article_ids": [
-        10
+        9
       ],
       "urls": [
         "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/"
