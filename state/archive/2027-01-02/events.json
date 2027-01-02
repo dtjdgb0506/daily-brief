@@ -1,40 +1,41 @@
 {
-  "generated_at": "2027-01-02T06:53:08",
+  "generated_at": "2027-01-02T10:59:11",
   "run_date": "2027-01-02",
   "window_hours": 24,
   "content_day": "2027-01-01",
   "history_days": 7,
-  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2027-01-01 当天：51/66 篇）",
-  "article_total": 51,
-  "event_total": 40,
+  "source": "/home/runner/work/daily-brief/daily-brief/output/raw（2027-01-01 当天：44/58 篇）",
+  "article_total": 44,
+  "event_total": 37,
   "selected": [
-    "e13",
     "e15",
-    "e21",
+    "e17",
     "e28",
-    "e30"
+    "e33",
+    "e35"
   ],
-  "followup": "e14",
-  "warnings": [],
+  "followup": "e16",
+  "warnings": [
+    "今天选出的新闻全部来自国内源：国际源可能没抓到（网络或源失效），选题质量会下降。"
+  ],
   "events": [
     {
       "id": "e1",
-      "category": "politics",
+      "category": "tech",
       "tags": [
-        "politics",
-        "tech"
+        "tech",
+        "politics"
       ],
-      "score": 44.66,
-      "source_tier": "core",
+      "score": 38.56,
+      "source_tier": "analysis",
       "hard_news": 1.08,
-      "article_count": 4,
-      "source_count": 2,
+      "article_count": 3,
+      "source_count": 1,
       "readability": {
         "opinion": 0,
         "jargon": 0
       },
       "source_names": [
-        "Al Jazeera",
         "Foreign Policy"
       ],
       "freshness": 0.25,
@@ -42,35 +43,32 @@
       "keywords": [
         "the",
         "tofor",
-        "inew",
         "and",
-        "thatrump",
+        "in",
+        "thathiskip",
         "on"
       ],
       "article_ids": [
         7,
-        20,
-        29,
-        31
+        18,
+        26
       ],
       "urls": [
         "https://foreignpolicy.com/2027/01/01/books-new-releases-2027-foreign-policy-international-relations-global-affairs-history/",
         "https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine/",
-        "https://foreignpolicy.com/2027/01/01/ai-regulation-cyber-encryption-nsa-congress-china/",
-        "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss"
+        "https://foreignpolicy.com/2027/01/01/ai-regulation-cyber-encryption-nsa-congress-china/"
       ],
       "titles": [
         "The Biggest Foreign-Policy Book Releases of 2027Search IconShare iconCopy Link iconEmail iconFacebook iconBluesky iconX",
         "The Monroe Doctrine and the Other Deeper Roots of Trump’s Cuban FollySearch IconShare iconCopy Link iconEmail iconFacebo",
-        "AI Cyberattack and Encryption Fears Drive Technology Safety DebateSearch IconShare iconCopy Link iconEmail iconFacebook",
-        "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics"
+        "AI Cyberattack and Encryption Fears Drive Technology Safety DebateSearch IconShare iconCopy Link iconEmail iconFacebook"
       ],
       "is_followup": true,
       "followup_of": {
         "date": "2026-12-27",
-        "title": "Ukraine soldiers use ground robot to evacuate civilians"
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
       },
-      "importance": 0.485
+      "importance": 0.575
     },
     {
       "id": "e2",
@@ -105,7 +103,7 @@
       "article_ids": [
         9,
         12,
-        41
+        36
       ],
       "urls": [
         "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
@@ -126,6 +124,96 @@
     },
     {
       "id": "e3",
+      "category": "tech",
+      "tags": [
+        "tech",
+        "politics"
+      ],
+      "score": 31.75,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "UNIFIL begins orderly withdrawal from Lebanon",
+      "keywords": [
+        "thend",
+        "oforce",
+        "and",
+        "tonations",
+        "withdrawalebanon",
+        "by"
+      ],
+      "article_ids": [
+        23
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/middle-east/un-force-says-begins-orderly-withdrawal-from-lebanon"
+      ],
+      "titles": [
+        "UNIFIL begins orderly withdrawal from Lebanon"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+      },
+      "importance": 0.408
+    },
+    {
+      "id": "e4",
+      "category": "politics",
+      "tags": [
+        "politics",
+        "tech"
+      ],
+      "score": 29.54,
+      "source_tier": "core",
+      "hard_news": 1.08,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Dutch fireworks ban brings mixed New Year’s Eve results",
+      "keywords": [
+        "thevemergency",
+        "newasaidutch",
+        "year",
+        "in",
+        "and",
+        "fireworks"
+      ],
+      "article_ids": [
+        38
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/mixed-picture-after-new-year-firework-ban-in-netherlands"
+      ],
+      "titles": [
+        "Dutch fireworks ban brings mixed New Year’s Eve results"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Boko Haram attack kills dozens of Chadian soldiers"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e5",
       "category": "other",
       "tags": [],
       "score": 28.66,
@@ -151,8 +239,8 @@
         "fire"
       ],
       "article_ids": [
-        16,
-        46
+        15,
+        39
       ],
       "urls": [
         "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
@@ -170,7 +258,7 @@
       "importance": 0.303
     },
     {
-      "id": "e4",
+      "id": "e6",
       "category": "politics",
       "tags": [
         "politics"
@@ -214,7 +302,7 @@
       "importance": 0.318
     },
     {
-      "id": "e5",
+      "id": "e7",
       "category": "politics",
       "tags": [
         "politics"
@@ -242,7 +330,7 @@
         "ceremony"
       ],
       "article_ids": [
-        3
+        2
       ],
       "urls": [
         "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland"
@@ -258,7 +346,7 @@
       "importance": 0.318
     },
     {
-      "id": "e6",
+      "id": "e8",
       "category": "politics",
       "tags": [
         "politics",
@@ -287,7 +375,7 @@
         "trumpotomac"
       ],
       "article_ids": [
-        19
+        17
       ],
       "urls": [
         "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
@@ -303,52 +391,7 @@
       "importance": 0.318
     },
     {
-      "id": "e7",
-      "category": "tech",
-      "tags": [
-        "tech",
-        "politics"
-      ],
-      "score": 27.93,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-      "keywords": [
-        "the",
-        "inewsaid",
-        "toureturn",
-        "andatai-assisted",
-        "here",
-        "a2a"
-      ],
-      "article_ids": [
-        32
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936"
-      ],
-      "titles": [
-        "Italian utility A2A says customer data stolen in AI-assisted cyberattack"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e8",
+      "id": "e9",
       "category": "tech",
       "tags": [
         "tech",
@@ -377,7 +420,7 @@
         "it"
       ],
       "article_ids": [
-        4
+        3
       ],
       "urls": [
         "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
@@ -393,7 +436,7 @@
       "importance": 0.408
     },
     {
-      "id": "e9",
+      "id": "e10",
       "category": "tech",
       "tags": [
         "tech"
@@ -421,7 +464,7 @@
         "界面"
       ],
       "article_ids": [
-        47
+        40
       ],
       "urls": [
         "https://news.mydrivers.com/1/1177/1177523.htm"
@@ -437,7 +480,7 @@
       "importance": 0.408
     },
     {
-      "id": "e10",
+      "id": "e11",
       "category": "politics",
       "tags": [
         "politics"
@@ -465,7 +508,7 @@
         "with"
       ],
       "article_ids": [
-        17
+        16
       ],
       "urls": [
         "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
@@ -481,7 +524,7 @@
       "importance": 0.318
     },
     {
-      "id": "e11",
+      "id": "e12",
       "category": "tech",
       "tags": [
         "tech",
@@ -510,7 +553,7 @@
         "故乡还"
       ],
       "article_ids": [
-        5
+        4
       ],
       "urls": [
         "https://news.mydrivers.com/1/1177/1177525.htm"
@@ -526,7 +569,7 @@
       "importance": 0.408
     },
     {
-      "id": "e12",
+      "id": "e13",
       "category": "politics",
       "tags": [
         "politics"
@@ -554,7 +597,7 @@
         "athat"
       ],
       "article_ids": [
-        22
+        20
       ],
       "urls": [
         "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
@@ -570,7 +613,51 @@
       "importance": 0.318
     },
     {
-      "id": "e13",
+      "id": "e14",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 24.8,
+      "source_tier": "core",
+      "hard_news": 0.95,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 1,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "A2A says customer data stolen in cyberattack",
+      "keywords": [
+        "in",
+        "the",
+        "andata2attack",
+        "tof",
+        "customer",
+        "company"
+      ],
+      "article_ids": [
+        6
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/europe/italian-utility-company-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack"
+      ],
+      "titles": [
+        "A2A says customer data stolen in cyberattack"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-27",
+        "title": "Ukraine soldiers use ground robot to evacuate civilians"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e15",
       "category": "tech",
       "tags": [
         "tech"
@@ -598,7 +685,7 @@
         "马斯克"
       ],
       "article_ids": [
-        26
+        24
       ],
       "urls": [
         "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -611,7 +698,7 @@
       "importance": 0.0
     },
     {
-      "id": "e14",
+      "id": "e16",
       "category": "tech",
       "tags": [
         "tech"
@@ -639,7 +726,7 @@
         "美国"
       ],
       "article_ids": [
-        23
+        21
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86315"
@@ -655,7 +742,7 @@
       "importance": 0.608
     },
     {
-      "id": "e15",
+      "id": "e17",
       "category": "tech",
       "tags": [
         "tech"
@@ -683,7 +770,7 @@
         "智能体"
       ],
       "article_ids": [
-        44
+        37
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86317"
@@ -696,7 +783,7 @@
       "importance": 0.0
     },
     {
-      "id": "e16",
+      "id": "e18",
       "category": "politics",
       "tags": [
         "politics"
@@ -740,7 +827,7 @@
       "importance": 0.318
     },
     {
-      "id": "e17",
+      "id": "e19",
       "category": "other",
       "tags": [],
       "score": 23.4,
@@ -766,7 +853,7 @@
         "with"
       ],
       "article_ids": [
-        25
+        22
       ],
       "urls": [
         "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
@@ -782,7 +869,7 @@
       "importance": 0.219
     },
     {
-      "id": "e18",
+      "id": "e20",
       "category": "tech",
       "tags": [
         "tech"
@@ -810,7 +897,7 @@
         "工具"
       ],
       "article_ids": [
-        48
+        41
       ],
       "urls": [
         "https://news.mydrivers.com/1/1177/1177524.htm"
@@ -826,7 +913,7 @@
       "importance": 0.408
     },
     {
-      "id": "e19",
+      "id": "e21",
       "category": "tech",
       "tags": [
         "tech"
@@ -854,7 +941,7 @@
         "peace"
       ],
       "article_ids": [
-        39
+        33
       ],
       "urls": [
         "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
@@ -870,139 +957,7 @@
       "importance": 0.408
     },
     {
-      "id": "e20",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 22.93,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Barcelona's Lamine Yamal available for Espanyol derby after month out",
-      "keywords": [
-        "touread",
-        "barcelonafter",
-        "for",
-        "thespanyoleague",
-        "here",
-        "lamine"
-      ],
-      "article_ids": [
-        43
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/sport/barcelonas-lamine-yamal-available-espanyol-derby-after-month-out-6745886"
-      ],
-      "titles": [
-        "Barcelona's Lamine Yamal available for Espanyol derby after month out"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-27",
-        "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e21",
-      "category": "politics",
-      "tags": [
-        "politics"
-      ],
-      "score": 22.24,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 2,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队-中新网",
-      "keywords": [
-        "古巴的美",
-        "美国公民离",
-        "特朗普",
-        "在古",
-        "离开",
-        "选项"
-      ],
-      "article_ids": [
-        42,
-        45
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
-        "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml"
-      ],
-      "titles": [
-        "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队-中新网",
-        "特朗普：正努力帮助滞留在古巴的美国公民离开-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
       "id": "e22",
-      "category": "tech",
-      "tags": [
-        "tech"
-      ],
-      "score": 21.84,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "CNA"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Al-Hilal coach Inzaghi returns after emergency surgery ahead of Riyadh derby",
-      "keywords": [
-        "tofast",
-        "themergency",
-        "al-hilal",
-        "inzaghin",
-        "coachere",
-        "afteriyadh"
-      ],
-      "article_ids": [
-        24
-      ],
-      "urls": [
-        "https://www.channelnewsasia.com/sport/al-hilal-coach-inzaghi-returns-after-emergency-surgery-ahead-riyadh-derby-6745941"
-      ],
-      "titles": [
-        "Al-Hilal coach Inzaghi returns after emergency surgery ahead of Riyadh derby"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-30",
-        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
-      },
-      "importance": 0.408
-    },
-    {
-      "id": "e23",
       "category": "tech",
       "tags": [
         "tech"
@@ -1030,7 +985,7 @@
         "文件"
       ],
       "article_ids": [
-        15
+        14
       ],
       "urls": [
         "https://www.ifanr.com/1706107?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1046,7 +1001,7 @@
       "importance": 0.408
     },
     {
-      "id": "e24",
+      "id": "e23",
       "category": "tech",
       "tags": [
         "tech"
@@ -1074,7 +1029,7 @@
         "technologyear"
       ],
       "article_ids": [
-        21
+        19
       ],
       "urls": [
         "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/"
@@ -1090,7 +1045,7 @@
       "importance": 0.408
     },
     {
-      "id": "e25",
+      "id": "e24",
       "category": "politics",
       "tags": [
         "politics"
@@ -1118,7 +1073,7 @@
         "guez"
       ],
       "article_ids": [
-        40
+        34
       ],
       "urls": [
         "https://english.elpais.com/international/2027-01-01/maduro-was-set-to-remove-delcy-rodriguez-two-days-after-the-attack-that-ousted-him.html"
@@ -1130,6 +1085,50 @@
       "followup_of": {
         "date": "2026-12-30",
         "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills"
+      },
+      "importance": 0.318
+    },
+    {
+      "id": "e25",
+      "category": "politics",
+      "tags": [
+        "politics"
+      ],
+      "score": 21.33,
+      "source_tier": "core",
+      "hard_news": 0.78,
+      "article_count": 1,
+      "source_count": 1,
+      "readability": {
+        "opinion": 2,
+        "jargon": 0
+      },
+      "source_names": [
+        "Straits Times"
+      ],
+      "freshness": 0.25,
+      "representative_title": "Cuba and Nicaragua rely on China for drone systems",
+      "keywords": [
+        "the",
+        "androne",
+        "onicaraguasays",
+        "usystemstrikes",
+        "cuba",
+        "tofor"
+      ],
+      "article_ids": [
+        35
+      ],
+      "urls": [
+        "https://www.straitstimes.com/world/united-states/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says"
+      ],
+      "titles": [
+        "Cuba and Nicaragua rely on China for drone systems"
+      ],
+      "is_followup": true,
+      "followup_of": {
+        "date": "2026-12-30",
+        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
       },
       "importance": 0.318
     },
@@ -1162,7 +1161,7 @@
         "ton"
       ],
       "article_ids": [
-        37
+        31
       ],
       "urls": [
         "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
@@ -1179,90 +1178,6 @@
     },
     {
       "id": "e27",
-      "category": "politics",
-      "tags": [
-        "politics",
-        "finance"
-      ],
-      "score": 20.36,
-      "source_tier": "core",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Tens of thousands rally in Istanbul in support of Palestine",
-      "keywords": [
-        "the",
-        "oforallyear",
-        "inothousands",
-        "and",
-        "ton",
-        "palestinian"
-      ],
-      "article_ids": [
-        14
-      ],
-      "urls": [
-        "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss"
-      ],
-      "titles": [
-        "Tens of thousands rally in Istanbul in support of Palestine"
-      ],
-      "is_followup": true,
-      "followup_of": {
-        "date": "2026-12-30",
-        "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
-      },
-      "importance": 0.318
-    },
-    {
-      "id": "e28",
-      "category": "other",
-      "tags": [],
-      "score": 20.34,
-      "source_tier": "core",
-      "hard_news": 0.95,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 0,
-        "jargon": 0
-      },
-      "source_names": [
-        "Al Jazeera"
-      ],
-      "freshness": 0.25,
-      "representative_title": "Kashmiri man mourns 28 family members killed in avalanche",
-      "keywords": [
-        "members",
-        "kashmirin",
-        "man",
-        "mourns",
-        "family",
-        "killedead"
-      ],
-      "article_ids": [
-        28
-      ],
-      "urls": [
-        "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss"
-      ],
-      "titles": [
-        "Kashmiri man mourns 28 family members killed in avalanche"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -1306,7 +1221,7 @@
       "importance": 0.318
     },
     {
-      "id": "e30",
+      "id": "e28",
       "category": "finance",
       "tags": [
         "finance",
@@ -1335,7 +1250,7 @@
         "市场"
       ],
       "article_ids": [
-        6
+        5
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml"
@@ -1348,7 +1263,7 @@
       "importance": 0.0
     },
     {
-      "id": "e31",
+      "id": "e29",
       "category": "politics",
       "tags": [
         "politics"
@@ -1376,7 +1291,7 @@
         "is"
       ],
       "article_ids": [
-        27
+        25
       ],
       "urls": [
         "https://english.elpais.com/travel/2027-01-01/rugen-the-german-island-where-myth-and-history-meet.html"
@@ -1392,7 +1307,7 @@
       "importance": 0.318
     },
     {
-      "id": "e32",
+      "id": "e30",
       "category": "politics",
       "tags": [
         "politics"
@@ -1420,7 +1335,7 @@
         "that"
       ],
       "article_ids": [
-        36
+        30
       ],
       "urls": [
         "https://english.elpais.com/international/2027-01-01/ten-stories-of-hope-in-a-world-in-crisis.html"
@@ -1436,7 +1351,7 @@
       "importance": 0.318
     },
     {
-      "id": "e33",
+      "id": "e31",
       "category": "politics",
       "tags": [
         "politics"
@@ -1464,7 +1379,7 @@
         "in"
       ],
       "article_ids": [
-        34
+        28
       ],
       "urls": [
         "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/"
@@ -1480,7 +1395,7 @@
       "importance": 0.318
     },
     {
-      "id": "e34",
+      "id": "e32",
       "category": "finance",
       "tags": [
         "finance"
@@ -1508,7 +1423,7 @@
         "an"
       ],
       "article_ids": [
-        33
+        27
       ],
       "urls": [
         "https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/"
@@ -1524,7 +1439,7 @@
       "importance": 0.273
     },
     {
-      "id": "e35",
+      "id": "e33",
       "category": "other",
       "tags": [],
       "score": 17.44,
@@ -1550,7 +1465,7 @@
         "gb"
       ],
       "article_ids": [
-        35
+        29
       ],
       "urls": [
         "https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign"
@@ -1563,7 +1478,7 @@
       "importance": 0.0
     },
     {
-      "id": "e36",
+      "id": "e34",
       "category": "other",
       "tags": [],
       "score": 16.46,
@@ -1582,14 +1497,14 @@
       "representative_title": "英国对未成年人的终身禁烟令正式生效",
       "keywords": [
         "英国对未",
+        "所有",
         "未成年人的终身禁烟令正",
         "正式生效",
-        "所有",
         "举报",
         "属于"
       ],
       "article_ids": [
-        50
+        43
       ],
       "urls": [
         "https://www.solidot.org/story?sid=86316"
@@ -1605,7 +1520,7 @@
       "importance": 0.219
     },
     {
-      "id": "e37",
+      "id": "e35",
       "category": "finance",
       "tags": [
         "finance"
@@ -1633,7 +1548,7 @@
         "首票入"
       ],
       "article_ids": [
-        38
+        32
       ],
       "urls": [
         "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml"
@@ -1646,46 +1561,7 @@
       "importance": 0.0
     },
     {
-      "id": "e38",
-      "category": "other",
-      "tags": [],
-      "score": 15.03,
-      "source_tier": "cn",
-      "hard_news": 0.78,
-      "article_count": 1,
-      "source_count": 1,
-      "readability": {
-        "opinion": 1,
-        "jargon": 0
-      },
-      "source_names": [
-        "中新网-国际"
-      ],
-      "freshness": 0.25,
-      "representative_title": "纽约时报广场百万人迎新年 中国元素增添文化韵味-中新网",
-      "keywords": [
-        "纽约时",
-        "时报广场",
-        "新年",
-        "中国元素",
-        "文化韵味",
-        "水晶球"
-      ],
-      "article_ids": [
-        2
-      ],
-      "urls": [
-        "https://www.chinanews.com.cn/gj/2027/01-01/10758630.shtml"
-      ],
-      "titles": [
-        "纽约时报广场百万人迎新年 中国元素增添文化韵味-中新网"
-      ],
-      "is_followup": false,
-      "followup_of": null,
-      "importance": 0.0
-    },
-    {
-      "id": "e39",
+      "id": "e36",
       "category": "other",
       "tags": [],
       "score": 15.03,
@@ -1724,7 +1600,7 @@
       "importance": 0.0
     },
     {
-      "id": "e40",
+      "id": "e37",
       "category": "tech",
       "tags": [
         "tech"
